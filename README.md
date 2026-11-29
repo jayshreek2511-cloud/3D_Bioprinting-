@@ -43,7 +43,15 @@ python -m pip install -r requirements/replay.txt
 python -B research_phase11/research_code/analysis.py
 ```
 
-See [reproduction instructions](docs/reproducibility.md) for dataset preparation, earlier runs, CUDA, Blender, and the separate requirements for reproducing model inference. The paper, supplement, and trained weights are retained privately.
+See [reproduction instructions](docs/reproducibility.md) for dataset preparation, earlier runs, CUDA, Blender, and the separate requirements for reproducing model inference.
+
+## Manuscript and supplement
+
+The [editorial research paper](paper/FINAL_REVISED_RESEARCH_PAPER.pdf) is also available as [Word](paper/FINAL_REVISED_RESEARCH_PAPER.docx) and [LaTeX](paper/FINAL_REVISED_RESEARCH_PAPER.tex). The [accompanying supplement](paper/SUPPLEMENTARY_MATERIAL.pdf), required figure and bibliography files, and checksum manifest are in [the manuscript directory](paper/README.md).
+
+## Model availability and inference
+
+The frozen official-test checkpoint is `Swin_full_51_s7512.pt`. Model download is pending confirmation of the upstream pretrained-weight redistribution terms. If you have an authorized local copy, follow the [checksum and inference instructions](docs/model.md) to classify a native 224 × 224 RGB image.
 
 ## Citation and provenance
 
