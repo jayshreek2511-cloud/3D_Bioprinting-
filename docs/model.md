@@ -6,7 +6,15 @@ The official-test model was the standalone Swin-Tiny, seed 51, at update 7,512. 
 - Size: 110,385,218 bytes
 - SHA-256: `ede3049c27585dc9b59c38b76b5f085d9c6efaec6909126c406d54eab9158f03`
 
-The stored local checkpoint matches this digest. Download availability is pending confirmation of redistribution terms for the fine-tuned derivative of TorchVision's `Swin_T_Weights.IMAGENET1K_V1`. [TorchVision pretrained weight terms](https://docs.pytorch.org/vision/main/models.html#general-information-on-pre-trained-weights)
+The stored local checkpoint matches this digest.
+
+## Weight provenance and private backup
+
+The initialization was TorchVision's `Swin_T_Weights.IMAGENET1K_V1`, distributed as `swin_t-704ceda3.pth`. The local file's SHA-256, `704ceda373461b0a224fcdddd75cd2a5e9f8064512ed47adbddef7f343fd147b`, matches the [recorded training input](../research_phase8c/configs/inputs.json). [TorchVision weight definition](https://github.com/pytorch/vision/blob/main/torchvision/models/swin_transformer.py)
+
+TorchVision's repository carries BSD-3-Clause. Its model documentation separately states that pretrained weights may carry their own terms or terms derived from the training data. The release metadata for this exact weight file identifies ImageNet-1K and the training recipe but supplies no artifact-specific license. ImageNet's noncommercial research and education terms cover access to its database and are silent on off-site storage of model weights. The bioprinting fine-tuning dataset is CC BY 4.0 for the rights granted in that dataset. [TorchVision license](https://github.com/pytorch/vision/blob/main/LICENSE) · [Pretrained weight terms](https://docs.pytorch.org/vision/main/models.html#general-information-on-pre-trained-weights) · [ImageNet access terms](https://www.image-net.org/download) · [Bioprinting dataset](https://zenodo.org/records/13939763)
+
+The unresolved question is whether BSD-3-Clause or another grant covers storing a fine-tuned copy of this specific pretrained weight file on third-party infrastructure for access-controlled, noncommercial research backup. GitHub treats private repository contents as confidential under its terms. The checkpoint stays local pending confirmation of the applicable grant. [GitHub private repository terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#e-private-repositories)
 
 ## Run inference with an authorized local copy
 
