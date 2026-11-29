@@ -1,0 +1,97 @@
+{
+  "4000": {
+    "images": 4000,
+    "steps": [
+      360,
+      720,
+      1440
+    ],
+    "cached_bytes": 602112000,
+    "read_sha_decode_seconds": 3.2955703124931306,
+    "gpu_h_by_architecture_3seeds": {
+      "R18": 0.019503528000059302,
+      "Mobile": 0.03557779799997661,
+      "Swin": 0.09895617600002878
+    }
+  },
+  "10000": {
+    "images": 10000,
+    "steps": [
+      360,
+      720,
+      1440
+    ],
+    "cached_bytes": 1505280000,
+    "read_sha_decode_seconds": 8.238925781232828,
+    "gpu_h_by_architecture_3seeds": {
+      "R18": 0.019503528000059302,
+      "Mobile": 0.03557779799997661,
+      "Swin": 0.09895617600002878
+    }
+  },
+  "25000": {
+    "images": 25000,
+    "steps": [
+      360,
+      720,
+      1440
+    ],
+    "cached_bytes": 3763200000,
+    "read_sha_decode_seconds": 20.597314453082067,
+    "gpu_h_by_architecture_3seeds": {
+      "R18": 0.019503528000059302,
+      "Mobile": 0.03557779799997661,
+      "Swin": 0.09895617600002878
+    }
+  },
+  "50000": {
+    "images": 50000,
+    "steps": [
+      720,
+      1440,
+      2160
+    ],
+    "cached_bytes": 7526400000,
+    "read_sha_decode_seconds": 41.194628906164134,
+    "gpu_h_by_architecture_3seeds": {
+      "R18": 0.02925529200008896,
+      "Mobile": 0.053366696999964915,
+      "Swin": 0.1484342640000432
+    }
+  },
+  "100000": {
+    "images": 100000,
+    "steps": [
+      720,
+      1440,
+      2160
+    ],
+    "cached_bytes": 15052800000,
+    "read_sha_decode_seconds": 82.38925781232827,
+    "gpu_h_by_architecture_3seeds": {
+      "R18": 0.02925529200008896,
+      "Mobile": 0.053366696999964915,
+      "Swin": 0.1484342640000432
+    }
+  },
+  "full": {
+    "images": 480725,
+    "steps": [
+      1440,
+      2880,
+      7512
+    ],
+    "cached_bytes": 72362572800,
+    "read_sha_decode_seconds": 396.0657596183151,
+    "gpu_h_by_architecture_3seeds": {
+      "R18": 0.10174340440030936,
+      "Mobile": 0.185597512899878,
+      "Swin": 0.5162213848001501
+    }
+  },
+  "source": {
+    "steps": 720,
+    "fits": 40,
+    "gpu_hours_total": 0.39486568000029354
+  }
+}

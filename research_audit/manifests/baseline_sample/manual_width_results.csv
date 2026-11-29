@@ -1,0 +1,13 @@
+image_id_prefix,x1,y1,x2,y2,review_notes,image_id,domain,pattern,extrusion_class,apparent_width_px
+a7841d5314,122,29,175,57,Isolated oblique real filament.,a7841d5314657219faca,real,line,good,59.9
+a2fd71be7c,170,24,198,76,Oblique real filament with soft margins.,a2fd71be7c715adec161,real,line,good,59.1
+9bbacb6a75,64,33,148,54,Relatively broad isolated real filament.,9bbacb6a752046427cae,real,line,over,86.6
+54f02cb50b,30,105,30,199,Horizontal wide real filament.,54f02cb50bd925719250,real,line,over,94.0
+e9310c9a13,34,49,13,100,Isolated real strand with a soft edge.,e9310c9a13c4f5eb47f7,real,line,under,55.2
+bf22920fc6,,,,,No connected filament supports a cross section.,bf22920fc61a4efd59fc,real,line,under,
+bdedd61407,172,147,137,184,Isolated oblique synthetic filament.,bdedd61407af02ce9a9a,synthetic,line,good,50.9
+7a84afee3f,,,,,Curve and image clipping leave no selected clean section.,7a84afee3f1d5400f49a,synthetic,line,good,
+b16e7def08,190,72,190,153,Horizontal wide synthetic filament.,b16e7def08d2a0970156,synthetic,line,over,81.0
+37c9a55ce3,35,72,35,139,Horizontal isolated synthetic filament.,37c9a55ce3aa6d96416b,synthetic,line,over,67.0
+1a59b18eab,166,20,201,55,Oblique synthetic filament.,1a59b18eabcd4aa13801,synthetic,line,under,49.5
+695c888d40,33,92,33,123,Horizontal narrow synthetic filament.,695c888d40258766b988,synthetic,line,under,31.0

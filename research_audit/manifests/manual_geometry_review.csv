@@ -1,0 +1,14 @@
+image_id_prefix,domain,pattern,class,visual_center_visible,algorithm_center_agreement,apparent_boundary,notes
+680542908c,real,infill,good,yes,yes,inner-like,Visible aperture remains centered amid colored infill.
+e3bd56d826,real,infill,over,yes,yes,ring-like,Center is offset toward the upper rim of the dark aperture.
+e4b9f0df85,real,infill,under,yes,yes,ring-like,Center is offset left of the aperture midpoint.
+b2aaa192fb,real,line,good,yes,yes,ring-like,Outer ring and edge of the filament merge.
+8bf23a26fe,real,line,over,yes,yes,outer-like,Center is offset toward the lower right.
+f336a6e15a,real,line,under,yes,yes,ring-like,No clear outgoing line in the visible crop.
+4f55183b2f,synthetic,infill,good,yes,yes,outer-like,Large deposited region merges around aperture.
+bf5d30c72a,synthetic,infill,over,yes,yes,outer-like,Candidate is near the outer rendered ring.
+7f64286bd6,synthetic,infill,under,yes,yes,outer-like,Background and deposited region contrast clearly.
+382c9daeca,synthetic,line,good,yes,yes,outer-like,Material carries a conspicuous stepped color pattern.
+ec1421162a,synthetic,line,over,yes,yes,inner-like,Detector selects the dark inner edge.
+110906ae4b,synthetic,line,under,yes,yes,inner-like,Several deposited lines are visible.
+

@@ -1,0 +1,26 @@
+{
+  "gpu": "NVIDIA RTX PRO 4500 Blackwell",
+  "gpu_free": 32716619776,
+  "gpu_total": 34207236096,
+  "ram_total": 67922145280,
+  "ram_available": 56486469632,
+  "free_disk": 723370024960,
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "jpeg_sha_images_per_s": 1213.7504652340315,
+  "upload_images_per_s": 49766.07353504093,
+  "pilot": {
+    "R18": {
+      "seconds_step": 0.01625294000004942,
+      "peak_mib": 1043.0166015625
+    },
+    "Mobile": {
+      "seconds_step": 0.02964816499998051,
+      "peak_mib": 1634.30859375
+    },
+    "Swin": {
+      "seconds_step": 0.08246348000002399,
+      "peak_mib": 4823.951171875
+    }
+  }
+}

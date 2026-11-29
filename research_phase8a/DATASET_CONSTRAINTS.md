@@ -1,0 +1,15 @@
+# Dataset constraints
+
+The confirmed dataset is the official release of 610,696 224 px JPEGs, with real and synthetic domains, line and infill, and three nominal classes. The balanced 6,000/1,200 Phase 3 split came from the release train partition. Phase 5 added a disjoint 300/600 real cohort screened for IDs and exact matches. Exact and near-duplicate screening support sensitivity analysis. They cannot recover parent augmentations, run IDs, or time sequences. Heavy reuse makes every existing development cohort exploratory. The official test remains reserved. [Official source dataset](https://zenodo.org/records/13939763)
+
+| Research use | Feasibility within current resources |
+| --- | --- |
+| Relative architecture effects on nominal classification | Feasible with strict matching, frozen IDs, multiple seeds, full reporting and near-duplicate sensitivity. The claim applies to the release and evaluated protocol. |
+| Appearance invariance | Existing render pairs share geometry under palette changes. Use paired prediction divergence and class flips with bake-level grouping. A stable but wrong classifier can score well on invariance. Report geometry sensitivity alongside it. |
+| Geometry sensitivity | Compare fixed-camera matched controls across measured projected-width or coverage changes where available. Analyze command and geometric quantities separately. Avoid treating command changes as proof of deposition changes. |
+| Spatial context | Hold the view, geometry and input resolution fixed across architectural arms. Use equal-grid controls and crop/position ablations in simulation with measured geometry boundaries. Pooling and phase interventions have distinct interpretations. |
+| Line versus infill | Nominal pattern metadata supports stratified reporting and effect differences. Pattern-aware inference requires the metadata in use, though the recommended primary models use image only. |
+| Nozzle-relative features | Simulation has projected landmarks, masks and camera metadata. Run an image-coordinate control and a shuffled-center control before attributing any effect to the nozzle. Real centering, camera calibration and physical measurement accuracy remain unverified. |
+| Independent scope | Physical printer access and qualified reviewers are unavailable. Additional datasets, acquisition and human annotation are outside the follow-up requirements. Claims of physical accuracy and run-level transfer remain unsupported. |
+
+Phase 3 authored grouped renders, Phase 4 held new paths and appearance groups, and Phase 5 froze 107 geometry states with 321 base/palette/zoom views from 19 bakes. Keep all views of a state together and group uncertainty by bake or held path. These assets are already studied, so use them as controlled exploratory checks or pre-freeze additional disjoint Blender bakes before confirmatory claims. Simulation geometry and nominal command classes do not validate physical deposition. Computational contributions that remain feasible include a matched test of representation resolution and mixing, and an evidence-bounded study of invariance versus geometry sensitivity.

@@ -1,0 +1,12 @@
+Model,Trainable parameters,Pretraining,Readout
+ResNet18,11178051,ImageNet-1K,Three-class linear output
+MobileNetV3-Large,4205875,ImageNet-1K,Three-class linear output
+Swin-Tiny,27521661,ImageNet-1K,Three-class linear output
+DeiT-Tiny,5524995,ImageNet-1K,Patch-16 with CLS readout
+M01,"2,783,555",ImageNet-1K CNN stem,Phase 8B head
+M02,"2,950,595",ImageNet-1K CNN stem,Phase 8B head
+M03,"2,973,635",ImageNet-1K CNN stem,Phase 8B head
+M04,"2,950,723",ImageNet-1K CNN stem,Phase 8B head
+M05,"2,973,661",ImageNet-1K CNN stem,Phase 8B head
+F01,"2,973,635",ImageNet-1K CNN stem,Phase 8B head
+F02,"2,973,661",ImageNet-1K CNN stem,Phase 8B head

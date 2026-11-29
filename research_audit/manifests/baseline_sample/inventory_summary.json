@@ -1,0 +1,16 @@
+{
+  "scope": "baseline",
+  "images": 2400,
+  "unreadable": 0,
+  "other_files": {},
+  "dimensions": {
+    "224x224x3": 2400
+  },
+  "groups": {
+    "dhash_candidate": 1173
+  },
+  "cross_split_groups": {
+    "dhash_candidate": 340
+  },
+  "skipped_hot_bucket_queries": 385
+}

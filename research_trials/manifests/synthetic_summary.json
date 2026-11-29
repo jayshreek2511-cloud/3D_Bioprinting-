@@ -1,0 +1,41 @@
+{
+  "raw_render_rows": 1257,
+  "validated_images": 1257,
+  "states": 405,
+  "unique_geometry_hashes": 399,
+  "removed_cross_split_states": 0,
+  "rejections": {},
+  "image_counts": {
+    "train/line/under": 118,
+    "train/infill/under": 103,
+    "train/line/good": 124,
+    "train/infill/good": 100,
+    "train/line/over": 192,
+    "train/infill/over": 153,
+    "development/line/under": 74,
+    "development/infill/under": 59,
+    "development/line/good": 74,
+    "development/infill/good": 56,
+    "development/line/over": 117,
+    "development/infill/over": 87
+  },
+  "bakes": {
+    "train": 26,
+    "development": 19
+  },
+  "partition_states": {
+    "train": 254,
+    "development": 151
+  },
+  "matched_states": 405,
+  "appearance_counts": {
+    "train/base": 254,
+    "train/color": 254,
+    "train/light": 254,
+    "train/camera": 28,
+    "development/base": 151,
+    "development/color": 151,
+    "development/held_palette": 151,
+    "development/camera": 14
+  }
+}

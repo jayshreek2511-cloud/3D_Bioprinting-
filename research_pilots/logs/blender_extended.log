@@ -1,0 +1,34 @@
+00:01.609  blend            | Read blend: "<LOCAL_WORKSPACE>\research_pilots\simulation\working.blend"
+<LOCAL_WORKSPACE>\research_pilots\scripts\blender_pilot.py:131: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  bsdf = [node for node in material.node_tree.nodes if node.type == "BSDF_PRINCIPLED"] if material.use_nodes else []
+00:10.969  reports          | Fluid: Bake Data complete (6.95s)
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+00:11.969  reports          | Fluid: Bake Mesh complete (0.95s)
+00:13.078  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_scale-3-f01-f96-r50.png'
+00:13.859  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_reference-f24.png'
+00:14.703  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_reference-f48.png'
+00:15.547  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_reference-f72.png'
+00:16.375  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_light-intensity.png'
+00:17.219  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_light-direction.png'
+00:18.078  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_camera-focal.png'
+00:18.906  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_camera-shift.png'
+00:19.750  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_camera-position.png'
+00:20.609  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_camera-angle.png'
+<LOCAL_WORKSPACE>\research_pilots\scripts\blender_pilot.py:228: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if gel and gel.use_nodes:
+00:21.500  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_material-color.png'
+00:22.359  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_material-roughness.png'
+00:22.406  reports          | Fluid: Free Mesh complete (0.02s)
+00:22.484  reports          | Fluid: Free Data complete (0.05s)
+00:29.094  reports          | Fluid: Bake Data complete (6.54s)
+00:29.922  reports          | Fluid: Bake Mesh complete (0.79s)
+00:30.828  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_scale-2-f01-f96-r50.png'
+00:30.875  reports          | Fluid: Free Mesh complete (0.02s)
+00:30.953  reports          | Fluid: Free Data complete (0.04s)
+00:37.734  reports          | Fluid: Bake Data complete (6.71s)
+00:38.953  reports          | Fluid: Bake Mesh complete (1.16s)
+00:40.203  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_scale-4-f01-f96-r50.png'
+00:40.250  reports          | Fluid: Free Mesh complete (0.03s)
+00:40.344  reports          | Fluid: Free Data complete (0.05s)
+
+Blender quit

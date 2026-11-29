@@ -1,0 +1,66 @@
+cached real_50000 16384 of 50000 seconds 25
+cached real_50000 32768 of 50000 seconds 49
+cached real_50000 49152 of 50000 seconds 74
+cached real_50000 50000 of 50000 seconds 75
+Mobile_real_50000_51 720 0.9463 0.9092
+Mobile_real_50000_51 1440 0.9552 0.9174
+Mobile_real_50000_51 2160 0.9483 0.9096
+complete Mobile_real_50000_51 77.9
+Swin_real_50000_51 720 0.9651 0.9438
+Swin_real_50000_51 1440 0.9684 0.9404
+Swin_real_50000_51 2160 0.955 0.9266
+complete Swin_real_50000_51 186.3
+Mobile_real_50000_52 720 0.9551 0.9204
+Mobile_real_50000_52 1440 0.9534 0.93
+Mobile_real_50000_52 2160 0.9619 0.9405
+complete Mobile_real_50000_52 58.8
+Swin_real_50000_52 720 0.9468 0.9137
+Swin_real_50000_52 1440 0.9633 0.9367
+Swin_real_50000_52 2160 0.9584 0.9268
+complete Swin_real_50000_52 187.0
+cached real_100000 16384 of 100000 seconds 17
+cached real_100000 32768 of 100000 seconds 33
+cached real_100000 49152 of 100000 seconds 50
+cached real_100000 65536 of 100000 seconds 67
+cached real_100000 81920 of 100000 seconds 87
+cached real_100000 98304 of 100000 seconds 101
+cached real_100000 100000 of 100000 seconds 104
+Mobile_real_100000_51 720 0.9499 0.9128
+Mobile_real_100000_51 1440 0.9734 0.9501
+Mobile_real_100000_51 2160 0.9651 0.9437
+complete Mobile_real_100000_51 51.8
+Swin_real_100000_51 720 0.9568 0.9206
+Swin_real_100000_51 1440 0.9416 0.9096
+Swin_real_100000_51 2160 0.97 0.9468
+complete Swin_real_100000_51 187.5
+Mobile_real_100000_52 720 0.9619 0.9371
+Mobile_real_100000_52 1440 0.9784 0.9601
+Mobile_real_100000_52 2160 0.9652 0.9437
+complete Mobile_real_100000_52 53.2
+Swin_real_100000_52 720 0.9619 0.9305
+Swin_real_100000_52 1440 0.9717 0.9535
+Swin_real_100000_52 2160 0.9635 0.9368
+complete Swin_real_100000_52 187.8
+cached matchedmix_100000 16384 of 100000 seconds 10
+cached matchedmix_100000 32768 of 100000 seconds 19
+cached matchedmix_100000 49152 of 100000 seconds 29
+cached matchedmix_100000 65536 of 100000 seconds 52
+cached matchedmix_100000 81920 of 100000 seconds 77
+cached matchedmix_100000 98304 of 100000 seconds 101
+cached matchedmix_100000 100000 of 100000 seconds 104
+Mobile_matchedmix_100000_51 720 0.9435 0.9035
+Mobile_matchedmix_100000_51 1440 0.9449 0.913
+Mobile_matchedmix_100000_51 2160 0.9551 0.927
+complete Mobile_matchedmix_100000_51 53.4
+Swin_matchedmix_100000_51 720 0.9438 0.9073
+Swin_matchedmix_100000_51 1440 0.9583 0.9231
+Swin_matchedmix_100000_51 2160 0.9686 0.9407
+complete Swin_matchedmix_100000_51 187.2
+Mobile_matchedmix_100000_52 720 0.9368 0.8938
+Mobile_matchedmix_100000_52 1440 0.9416 0.9031
+Mobile_matchedmix_100000_52 2160 0.9616 0.9334
+complete Mobile_matchedmix_100000_52 65.1
+Swin_matchedmix_100000_52 720 0.9386 0.8937
+Swin_matchedmix_100000_52 1440 0.9587 0.9307
+Swin_matchedmix_100000_52 2160 0.9568 0.927
+complete Swin_matchedmix_100000_52 188.6

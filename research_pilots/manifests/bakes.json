@@ -1,0 +1,38 @@
+[
+  {
+    "bake_id": "scale-3-f01-f24-r32",
+    "emitter_scale": 3.0,
+    "data": [
+      "FINISHED"
+    ],
+    "mesh": [
+      "FINISHED"
+    ],
+    "seconds": 1.176104299999679,
+    "bytes": 638694
+  },
+  {
+    "bake_id": "scale-2-f01-f24-r32",
+    "emitter_scale": 2.0,
+    "data": [
+      "FINISHED"
+    ],
+    "mesh": [
+      "FINISHED"
+    ],
+    "seconds": 0.61306870000044,
+    "bytes": 35999
+  },
+  {
+    "bake_id": "scale-4-f01-f24-r32",
+    "emitter_scale": 4.0,
+    "data": [
+      "FINISHED"
+    ],
+    "mesh": [
+      "FINISHED"
+    ],
+    "seconds": 1.178205700000035,
+    "bytes": 823226
+  }
+]

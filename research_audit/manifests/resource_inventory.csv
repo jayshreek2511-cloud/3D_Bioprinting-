@@ -1,0 +1,12 @@
+resource,version,url,expected_size,checksum,access_status,extraction_status,archive_entries,local_path
+Official imagery dataset,v1,https://zenodo.org/api/records/13939763/files/sub-buildplate-images.zip/content,6512228340,md5:daed76ffe746e7c163a4107e846b05ea,checksum_verified,complete_CRC_checked,610735,raw_data/archives/sub-buildplate-images.zip
+Original published software,Publication,https://zenodo.org/records/13981630/files/psykodan/aiPRINT-Publication.zip,2817454,md5:9d4afbc1fd4443f23a74e9e85b4b2017,checksum_verified,complete,89,original_code/aiPRINT-Publication.zip
+Existing CNN,cabce488df98933a730fd7e6f6dff35abace65a5,https://github.com/I-DK-10/3D-BIOPRINTING--CNN.git,,git:cabce488df98933a730fd7e6f6dff35abace65a5,cloned,checked_out,,original_code/baseline
+Version of record,2025,https://doi.org/10.1002/adfm.202424553,,,read_online,,,
+Preprint,v1,https://www.biorxiv.org/content/10.1101/2024.12.07.627315v1,,,abstract_accessible,,,
+Cited hardware precursor,2025,https://doi.org/10.1088/1758-5090/adaa22,,,read_abstract,,,
+Cited hardware companion code,GPL-2.0,https://github.com/vsergis/In-situ-quality-monitoring-during-embedded-bioprinting-using-integrated-microscopy-and-classical-CV,,,repository_listed,,,
+adfm202424553-sup-0001-SuppMat.docx,publisher supplement,https://advanced.onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1002%2Fadfm.202424553&file=adfm202424553-sup-0001-SuppMat.docx,9 MB,,HTTP_403_on_download,,,
+adfm202424553-sup-0002-MovieS1.mp4,publisher supplement,https://advanced.onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1002%2Fadfm.202424553&file=adfm202424553-sup-0002-MovieS1.mp4,13.1 MB,,HTTP_403_on_download,,,
+adfm202424553-sup-0003-MovieS2.mp4,publisher supplement,https://advanced.onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1002%2Fadfm.202424553&file=adfm202424553-sup-0003-MovieS2.mp4,12.1 MB,,HTTP_403_on_download,,,
+adfm202424553-sup-0004-MovieS3.mp4,publisher supplement,https://advanced.onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1002%2Fadfm.202424553&file=adfm202424553-sup-0004-MovieS3.mp4,13.4 MB,,HTTP_403_on_download,,,

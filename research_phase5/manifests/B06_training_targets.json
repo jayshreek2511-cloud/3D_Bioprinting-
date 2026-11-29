@@ -1,0 +1,1164 @@
+[
+  {
+    "image_id": "A-fixed-1.5-f056-base",
+    "geometry": "ee57d57969d4c652d78ac323b033d7d09f047cc6b2e17279a48957f97dd2a669",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-1.5-f072-base",
+    "geometry": "dda6b83ac03362f804174919e1cc5a958a85fa56a4492bb18459bd6782017d52",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-1.5-f096-base",
+    "geometry": "e747e0e83bcd292380d31492caf1f9025b80e603a6f48af2463f6477afe29fd0",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-1.5-f128-base",
+    "geometry": "7cb0cbbc962d4d50330d71bee09ac0f3461b958674ca3888fe7dc6c75548a1d1",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-1.5-f220-base",
+    "geometry": "294d7b98b8363911c583fa354f6e67760b1ce7b00122b6350377a775a68b4c9a",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-1.5-f270-base",
+    "geometry": "f0cee4a379f66c91e7995f0a328c9cac7f2fe3e5972ca92794ab57eadc793517",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-2-f056-base",
+    "geometry": "4f4e4cc207f45d567f811b7a19eb228364dab311e2d2f2b0ffd506371e6679db",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-2-f072-base",
+    "geometry": "f86349a10693ed9c3621aee8aa2e6fd8feb59a7f03e90db1b6bf97cde9ace7ce",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-2-f096-base",
+    "geometry": "47ef9b83a5acefb45860a2ab43b2d31d96bf833bc1fb258f1fac75347e5a7620",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-2-f128-base",
+    "geometry": "02bbc81d6d0f5b156a8c473b4453974e457b826fbd32a2bb6e65a802fa2afa5e",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-2-f172-base",
+    "geometry": "f0ec629603cbb286db9d51622fa79b02c8fb877283c33929e7125f09f7554083",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-2-f220-base",
+    "geometry": "f2456411d2cf1131dd85f47b5dc8cbbd83b69fa4a157b02207f85aebdf707ff4",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-2-f270-base",
+    "geometry": "3fcbf8a59b5b6b4e0c2c609579660b69694b8829b629a14f98b144432de30cd2",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-2-f306-base",
+    "geometry": "c108e70deb1a757b4d820aac07a591b53fb41c95a8b9a9f319681b565d4618d2",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-2.5-f056-base",
+    "geometry": "40365f79a93b4bf35503b74331e276151c37d5afdfbe63378f86066587b4e3cd",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-2.5-f072-base",
+    "geometry": "890141d8d7611b21207009770b6d475b901531d69a20cd673549fb5327dda536",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-2.5-f096-base",
+    "geometry": "c14cc963e09744fab126409b61be5abb97c8d0c60b628465e2226d1ae4cf338d",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-2.5-f128-base",
+    "geometry": "b9e27f3fe1a6c0bf1e819b6f5ba7e23d27f2a15360e5cf59feb87f16afddc8fa",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-2.5-f172-base",
+    "geometry": "e2f70d7f1094053acc0abbcac7f6ac17c77530f0f43fb61a433bf557cc4afca7",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-2.5-f220-base",
+    "geometry": "823995c1087027b0f0403671de4840f1daf20d24b3781975ea52300692ce96cb",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-2.5-f270-base",
+    "geometry": "353bd75b20d4d77c131069c6a60bf6d8efff74480f5c93f46972bdd17ca010ff",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-2.5-f306-base",
+    "geometry": "c97f95782bcdb40615a21d00153a7361e833f4af18cfac045dfc566e02c83dd7",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-3-f056-base",
+    "geometry": "33fad37856551f4aa0a4561c78a3e4a140f2cf5070cf5544a6647ce598efdd76",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-3-f072-base",
+    "geometry": "40a02f74afd3f0270e80ffc67c44991d076fb6e564c2d4d9cedbcbca8e05d3b5",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-3-f096-base",
+    "geometry": "8e1bf8305dfa2381f2f60cbe33e2093227a0970d6fb66eb239389ab5800f8c4b",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-3-f128-base",
+    "geometry": "289b1e442110b9dc79b8e99601a4eab521bcf8740cc57ccf0bbfad4f52b487fe",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-3-f172-base",
+    "geometry": "e5f41f0048ac5c1709d23c93b1ddfe4142ca20f02397ec3a61ca13e7a41daae1",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-3-f220-base",
+    "geometry": "661b03b4a5b66019bc80b16893580f832d501db948db6e596ddb174aa2b9e3ce",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-3-f270-base",
+    "geometry": "db612f6ef84ad516206cd773baee6ecbde24344934229c315d9bb934548bd959",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-3-f306-base",
+    "geometry": "e8cee3f13151183e6d1355d73db2174fe099309dbf4303192f4f4f4040958013",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-3.5-f056-base",
+    "geometry": "bf62cc07b033c2b513112dd9b29be3984037a9b4c3a8f35157fc232504fbad09",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-3.5-f072-base",
+    "geometry": "4d7b2deb12746f7503e60e67cc465126285f82f879593461efc62cb907b842c9",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-3.5-f096-base",
+    "geometry": "15bf41280e4c869d035dc241b53bae28412d3b723774d04d04ef3133b3981cf3",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-3.5-f128-base",
+    "geometry": "8f162570011cb89fa4025f6076972fed1b4e33f3728c9a87fe53e98373b93555",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-3.5-f172-base",
+    "geometry": "fc176d14035c1e149630059335a747b07e7cc846a9f3048c836f8c42d2201930",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-3.5-f220-base",
+    "geometry": "fa8cc11ca7e6d6c936cb5f2a35d0402d0ace0acaf10a6361a940b3cf0377cc81",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-3.5-f270-base",
+    "geometry": "93345503e26cb819c9596e99bed60cc0a4bdf90aeb4045e0e769edc65cc5cc86",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-3.5-f306-base",
+    "geometry": "8ab6ecb01c9a2cef4e44dd8138b834793663454c3120bfcac6185554eba893ae",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-4-f056-base",
+    "geometry": "2ccbde2a6454883d88bf6482630a5d0caa444a4c7a62b957fa55ff0f40b83460",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-4-f072-base",
+    "geometry": "9187a905b5c46281ea2abd1f9f250a8bb7f34bc4683186094162565c1f8c932f",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-4-f096-base",
+    "geometry": "c2a2b0282f2375e761232d7c3c59ff9930459bc879049026ea2c130a6bf29bab",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-4-f128-base",
+    "geometry": "ada0946a5f7c900ef0f5b303a101548c74f8f9d3b80453e5b25f324ede99a75d",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-4-f172-base",
+    "geometry": "29c2d0a8903147995bb2fbca8393347f40faca9401dde02448d74bfd6cea2b98",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-4-f220-base",
+    "geometry": "80400c779c0adc08d1ebf30367f1770dff20fc52c4c64c7da07daef9e7a0086d",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-4-f270-base",
+    "geometry": "0706e36cf5c651ed9dda3b1247b7fea6ea9d442e81fcb5b9eb36b4f594dc4241",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-4-f306-base",
+    "geometry": "e46d8ca4fa03f54c2d3593983aebeb5a3a8dd77cf06606a27d2445a4d3bf26ff",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-5-f056-base",
+    "geometry": "88bb83774a864c29d21d009670823a6839d648c694f294434f556dc4f0031f8d",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-5-f072-base",
+    "geometry": "1b1543bcc252c41aa96d35e0571da012e441f99e405a67d7b8d44a23ad16a607",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-5-f096-base",
+    "geometry": "5d8e166444e0e318be776ec517fdcf5649846706f414802959fb5fa71e3460bd",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-5-f128-base",
+    "geometry": "7d0a2e2750c25c02c9f28fb0f694ff0168ab496724b12992e1dc315d9ca878fc",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-5-f172-base",
+    "geometry": "26393dd58cc451619b7c3425f39c2c9f83b39ca8b39d5e1a0fe46dbb1675417b",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-5-f220-base",
+    "geometry": "d1830183a3a3918dc37d1d9ef55fbb33f64c4b592635622dac6a420385437eb2",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-5-f270-base",
+    "geometry": "c54745302a91ddbb03e04891f754ad1bc6d91255058a8a1aac3f6490a1ae1a41",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-fixed-5-f306-base",
+    "geometry": "ce92861856a865cd2588e65d324fd02abf1586c13cead1909a077a377098e2d2",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-2-3-at-160-f156-base",
+    "geometry": "5b96c131ab7f89a5f5d3705b6b86667a568fc72a75cf25bad8471de4ad5cb4b1",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-2-3-at-160-f161-base",
+    "geometry": "bab77d15bf08789387500cd441063b060c0f0103a437e5280a3a328694489930",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-2-3-at-160-f168-base",
+    "geometry": "5e590ea139b7cedbfb50a9d68aefbef5236d0a50f28fa3be57610d30337a7632",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-2-3-at-160-f184-base",
+    "geometry": "38bc9e85b52b666d6d3a9c10e600d44d9450decb493e73c5cd91fa7de3e98967",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-2-3-at-48-f044-base",
+    "geometry": "9d9c6bc37afa990843f498a4cc198e8d519031c338becdb442fe6fb248f7e42c",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-2-3-at-48-f049-base",
+    "geometry": "fea8d4d8663b60b588f8f8b5e556895772a06c07ebf9b2020580fa39b29d6bff",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-2-3-at-48-f056-base",
+    "geometry": "c11b50ec6b9596c374d611159ccf0794d1a44870223b61dd5092b320c70fd395",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-2-3-at-48-f072-base",
+    "geometry": "334797b02c66b470742aa487319a7243d20a1dfbe17d7b473f7d1ae3d6b3d92c",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-2-4-at-160-f161-base",
+    "geometry": "01a10c411b92af15fad0cc2e01f68586715478e6b44b20a2c9a9601fc58213dc",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-2-4-at-160-f168-base",
+    "geometry": "48a07577f3c61646e3abe5005e2b96a8a1750ee59faf520f0691bb4b1a39cc68",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-2-4-at-160-f184-base",
+    "geometry": "4dc750aa7fca31cc27d322079663702ab541414edc4819a77a520c78121f5d00",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-2-4-at-48-f049-base",
+    "geometry": "4f85131f908d80d5395c1b99bef1e633c06f13bf59b35c92ccfdf6d596d7aacb",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-2-4-at-48-f056-base",
+    "geometry": "90ffd62b58941aa7b02abf1f28eda55835892ba37b3462eb1af90153365d03ec",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-2-4-at-48-f072-base",
+    "geometry": "d28a750f49d10740e44ef7ee651167fbf51ae4e9abfec52289b5ae4bf9accffc",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-3-4-at-160-f156-base",
+    "geometry": "a7c31e6c6eb61892af5bfa704b336d2ab9865850c7bfd9aa8e589b71d157bdb1",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-3-4-at-160-f161-base",
+    "geometry": "880953ecb06d7a5bbf27b95c13f7ab8e1e453c4c6990dae9a12d42757a204fde",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-3-4-at-160-f168-base",
+    "geometry": "89983fe0599f38e0d590e3f713033cc24fef42629325699ce74b5d517fd679f6",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-3-4-at-160-f184-base",
+    "geometry": "608ed0f569bae566fe07835c820baecee57fa3f02642b646f78d25e7bba37a27",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-3-4-at-48-f044-base",
+    "geometry": "eaceacbe7c0090a5033b42220842f305fb4b2483baccf50a6c05699b291b7818",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-3-4-at-48-f049-base",
+    "geometry": "ad2fc726349c2dc5bc8a8cf601d0eeed26a938e432a366ae7798eac9e6c07745",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-3-4-at-48-f056-base",
+    "geometry": "76efbeb560392a50083851f81028483b27bbc7aaf2657694dfd81d3e2755d0cc",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-3-4-at-48-f072-base",
+    "geometry": "43e010cbf096e4b334823791232760e791c05ddeb8821439a5876bad3fe3174d",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-4-2-at-160-f156-base",
+    "geometry": "f813d746c33079e67dc2bdb235acbc89bae7bbfac60f069ebc2e8eb0668a7dae",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-4-2-at-160-f161-base",
+    "geometry": "c13b0d76dd174a95513262ce053f3bb535334bfe8cfa3deaf7b0fcd706df0aaa",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-4-2-at-160-f168-base",
+    "geometry": "58f6659baa64a1b2e39baf42c4a216b7025fd27bc743f2181652afcbb05fa4b1",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-4-2-at-160-f184-base",
+    "geometry": "9f1159108bb503c0b299f56958bb609bb2d3c56754e53279857307b1fcc68636",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-4-2-at-48-f044-base",
+    "geometry": "5a04dd9415e28226a458500dd80bf0535b01819fba1c38aa98d2f5c01811467d",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-4-2-at-48-f049-base",
+    "geometry": "94ea1f51fec782ad6c267e4727e90e569b76cde2a0b21742ca1daa1d0c4f2e49",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-4-2-at-48-f056-base",
+    "geometry": "91f54210102851608b2850c3501677c3905a83bd62f18e5d2f24b6d7bc713915",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "A-step-4-2-at-48-f072-base",
+    "geometry": "dac548c7e9011090d2db645e5fed430cf62750b640408892c65be87de24a6c07",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-1.5-f056-base",
+    "geometry": "a49e589f13106e08d8170c64750caec592e06a968f48245539b23369758129e1",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-1.5-f072-base",
+    "geometry": "d548f073fe97c1809ab7578d639d60b9e73362ab69fd9a076976872c967c2592",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-1.5-f096-base",
+    "geometry": "54e5bd6d082130a5668faa035ab63001d5bf433420c9838643ca0fb7d7037869",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-1.5-f128-base",
+    "geometry": "872e5a4a44f2281cd40efefba432e736a45ced24204a28a6821fd9908c80a93e",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-1.5-f220-base",
+    "geometry": "fa8d9bc09f4cffab74a5f88133029369f47e8194c8097172b7870a722d98a823",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-1.5-f270-base",
+    "geometry": "56e814eb726cf44733e7b6a985b763ee1bb0992fcf22cc1b1fc50962f36c98cd",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-2-f056-base",
+    "geometry": "c2a7c1b0ef16fa6a772e8e079cb146bd4fb329ef3d932e471266f18ea5751953",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-2-f072-base",
+    "geometry": "10bb2ef2f5d9a2da43918bb700ba630207f2cfd314fb0aa260cf5a5f09d0e006",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-2-f096-base",
+    "geometry": "8c60d9aef468d2dd4ef1e6f2556749a6a1b8fea9b8dde227db48354bdce6416c",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-2-f128-base",
+    "geometry": "bcaf2895359be2d66841d6dc2a901c624df64f76c1a235984b2ec024fb1095f3",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-2-f172-base",
+    "geometry": "72b7f18ffc18a73968c73a6c10de1e966f3e36d1fcc5137dda77eb6be5f0547c",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-2-f220-base",
+    "geometry": "52ebd2aea24ab4d0718d2f597a5986d50b7c6a7d111c41839e6b301b8a67cf43",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-2-f270-base",
+    "geometry": "10729c3ead757e81234749c901566b23e70d7b8e518c9f2794b67228655de5b8",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-2-f306-base",
+    "geometry": "845717606d99a738526a71373f70c5495a083d72879db910fcb183babca1dcf3",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-2.5-f056-base",
+    "geometry": "c37f574e40dad0c12401b5f37a4101eeca15eb7773b61c6e425ec1517419d3d3",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-2.5-f072-base",
+    "geometry": "a070ee3e450a31cc1b512bf6ba367fea1db45ae258b780ab8fec6d63714022bc",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-2.5-f096-base",
+    "geometry": "66f1dae079b0a2e037b6d1dd0283186fdb4ca9b0fb08066d4a90e0b8088406de",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-2.5-f128-base",
+    "geometry": "a8b1d6649c7ce3b23fcc269b38fdc473db974416fc265e23e541f8eb645fde87",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-2.5-f172-base",
+    "geometry": "f43f22f5bfea2d607fa37dbcca1ee5c7bc8609147ae64867f71591ea5c62b72a",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-2.5-f220-base",
+    "geometry": "6b55e7a220730b4e6d12c6884bb460788e6ab91636310c012440d926884b116a",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-2.5-f270-base",
+    "geometry": "f959a1c15e01efdc22322f06e8644a0389954607868a226aa67f4bf325860ad4",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-2.5-f306-base",
+    "geometry": "d0ed1661ebb70525b0fa09dab29bab7b4045cacfcaa34c1935be551379a64ea1",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-3-f056-base",
+    "geometry": "a680e350c04fb921afd45ad7a77cb1024544a0a3ab3d2095f711b91c616cc81d",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-3-f072-base",
+    "geometry": "82b618f5ec6260ccd074f26614ad9a4d3882a76d3187662bf649ee2770782fd1",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-3-f096-base",
+    "geometry": "9fc5b8d8f18497b41f0c2c6012295d2bcfba7268d30260ea71fae50f87f9f7d6",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-3-f128-base",
+    "geometry": "dceecb355e103e6951b8c1835b6e15d74ad9eb54092d3206f21d90d28c098899",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-3-f172-base",
+    "geometry": "52ac65949a85ec9f7fcb5449e0f0a8c0c3a66bdd8554043641b97ae07cea0960",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-3-f220-base",
+    "geometry": "7528273411b16c139e37af7e9c689fb2789486ec0c7e949dd4d4e1721fa5eca0",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-3-f270-base",
+    "geometry": "f22966cf78a2c4a528deb26f6feb6b9611d558dc742b6e033959acad84ac17de",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-3-f306-base",
+    "geometry": "93fbaca8d75558bdfdb1d3db647ea3af9a0f2651e9f51979ec5128987d434fe2",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-3.5-f056-base",
+    "geometry": "7d83427269b89522c53b3684b6ad2a08d42648756855b458f0548d90a5057d52",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-3.5-f072-base",
+    "geometry": "5e536d761db5cea3467162e1d947433d6cca70e60bd114b298ad14b1132a7bab",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-3.5-f096-base",
+    "geometry": "cede59254b003e7dd188138277dec4564e5541c6b919859114aeeb9a59107c7f",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-3.5-f128-base",
+    "geometry": "275f44e0ffa1dd6029e0582d13d0e71533f87e6b3bb07fbb5ab59771a3e170ae",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-3.5-f172-base",
+    "geometry": "3639acc731d86ed17ec5c15e771d6be48a849ce87f0643b1465f1815664a392e",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-3.5-f220-base",
+    "geometry": "ae1321d0f085dcd23aa65786e7cbe31757f72537513a9edf6bcd2c13fd2ac225",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-3.5-f270-base",
+    "geometry": "e47f2549a137d9ac5189a2362c51ae6afebced9324984a2f5922d350e2a0becd",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-3.5-f306-base",
+    "geometry": "15f951cbd71ad389b3d282f9f15dfccf95c8d49e766a9f2c2bcaf3211fd10e31",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-4-f056-base",
+    "geometry": "a0d38917945415ed4adc5341330e1037f6a2722edcfcc34c7663971d8f8da15f",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-4-f072-base",
+    "geometry": "9d3780db9d7f1ea4a9cb45061db7c0ea55786c5c0d9ccd53c04f244b1c42b964",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-4-f096-base",
+    "geometry": "8ddf507c2ce76ced310f53ae5e7ea8eaeb9aa944a17e2a247de907f52fb9304c",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-4-f128-base",
+    "geometry": "baa703c65fc913bc6a73eaa98b86369178026d30907ed9ebb20da4cb2ffe2475",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-4-f172-base",
+    "geometry": "5bdbc736c17ae0e1392fc06a5057b184c60cb6869b96ee00c519758421b794aa",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-4-f220-base",
+    "geometry": "104473f2003b27853dbc9b766f015f4b7c76ebefb9b21e3ccd53ae12f4483c55",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-4-f270-base",
+    "geometry": "4082f604f3c90213b23248bf6ed3cf71fc5f56873a4b17173a3866cda5e59546",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-4-f306-base",
+    "geometry": "38f37450a004563d5415f324dbd9165327bed7a0a69b25480eed8f95e7d4c0b3",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-5-f056-base",
+    "geometry": "ae694bd607276cd232e7db746f9234de07deec043eba61d554765080a90df862",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-5-f072-base",
+    "geometry": "f492af6657aa2fa14d52bdda351751637d53fcbb9a88badf604fff2598f2dae2",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-5-f096-base",
+    "geometry": "7606ba2c3a903a315a78bcdc00998c0e7bd8e5eecbf204722f368110097d907c",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-5-f128-base",
+    "geometry": "0c8f3aafad02913aefbbd945f7ac38f3fd83957d1faf7ea27f1a800766076aa4",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-5-f172-base",
+    "geometry": "a5807f329a24ba7db575abf9b1b16418f2d09c5184ace7380f2ca8130c79dd14",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-5-f220-base",
+    "geometry": "9cbccf51f82c501ffeb24b22aea954cf6e673305f2e84af060459288140a4187",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-5-f270-base",
+    "geometry": "f32492f09c4ef5c4bc815743eeba08c432cc0b40f3524f3fbb64ac678d3780d3",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "B-fixed-5-f306-base",
+    "geometry": "5e68fe12d0f5145fe66d3d0a75a16bdad47fd506a46707a3b3722bfa955e137f",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-fixed-2-f035-base",
+    "geometry": "4b23076f9aee7c1ddcf5c82d14224e645270bf7b0f565983a7e995855ed6dd3a",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-fixed-2-f050-base",
+    "geometry": "62e000e0c08793cf25464d57293b240515a0971709bc2a70ebf719d05af3248d",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-fixed-2-f066-base",
+    "geometry": "c63102953f8284fd707bb0088ca4ec9e27d13404da3a1c86197c580a83c327bd",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-fixed-2-f081-base",
+    "geometry": "34cc4d12952a667232659ed661da70ce97b05902701a214783c35266f07096b3",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-fixed-2-f094-base",
+    "geometry": "557e855666442b92e65a6e0f5d90c7bb9069545a2d81717a6fc41f6d65b40064",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-fixed-2-f110-base",
+    "geometry": "d7093e42b5af526a20ecd28557bf2d98859459b1f0e9bdd5216eb6e87a6a8c1a",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-fixed-3-f035-base",
+    "geometry": "aec898eebf4d57653ad8440a16c5bdcc5e150c587b4220971f7d4133f5ffa540",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-fixed-3-f050-base",
+    "geometry": "f2e3ee1acd3a8bf39d98f717d9f277d208666655a3c89cf9136406b977fd021b",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-fixed-3-f066-base",
+    "geometry": "8e2766aa9b22bbbb52699bc24f7980a32542cda76b1825bb9d3b0aeee4daf3e2",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-fixed-3-f081-base",
+    "geometry": "7f45494314f995e2a5a91be49bef28faa560996c720ba493dab4cffd6e5f64d2",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-fixed-3-f094-base",
+    "geometry": "e515468e2c1de0f4e3e6740d341c495d0c3cd95408abee7adc34a7e69ff785df",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-fixed-3-f110-base",
+    "geometry": "504b3c93114e9b78067ba8421667c5b4d6c9daf44a586c5fb2ab2e887d8b71b7",
+    "label": "good",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-fixed-4-f035-base",
+    "geometry": "54e38b2773c0b39498818be76f0d426a398ce8fd36f01c33458f44ca4d8b2f8d",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-fixed-4-f050-base",
+    "geometry": "8659db86b7143989b0e2352703be36de0fbd4b9ab9c55820f7de64f894231a51",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-fixed-4-f066-base",
+    "geometry": "eb15c9499de0fd5f00b5f894a3e05db1466acd727c4f7ed02b58d4d25e966318",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-fixed-4-f081-base",
+    "geometry": "8bc0eb1e2e979c62c2ac0785823a3b74dda902ff278d2d36a7e21ca588fd406c",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-fixed-4-f094-base",
+    "geometry": "92fbfa7b264e8f12ff9ff1423eb3e7ad4b68b5bb10d0bb0915293d02251b24c7",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-fixed-4-f110-base",
+    "geometry": "8baa5d969992d4fbaff357bbaa3abfd32e8e92c16b936df7278c8473a016471a",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-step-2-4-f048-base",
+    "geometry": "6e64c1de6054f9c952d6730c11dbb7cc588456a5957d920869dc09175fc6032a",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-step-2-4-f059-base",
+    "geometry": "cba992b979678bca8f4c9cce2a418b9a967337e34ac6ff5b83ac252fbd6a5816",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-step-2-4-f066-base",
+    "geometry": "b9514c6388c6c49c94c523a20912b873b764888e276741a494afb63716e9561c",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-step-2-4-f076-base",
+    "geometry": "c9dddd595677bcd438f4cee92bdd170da7cb793843f271616776ebaf45585d15",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-step-2-4-f087-base",
+    "geometry": "6a0bd15d536048aba2d96894d978a292e23c898afcc2f7b2b72838d938a6fa4c",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-step-4-2-f048-base",
+    "geometry": "caec9844bdc7491b67b5ab5087d5636b2130b20029cbce73c0a9d671690fa587",
+    "label": "over",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-step-4-2-f059-base",
+    "geometry": "a010f5832f9091315306a3a89f3035c9d2ac6712ac8a98a425f5277207e1cbde",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-step-4-2-f066-base",
+    "geometry": "dd5624e32f8730706a3601c4430ac1915fc36b57d036e50f8937426d9a7f5474",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-step-4-2-f076-base",
+    "geometry": "bc066073eaeedc26a6e155245aff16a85f3f91d6e4653c11531b8a15168de0ee",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  },
+  {
+    "image_id": "straight-step-4-2-f087-base",
+    "geometry": "35931788c0ca8974c5d8ccb19392919a3b5ce91c6559c1ae254f7e942f4e80cf",
+    "label": "under",
+    "pattern": "line",
+    "target": 0.47044014392900224
+  }
+]

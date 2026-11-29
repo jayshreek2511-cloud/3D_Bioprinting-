@@ -1,0 +1,35 @@
+{
+  "samples": 3600,
+  "domain_medians": {
+    "real": {
+      "mean_r": 161.51146962691325,
+      "mean_g": 162.61585220025512,
+      "mean_b": 159.7666115274235,
+      "brightness": 158.36267338966837,
+      "contrast": 58.794042875660836,
+      "edge_fraction": 0.027383609693877552,
+      "laplacian_variance": 95.64685762012962,
+      "gray_entropy": 6.603195910412104,
+      "horizontal_texture": 1.8506366111467007,
+      "mean_corner_gray": 194.42394770408163,
+      "corner_near_black": 0.0,
+      "corner_low_sat_fraction": 0.5,
+      "low_sat_corner_gray": 217.77981505102042
+    },
+    "synthetic": {
+      "mean_r": 174.2003946109694,
+      "mean_g": 168.45705117984693,
+      "mean_b": 167.9663683832908,
+      "brightness": 162.64456114477042,
+      "contrast": 56.56367335598849,
+      "edge_fraction": 0.017338966836734693,
+      "laplacian_variance": 221.86884163598725,
+      "gray_entropy": 4.002849233893791,
+      "horizontal_texture": 1.2262071588725176,
+      "mean_corner_gray": 178.78810586734693,
+      "corner_near_black": 0.0,
+      "corner_low_sat_fraction": 0.7401147959183674,
+      "low_sat_corner_gray": 206.0979076194236
+    }
+  }
+}

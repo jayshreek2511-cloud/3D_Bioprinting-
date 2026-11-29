@@ -1,0 +1,10 @@
+{
+  "test_queries": 1200,
+  "train_comparators": 488316,
+  "applicable_queries": 866,
+  "candidate_pairs": 202578,
+  "exported_pairs": 6142,
+  "radius": 3,
+  "hashes": "64-bit grayscale difference",
+  "identical_decoded_content_excluded": true
+}

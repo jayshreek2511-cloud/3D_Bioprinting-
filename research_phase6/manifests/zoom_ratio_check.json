@@ -1,0 +1,394 @@
+[
+  {
+    "geometry": "d3409c3d6b8f50ef52e8c5c12269671d2c94767d1396da33bf4a1f13c0dc82da",
+    "base_width": 11.623768833107825,
+    "zoom_width": 13.0415033051398,
+    "base_width_over_bore": 0.7723310890680858,
+    "zoom_width_over_bore": 0.7535054788740067
+  },
+  {
+    "geometry": "f65c3e53226aa2016dbe47b293ca02a6cbc2f860245da02a96e4ba9283e6a322",
+    "base_width": 11.76979878425772,
+    "zoom_width": 12.697688799721888,
+    "base_width_over_bore": 0.7820339206391094,
+    "zoom_width_over_bore": 0.7336407357161644
+  },
+  {
+    "geometry": "159852e62c553359b4801c532fb7b3f72a4e1c99fb592ca5a0b28904bd256ca5",
+    "base_width": 11.431180724887028,
+    "zoom_width": 13.081925772056863,
+    "base_width_over_bore": 0.7595347417302009,
+    "zoom_width_over_bore": 0.755840988023447
+  },
+  {
+    "geometry": "a12e7d9514b246a9cc3a2fa36e4b54a559928e430e5960ad9636e913fcec8007",
+    "base_width": 11.96303371519498,
+    "zoom_width": 13.727468921971543,
+    "base_width_over_bore": 0.7948732455430673,
+    "zoom_width_over_bore": 0.7931388584398577
+  },
+  {
+    "geometry": "53d5ff0ffa00ed8da28950ccf9c03e86014329387867028d2d65e755b1e95617",
+    "base_width": 11.295547487194975,
+    "zoom_width": 13.076338699339644,
+    "base_width_over_bore": 0.7505227106338695,
+    "zoom_width_over_bore": 0.755518180920248
+  },
+  {
+    "geometry": "dab440fc0dc9a45867c6a3835e6ce3becbd6ad8f428f52deb38004a7be3d8bf3",
+    "base_width": 11.195034302245478,
+    "zoom_width": 12.768032643368793,
+    "base_width_over_bore": 0.7438442005299318,
+    "zoom_width_over_bore": 0.7377050272593111
+  },
+  {
+    "geometry": "16bc09126ff92865b3d6597ad3ddea463bf40dffc56b5be340c6a99b078b3892",
+    "base_width": 13.805502701998632,
+    "zoom_width": 15.201648509700828,
+    "base_width_over_bore": 0.9172944756607152,
+    "zoom_width_over_bore": 0.8783132720184258
+  },
+  {
+    "geometry": "bac8e581d54ae4d349e60cf8b54e447d2e77f53134744f79a4452b3077c3aecd",
+    "base_width": 13.99608361195886,
+    "zoom_width": 15.560170125584332,
+    "base_width_over_bore": 0.9299574564768791,
+    "zoom_width_over_bore": 0.8990277552756216
+  },
+  {
+    "geometry": "15222935a08309057b8fc172c480d7b03bc7155d667f17b19973280575e67625",
+    "base_width": 14.599825625375447,
+    "zoom_width": 16.228348601561216,
+    "base_width_over_bore": 0.9700725631546778,
+    "zoom_width_over_bore": 0.9376334382811874
+  },
+  {
+    "geometry": "bfbbf3be340806918d9f11b4bbe105387f1dfcfb7233ec0cb3dec6a626595c3a",
+    "base_width": 13.038514142699679,
+    "zoom_width": 15.141448716927721,
+    "base_width_over_bore": 0.866332595928654,
+    "zoom_width_over_bore": 0.8748350783914888
+  },
+  {
+    "geometry": "3f8e42e09bdcb745d37e8183e4ebd4b828a2a20dc37b78f70d0c2fc29fae03ee",
+    "base_width": 13.529958484071706,
+    "zoom_width": 15.756516152131102,
+    "base_width_over_bore": 0.8989861826299927,
+    "zoom_width_over_bore": 0.9103721381505486
+  },
+  {
+    "geometry": "50c8f893c1d1f873cd1db4effa7fb16f84955931681e22bbabb15c36036a36f1",
+    "base_width": 14.148480612935739,
+    "zoom_width": 16.130673564391017,
+    "base_width_over_bore": 0.9400833410694854,
+    "zoom_width_over_bore": 0.9319900186588529
+  },
+  {
+    "geometry": "bb466c21e55701e20795785e405ad51d9834377b32123e3e9d5175ae1e36e83d",
+    "base_width": 18.02819907567502,
+    "zoom_width": 21.178112786082394,
+    "base_width_over_bore": 1.1978678194626124,
+    "zoom_width_over_bore": 1.2236184466736733
+  },
+  {
+    "geometry": "f3b0146804739b6d7c475d258ad1f2b9e16926e22f5d141037b83e80d4cea063",
+    "base_width": 17.54692060646683,
+    "zoom_width": 19.971251368165106,
+    "base_width_over_bore": 1.1658896951893687,
+    "zoom_width_over_bore": 1.15388900909542
+  },
+  {
+    "geometry": "2e34c0d22830ae868a6976a8433ac5867f1c0d7c6a131baa9c6216e27b197fac",
+    "base_width": 17.141129897846813,
+    "zoom_width": 19.78252713731001,
+    "base_width_over_bore": 1.1389272887253359,
+    "zoom_width_over_bore": 1.142984994533728
+  },
+  {
+    "geometry": "f1d758ecdfead8b28eb431270357d7a85f594a0c7ebe0d3be256ca7299291bd2",
+    "base_width": 18.327723432434386,
+    "zoom_width": 20.797105106744347,
+    "base_width_over_bore": 1.2177694517111377,
+    "zoom_width_over_bore": 1.2016047748478844
+  },
+  {
+    "geometry": "82fb3fed2932d2299913f23b65c0e1d2ebd0892d1ec5eb862e477c27e8c0cd14",
+    "base_width": 17.118132687287687,
+    "zoom_width": 19.59810673306275,
+    "base_width_over_bore": 1.1373992593114965,
+    "zoom_width_over_bore": 1.132329644321019
+  },
+  {
+    "geometry": "6c47762dd5f3349e17125057574a8e737ac7d3d630cec925e229963276b98c4b",
+    "base_width": 16.12724724608018,
+    "zoom_width": 18.11515551561248,
+    "base_width_over_bore": 1.0715607483313285,
+    "zoom_width_over_bore": 1.0466484278916772
+  },
+  {
+    "geometry": "89040907ccf31cb65e273de7ad351efff8d92457af270f37dec8a200a61099a2",
+    "base_width": 11.293465725533128,
+    "zoom_width": 13.082197764148203,
+    "base_width_over_bore": 0.75038438981258,
+    "zoom_width_over_bore": 0.7558567030469562
+  },
+  {
+    "geometry": "309b26dc99f5c8eec15e41972edb13c003b6ba09a4efac059e9a0abc1b0ae509",
+    "base_width": 11.181690008702397,
+    "zoom_width": 13.369038039808084,
+    "base_width_over_bore": 0.7429575506908868,
+    "zoom_width_over_bore": 0.7724296175503225
+  },
+  {
+    "geometry": "1c16ba6835e1b6c56e582e081c115f3f48c3844359c9abf439f92ad8afb59a0c",
+    "base_width": 10.839758029588404,
+    "zoom_width": 13.080543970481017,
+    "base_width_over_bore": 0.7202381813014915,
+    "zoom_width_over_bore": 0.7557611509806035
+  },
+  {
+    "geometry": "be84c7d7bf810f59ba84ebdbc530ced9c8b81b19a29e11609775f6546329a589",
+    "base_width": 17.100884049048645,
+    "zoom_width": 20.525111055646377,
+    "base_width_over_bore": 1.1362531887256675,
+    "zoom_width_over_bore": 1.1858896381088027
+  },
+  {
+    "geometry": "6d2d3b91b7c7b32fb4ebb3d2ab99718b2ccacd4d5f079f69d82688bc63aa6534",
+    "base_width": 18.02566336679204,
+    "zoom_width": 20.206291085769323,
+    "base_width_over_bore": 1.1976993365177715,
+    "zoom_width_over_bore": 1.167469016769687
+  },
+  {
+    "geometry": "e62b10bb7190abdd63743db2cb63da8dd76a5d11a37b90fac5558b814ede6239",
+    "base_width": 17.551148536139923,
+    "zoom_width": 19.96697371812955,
+    "base_width_over_bore": 1.166170616255144,
+    "zoom_width_over_bore": 1.1536418571633857
+  },
+  {
+    "geometry": "f06bd0a2a75a9585f06766e3cc3bee3c7bfff3e43e3c95f0d9e58efa38934e16",
+    "base_width": 16.0291033040596,
+    "zoom_width": 19.106186893033033,
+    "base_width_over_bore": 1.0650396604884345,
+    "zoom_width_over_bore": 1.1039077449466475
+  },
+  {
+    "geometry": "a4cdab2622517c891b7579c0274ea83725e88d5048f75e23465b83ceed13553c",
+    "base_width": 16.797487454265514,
+    "zoom_width": 19.378825269264695,
+    "base_width_over_bore": 1.116094269029933,
+    "zoom_width_over_bore": 1.1196601091822111
+  },
+  {
+    "geometry": "550ac688439cc60a3cfe01d32cbb090dd50f8ae862084434563c46d081cb344c",
+    "base_width": 13.89825269643833,
+    "zoom_width": 14.901044566565334,
+    "base_width_over_bore": 0.9234571674042603,
+    "zoom_width_over_bore": 0.8609451271946265
+  },
+  {
+    "geometry": "784432ea35b620d3bf01d730463e4b0f679089b83f11bb1097b909fafb9bc188",
+    "base_width": 11.621378699712228,
+    "zoom_width": 13.726218627142316,
+    "base_width_over_bore": 0.772172278758371,
+    "zoom_width_over_bore": 0.7930666195282853
+  },
+  {
+    "geometry": "2e88bc7f240cdb02bd67d4e981e5093baf3aa090fb85a54aeaaee7926cc8cae7",
+    "base_width": 10.832731764489628,
+    "zoom_width": 12.703971746798096,
+    "base_width_over_bore": 0.7197713273014049,
+    "zoom_width_over_bore": 0.7340037487012957
+  },
+  {
+    "geometry": "9a4e2419bac64538d9d83c7b5ae6f6d52d8e24b4194dcbc5022c649dacb9294f",
+    "base_width": 10.840318921782995,
+    "zoom_width": 12.698575367334177,
+    "base_width_over_bore": 0.7202754492896731,
+    "zoom_width_over_bore": 0.7336919593778559
+  },
+  {
+    "geometry": "94b32c2848a45eac653f59da6b1c236377b3c8f1b0cdfdee555f40d6a39f802b",
+    "base_width": 10.841433926708856,
+    "zoom_width": 12.147780100636982,
+    "base_width_over_bore": 0.7203495348105632,
+    "zoom_width_over_bore": 0.7018683849414151
+  },
+  {
+    "geometry": "39eec69a08dff4cc6d9005d73d672b6f73142d3d163a684c95ae39da73d40ab5",
+    "base_width": 10.84322879693648,
+    "zoom_width": 13.076685402745461,
+    "base_width_over_bore": 0.7204687933830228,
+    "zoom_width_over_bore": 0.7555382125768535
+  },
+  {
+    "geometry": "30c1a0de2370a97952183432a65500348616502a19fe47cc847697f25d86ad4c",
+    "base_width": 10.843429171278139,
+    "zoom_width": 12.423138407243314,
+    "base_width_over_bore": 0.7204821070797882,
+    "zoom_width_over_bore": 0.717777899958719
+  },
+  {
+    "geometry": "09d994c48f6a4c96d97727da18d3d14fa2ce1c30b7ce0b190e4c2d1bca11a589",
+    "base_width": 10.477119750553719,
+    "zoom_width": 12.41691370922139,
+    "base_width_over_bore": 0.6961430000392063,
+    "zoom_width_over_bore": 0.7174182524584183
+  },
+  {
+    "geometry": "1b24cc14fc17058f3e2c6df340b38f17f4f545e36da82502d0c4cecae1f62d6d",
+    "base_width": 13.06782551241023,
+    "zoom_width": 15.301206972128497,
+    "base_width_over_bore": 0.868280164089692,
+    "zoom_width_over_bore": 0.8840655112467022
+  },
+  {
+    "geometry": "6ee21076a0cf87b4a0aff8dfcd8f03f22f99062ef6e1f1f2cb1010ff32c0d888",
+    "base_width": 13.348648863133679,
+    "zoom_width": 15.30463689412262,
+    "base_width_over_bore": 0.8869392244524746,
+    "zoom_width_over_bore": 0.8842636835704145
+  },
+  {
+    "geometry": "98636e92eddd9fdaa54a46771233d33cfa724fd16330020e49e2b00a603b27c0",
+    "base_width": 13.070311419277463,
+    "zoom_width": 15.11437053630641,
+    "base_width_over_bore": 0.8684453379834315,
+    "zoom_width_over_bore": 0.8732705687656654
+  },
+  {
+    "geometry": "6fadc821e3c923fb219245d0f0a1716a497dd3a18ebff7db9a6818fb3ce1dd6b",
+    "base_width": 13.069346519057357,
+    "zoom_width": 15.301536295432633,
+    "base_width_over_bore": 0.8683812260375956,
+    "zoom_width_over_bore": 0.8840845387244538
+  },
+  {
+    "geometry": "3c75e1b3f0bf298d798c9454659cdb00b93f97c888fe75cc0a5e2453080fa737",
+    "base_width": 13.073515923700867,
+    "zoom_width": 14.924284632546602,
+    "base_width_over_bore": 0.8686582584592931,
+    "zoom_width_over_bore": 0.8622878801454598
+  },
+  {
+    "geometry": "9f5811e98a0e3719319598a3551d3fcdfd58de6c4503355daccc0e4d44a8403c",
+    "base_width": 13.06698130541233,
+    "zoom_width": 14.927340281350151,
+    "base_width_over_bore": 0.8682240714987735,
+    "zoom_width_over_bore": 0.8624644278992821
+  },
+  {
+    "geometry": "6c75acd6d64168f7082ab06e8be98839f691ebebafa5df3825f3c53836d23827",
+    "base_width": 16.885805675138233,
+    "zoom_width": 19.381889500698698,
+    "base_width_over_bore": 1.1219624954795933,
+    "zoom_width_over_bore": 1.1198371528189788
+  },
+  {
+    "geometry": "ae51c583d06ae717159e4a9e224e427a3f1af9497d36deed39848242bc05d6f8",
+    "base_width": 16.23034501778504,
+    "zoom_width": 19.384372838916015,
+    "base_width_over_bore": 1.0784109890273161,
+    "zoom_width_over_bore": 1.1199806338969545
+  },
+  {
+    "geometry": "f1cfde40a40c67dbcf83e62a97ec4e35c341dea33532c08be4046f68e8168e63",
+    "base_width": 17.155310722951995,
+    "zoom_width": 19.38476973190133,
+    "base_width_over_bore": 1.1398695211677237,
+    "zoom_width_over_bore": 1.1200035653820726
+  },
+  {
+    "geometry": "a47186b15c7359c8c62cb1f90b4786856b2ae6e4611a00e61415041f84455d4c",
+    "base_width": 17.155486909085724,
+    "zoom_width": 19.384683821347267,
+    "base_width_over_bore": 1.139881227700303,
+    "zoom_width_over_bore": 1.1199986016848926
+  },
+  {
+    "geometry": "7292af8ce7a07d9c267b8768597d13afc42476778c2e5d25206c106df559e1f6",
+    "base_width": 16.2262580649746,
+    "zoom_width": 19.384749062478882,
+    "base_width_over_bore": 1.0781394350450944,
+    "zoom_width_over_bore": 1.1200023711544829
+  },
+  {
+    "geometry": "32839de592b952673d5af72c013d3f473f600b2eb22873890dc60c60ea9b9580",
+    "base_width": 17.15413125186317,
+    "zoom_width": 19.3836112600441,
+    "base_width_over_bore": 1.1397911522493773,
+    "zoom_width_over_bore": 1.1199366317724173
+  },
+  {
+    "geometry": "7ba09716cf6c35be7a018a224981f6d2e845fb9ceffeb4e897c6c7e1f04583b8",
+    "base_width": 10.838693071292578,
+    "zoom_width": 12.701538862678262,
+    "base_width_over_bore": 0.720167421084884,
+    "zoom_width_over_bore": 0.733863182735021
+  },
+  {
+    "geometry": "58ba89be573babe22faf0e87594a54a2ff3410ce7d35403e9c972c6063854c3d",
+    "base_width": 10.84571767418539,
+    "zoom_width": 12.155827873889613,
+    "base_width_over_bore": 0.7206341646411584,
+    "zoom_width_over_bore": 0.7023333651738859
+  },
+  {
+    "geometry": "7339ac18d9a80bea87d7d3992d6bd18185e489b63d99e2bc2603047ea2bff5d0",
+    "base_width": 10.479900930467927,
+    "zoom_width": 11.768272104364051,
+    "base_width_over_bore": 0.6963277930906576,
+    "zoom_width_over_bore": 0.6799413610564118
+  },
+  {
+    "geometry": "c048ceff69e7d255724a4a8931e90ce2875f9238305f04c6615311b9cf9c003a",
+    "base_width": 15.865224048763146,
+    "zoom_width": 18.087892839845296,
+    "base_width_over_bore": 1.054150847614053,
+    "zoom_width_over_bore": 1.0450732585972569
+  },
+  {
+    "geometry": "413d3b6fa741f33303edf08b263cbcb49d20d323242fd07cabcb93ca27e3ae54",
+    "base_width": 16.2291145874053,
+    "zoom_width": 19.383174574771232,
+    "base_width_over_bore": 1.0783292341637385,
+    "zoom_width_over_bore": 1.119911401188339
+  },
+  {
+    "geometry": "aaf0b9c91e58530137d6bfd957d1940930dede05696c5e8e2b76cf4428c7b4ae",
+    "base_width": 16.230515889138452,
+    "zoom_width": 19.38286690497592,
+    "base_width_over_bore": 1.0784223424239954,
+    "zoom_width_over_bore": 1.1198936247962292
+  },
+  {
+    "geometry": "7d745f36f05234137e11346fe8f2b992d617a489f3c185ca576d849728ebc97b",
+    "base_width": 17.155296872892205,
+    "zoom_width": 19.38462769374113,
+    "base_width_over_bore": 1.1398686009126915,
+    "zoom_width_over_bore": 1.119995358772036
+  },
+  {
+    "geometry": "880d9ff2dba7c8b4cea33e97cbe703212ef0431ce3b573e1a744e2df78d354d6",
+    "base_width": 16.231484165104582,
+    "zoom_width": 18.87724380541816,
+    "base_width_over_bore": 1.0784866786683045,
+    "zoom_width_over_bore": 1.090679985321716
+  },
+  {
+    "geometry": "4061c13011ef167671c71cbf5f76ed0976cc643bd3f5d9cada3cf4b9fad85575",
+    "base_width": 13.537642651155755,
+    "zoom_width": 13.999331974735053,
+    "base_width_over_bore": 0.8994967503484165,
+    "zoom_width_over_bore": 0.8088464264224524
+  },
+  {
+    "geometry": "b846646b4049c9f2929db74c3906f7c7886837822238a6bdfdaecc37b6f21131",
+    "base_width": 10.843912831175757,
+    "zoom_width": 12.702038951641974,
+    "base_width_over_bore": 0.720514243435976,
+    "zoom_width_over_bore": 0.7338920766259526
+  }
+]

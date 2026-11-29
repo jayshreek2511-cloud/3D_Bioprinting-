@@ -1,0 +1,26 @@
+[
+  {
+    "bake_id": "controls_scale-2-f01-f96-r50",
+    "emitter_scale": 2.0,
+    "data": [
+      "FINISHED"
+    ],
+    "mesh": [
+      "FINISHED"
+    ],
+    "seconds": 7.636618699999417,
+    "bytes": 4067696
+  },
+  {
+    "bake_id": "controls_scale-4-f01-f96-r50",
+    "emitter_scale": 4.0,
+    "data": [
+      "FINISHED"
+    ],
+    "mesh": [
+      "FINISHED"
+    ],
+    "seconds": 8.662035800000012,
+    "bytes": 16858952
+  }
+]

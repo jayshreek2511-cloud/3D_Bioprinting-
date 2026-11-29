@@ -1,0 +1,12 @@
+{"bake": "parallel_tight-fixed-2", "seconds": 26.377452799999446, "results": [["FINISHED"], ["FINISHED"]], "path_length": 188.0, "end": 248, "points": [[-29, -7, 0], [29, -7, 0], [29, 0, 0], [-29, 0, 0], [-29, 7, 0], [29, 7, 0]]}
+{"bake": "parallel_tight-fixed-2", "frame": 233, "status": "cryptomatte", "path": "simulation/buffers/parallel_tight-fixed-2-f233.exr", "image_id": "parallel_tight-fixed-2-f233-base"}
+{"bake": "parallel_tight-fixed-3", "seconds": 26.111558499998864, "results": [["FINISHED"], ["FINISHED"]], "path_length": 188.0, "end": 248, "points": [[-29, -7, 0], [29, -7, 0], [29, 0, 0], [-29, 0, 0], [-29, 7, 0], [29, 7, 0]]}
+{"bake": "parallel_tight-fixed-3", "frame": 233, "status": "cryptomatte", "path": "simulation/buffers/parallel_tight-fixed-3-f233.exr", "image_id": "parallel_tight-fixed-3-f233-base"}
+{"bake": "parallel_tight-fixed-4", "seconds": 24.252948000001197, "results": [["FINISHED"], ["FINISHED"]], "path_length": 188.0, "end": 248, "points": [[-29, -7, 0], [29, -7, 0], [29, 0, 0], [-29, 0, 0], [-29, 7, 0], [29, 7, 0]]}
+{"bake": "parallel_tight-fixed-4", "frame": 233, "status": "cryptomatte", "path": "simulation/buffers/parallel_tight-fixed-4-f233.exr", "image_id": "parallel_tight-fixed-4-f233-base"}
+{"bake": "parallel_tight-step-2-4", "seconds": 21.332040100000086, "results": [["FINISHED"], ["FINISHED"]], "path_length": 188.0, "end": 248, "points": [[-29, -7, 0], [29, -7, 0], [29, 0, 0], [-29, 0, 0], [-29, 7, 0], [29, 7, 0]]}
+{"bake": "parallel_tight-step-2-4", "frame": 158, "status": "cryptomatte", "path": "simulation/buffers/parallel_tight-step-2-4-f158.exr", "image_id": "parallel_tight-step-2-4-f158-base"}
+{"bake": "parallel_tight-step-4-2", "seconds": 24.452237599998625, "results": [["FINISHED"], ["FINISHED"]], "path_length": 188.0, "end": 248, "points": [[-29, -7, 0], [29, -7, 0], [29, 0, 0], [-29, 0, 0], [-29, 7, 0], [29, 7, 0]]}
+{"bake": "parallel_tight-step-4-2", "frame": 158, "status": "cryptomatte", "path": "simulation/buffers/parallel_tight-step-4-2-f158.exr", "image_id": "parallel_tight-step-4-2-f158-base"}
+{"bake": "parallel_tight-step-3-2", "seconds": 24.091040799999973, "results": [["FINISHED"], ["FINISHED"]], "path_length": 188.0, "end": 248, "points": [[-29, -7, 0], [29, -7, 0], [29, 0, 0], [-29, 0, 0], [-29, 7, 0], [29, 7, 0]]}
+{"bake": "parallel_tight-step-3-2", "frame": 158, "status": "cryptomatte", "path": "simulation/buffers/parallel_tight-step-3-2-f158.exr", "image_id": "parallel_tight-step-3-2-f158-base"}

@@ -1,0 +1,12 @@
+{
+  "official_seed": 13939763,
+  "training_seeds": [42, 43, 44],
+  "initial_epoch_cap": 6,
+  "early_stopping_patience": 3,
+  "batch_size": 128,
+  "budget_gpu_hours": 24,
+  "official_test_used": false,
+  "resnet18_url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+  "dinov2_url": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth",
+  "dinov2_source": "https://github.com/facebookresearch/dinov2"
+}

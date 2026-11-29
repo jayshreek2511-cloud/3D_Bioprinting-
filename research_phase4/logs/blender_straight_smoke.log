@@ -1,0 +1,12 @@
+00:01.750  blend            | Read blend: "<LOCAL_WORKSPACE>\research_phase4\simulation\working.blend"
+00:10.687  reports          | Fluid: Bake Data complete (8.60s)
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+00:11.906  reports          | Fluid: Bake Mesh complete (1.18s)
+00:12.187  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\smoke-straight-fixed-3-f050-base.png'
+00:12.297  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\smoke-straight-fixed-3-f050-color.png'
+00:12.422  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\smoke-straight-fixed-3-f110-base.png'
+00:12.531  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\smoke-straight-fixed-3-f110-color.png'
+00:12.578  reports          | Fluid: Free Mesh complete (0.03s)
+00:12.687  reports          | Fluid: Free Data complete (0.06s)
+
+Blender quit

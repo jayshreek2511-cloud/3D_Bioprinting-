@@ -1,0 +1,686 @@
+{
+  "samples": 3600,
+  "samples_per_stratum": 300,
+  "strata_medians": {
+    "real/infill/good": {
+      "mean_r": {
+        "n": 300,
+        "median": 148.4027722417092
+      },
+      "mean_g": {
+        "n": 300,
+        "median": 150.6078105070153
+      },
+      "mean_b": {
+        "n": 300,
+        "median": 146.38810387436223
+      },
+      "brightness": {
+        "n": 300,
+        "median": 144.53419961734693
+      },
+      "contrast": {
+        "n": 300,
+        "median": 55.74987540011517
+      },
+      "edge_fraction": {
+        "n": 300,
+        "median": 0.02206234056122449
+      },
+      "laplacian_variance": {
+        "n": 300,
+        "median": 44.36546995658668
+      },
+      "gray_entropy": {
+        "n": 300,
+        "median": 6.625791010152305
+      },
+      "horizontal_texture": {
+        "n": 300,
+        "median": 1.5538617072389493
+      },
+      "mean_corner_gray": {
+        "n": 300,
+        "median": 168.87069515306123
+      },
+      "corner_near_black": {
+        "n": 300,
+        "median": 0.0
+      },
+      "corner_low_sat_fraction": {
+        "n": 300,
+        "median": 0.25
+      },
+      "low_sat_corner_gray": {
+        "n": 285,
+        "median": 219.14663143989432
+      }
+    },
+    "real/infill/over": {
+      "mean_r": {
+        "n": 300,
+        "median": 101.14405293367346
+      },
+      "mean_g": {
+        "n": 300,
+        "median": 150.1650290975765
+      },
+      "mean_b": {
+        "n": 300,
+        "median": 117.60746173469389
+      },
+      "brightness": {
+        "n": 300,
+        "median": 132.96381736288265
+      },
+      "contrast": {
+        "n": 300,
+        "median": 55.232445886480455
+      },
+      "edge_fraction": {
+        "n": 300,
+        "median": 0.016501913265306124
+      },
+      "laplacian_variance": {
+        "n": 300,
+        "median": 23.07050954297601
+      },
+      "gray_entropy": {
+        "n": 300,
+        "median": 6.5423747645022985
+      },
+      "horizontal_texture": {
+        "n": 300,
+        "median": 1.3359324951953875
+      },
+      "mean_corner_gray": {
+        "n": 300,
+        "median": 157.35076530612247
+      },
+      "corner_near_black": {
+        "n": 300,
+        "median": 0.0
+      },
+      "corner_low_sat_fraction": {
+        "n": 300,
+        "median": 0.25
+      },
+      "low_sat_corner_gray": {
+        "n": 276,
+        "median": 217.91964285714283
+      }
+    },
+    "real/infill/under": {
+      "mean_r": {
+        "n": 300,
+        "median": 140.06065648915816
+      },
+      "mean_g": {
+        "n": 300,
+        "median": 148.23122608418367
+      },
+      "mean_b": {
+        "n": 300,
+        "median": 139.81306800063777
+      },
+      "brightness": {
+        "n": 300,
+        "median": 142.34504544005102
+      },
+      "contrast": {
+        "n": 300,
+        "median": 56.123740428450276
+      },
+      "edge_fraction": {
+        "n": 300,
+        "median": 0.02863919005102041
+      },
+      "laplacian_variance": {
+        "n": 300,
+        "median": 156.87438957038793
+      },
+      "gray_entropy": {
+        "n": 300,
+        "median": 6.710770960655367
+      },
+      "horizontal_texture": {
+        "n": 300,
+        "median": 1.9142576873798847
+      },
+      "mean_corner_gray": {
+        "n": 300,
+        "median": 172.1159119897959
+      },
+      "corner_near_black": {
+        "n": 300,
+        "median": 0.0
+      },
+      "corner_low_sat_fraction": {
+        "n": 300,
+        "median": 0.25191326530612246
+      },
+      "low_sat_corner_gray": {
+        "n": 287,
+        "median": 218.69770408163265
+      }
+    },
+    "real/line/good": {
+      "mean_r": {
+        "n": 300,
+        "median": 176.39269770408163
+      },
+      "mean_g": {
+        "n": 300,
+        "median": 163.6861945950255
+      },
+      "mean_b": {
+        "n": 300,
+        "median": 161.44543207908163
+      },
+      "brightness": {
+        "n": 300,
+        "median": 167.78666095344386
+      },
+      "contrast": {
+        "n": 300,
+        "median": 60.854622810311724
+      },
+      "edge_fraction": {
+        "n": 300,
+        "median": 0.03093112244897959
+      },
+      "laplacian_variance": {
+        "n": 300,
+        "median": 147.59065294047286
+      },
+      "gray_entropy": {
+        "n": 300,
+        "median": 6.617280979755733
+      },
+      "horizontal_texture": {
+        "n": 300,
+        "median": 2.052230140935298
+      },
+      "mean_corner_gray": {
+        "n": 300,
+        "median": 212.02072704081633
+      },
+      "corner_near_black": {
+        "n": 300,
+        "median": 0.0
+      },
+      "corner_low_sat_fraction": {
+        "n": 300,
+        "median": 0.7887436224489796
+      },
+      "low_sat_corner_gray": {
+        "n": 300,
+        "median": 216.86582320907291
+      }
+    },
+    "real/line/over": {
+      "mean_r": {
+        "n": 300,
+        "median": 155.2059948979592
+      },
+      "mean_g": {
+        "n": 300,
+        "median": 164.13230428890307
+      },
+      "mean_b": {
+        "n": 300,
+        "median": 161.48893893494898
+      },
+      "brightness": {
+        "n": 300,
+        "median": 160.50218231823982
+      },
+      "contrast": {
+        "n": 300,
+        "median": 62.17479563030006
+      },
+      "edge_fraction": {
+        "n": 300,
+        "median": 0.025928730867346938
+      },
+      "laplacian_variance": {
+        "n": 300,
+        "median": 68.59198861715944
+      },
+      "gray_entropy": {
+        "n": 300,
+        "median": 6.680176172213788
+      },
+      "horizontal_texture": {
+        "n": 300,
+        "median": 1.7719610826393337
+      },
+      "mean_corner_gray": {
+        "n": 300,
+        "median": 206.49186862244898
+      },
+      "corner_near_black": {
+        "n": 300,
+        "median": 0.0
+      },
+      "corner_low_sat_fraction": {
+        "n": 300,
+        "median": 0.75
+      },
+      "low_sat_corner_gray": {
+        "n": 300,
+        "median": 216.97119472789115
+      }
+    },
+    "real/line/under": {
+      "mean_r": {
+        "n": 300,
+        "median": 176.09089006696428
+      },
+      "mean_g": {
+        "n": 300,
+        "median": 172.44873046875
+      },
+      "mean_b": {
+        "n": 300,
+        "median": 175.8617167570153
+      },
+      "brightness": {
+        "n": 300,
+        "median": 174.43894491390307
+      },
+      "contrast": {
+        "n": 300,
+        "median": 60.03787542170601
+      },
+      "edge_fraction": {
+        "n": 300,
+        "median": 0.03622249681122449
+      },
+      "laplacian_variance": {
+        "n": 300,
+        "median": 246.27464039233365
+      },
+      "gray_entropy": {
+        "n": 300,
+        "median": 6.450622220195374
+      },
+      "horizontal_texture": {
+        "n": 300,
+        "median": 2.3722073190262654
+      },
+      "mean_corner_gray": {
+        "n": 300,
+        "median": 216.7590880102041
+      },
+      "corner_near_black": {
+        "n": 300,
+        "median": 0.0
+      },
+      "corner_low_sat_fraction": {
+        "n": 300,
+        "median": 1.0
+      },
+      "low_sat_corner_gray": {
+        "n": 300,
+        "median": 218.11272321428572
+      }
+    },
+    "synthetic/infill/good": {
+      "mean_r": {
+        "n": 300,
+        "median": 153.01671117665816
+      },
+      "mean_g": {
+        "n": 300,
+        "median": 143.80886280293367
+      },
+      "mean_b": {
+        "n": 300,
+        "median": 143.02121532206633
+      },
+      "brightness": {
+        "n": 300,
+        "median": 148.35607661033163
+      },
+      "contrast": {
+        "n": 300,
+        "median": 60.52655242033656
+      },
+      "edge_fraction": {
+        "n": 300,
+        "median": 0.017239317602040817
+      },
+      "laplacian_variance": {
+        "n": 300,
+        "median": 226.96909338054633
+      },
+      "gray_entropy": {
+        "n": 300,
+        "median": 4.157260750246989
+      },
+      "horizontal_texture": {
+        "n": 300,
+        "median": 1.2256766495836002
+      },
+      "mean_corner_gray": {
+        "n": 300,
+        "median": 164.04830994897958
+      },
+      "corner_near_black": {
+        "n": 300,
+        "median": 0.0
+      },
+      "corner_low_sat_fraction": {
+        "n": 300,
+        "median": 0.5
+      },
+      "low_sat_corner_gray": {
+        "n": 299,
+        "median": 206.14477040816325
+      }
+    },
+    "synthetic/infill/over": {
+      "mean_r": {
+        "n": 300,
+        "median": 157.1797871492347
+      },
+      "mean_g": {
+        "n": 300,
+        "median": 138.85217036033163
+      },
+      "mean_b": {
+        "n": 300,
+        "median": 128.51893335459184
+      },
+      "brightness": {
+        "n": 300,
+        "median": 140.71587013711735
+      },
+      "contrast": {
+        "n": 300,
+        "median": 57.38596627937127
+      },
+      "edge_fraction": {
+        "n": 300,
+        "median": 0.017249282525510203
+      },
+      "laplacian_variance": {
+        "n": 300,
+        "median": 185.38647728073553
+      },
+      "gray_entropy": {
+        "n": 300,
+        "median": 4.121409282242471
+      },
+      "horizontal_texture": {
+        "n": 300,
+        "median": 1.1650484465086484
+      },
+      "mean_corner_gray": {
+        "n": 300,
+        "median": 163.05867346938777
+      },
+      "corner_near_black": {
+        "n": 300,
+        "median": 0.0
+      },
+      "corner_low_sat_fraction": {
+        "n": 300,
+        "median": 0.5
+      },
+      "low_sat_corner_gray": {
+        "n": 299,
+        "median": 206.12445095168374
+      }
+    },
+    "synthetic/infill/under": {
+      "mean_r": {
+        "n": 300,
+        "median": 172.50877909757654
+      },
+      "mean_g": {
+        "n": 300,
+        "median": 153.3870475924745
+      },
+      "mean_b": {
+        "n": 300,
+        "median": 151.9823321906888
+      },
+      "brightness": {
+        "n": 300,
+        "median": 156.36091956313777
+      },
+      "contrast": {
+        "n": 300,
+        "median": 58.55351300947573
+      },
+      "edge_fraction": {
+        "n": 300,
+        "median": 0.0186344068877551
+      },
+      "laplacian_variance": {
+        "n": 300,
+        "median": 252.49473572790205
+      },
+      "gray_entropy": {
+        "n": 300,
+        "median": 4.101460128512489
+      },
+      "horizontal_texture": {
+        "n": 300,
+        "median": 1.3151525464445868
+      },
+      "mean_corner_gray": {
+        "n": 300,
+        "median": 171.38169642857144
+      },
+      "corner_near_black": {
+        "n": 300,
+        "median": 0.0
+      },
+      "corner_low_sat_fraction": {
+        "n": 300,
+        "median": 0.5919961734693877
+      },
+      "low_sat_corner_gray": {
+        "n": 300,
+        "median": 206.1121267951625
+      }
+    },
+    "synthetic/line/good": {
+      "mean_r": {
+        "n": 300,
+        "median": 179.6196388711735
+      },
+      "mean_g": {
+        "n": 300,
+        "median": 177.49881417410714
+      },
+      "mean_b": {
+        "n": 300,
+        "median": 178.18868582589283
+      },
+      "brightness": {
+        "n": 300,
+        "median": 176.79520089285717
+      },
+      "contrast": {
+        "n": 300,
+        "median": 55.67693021962775
+      },
+      "edge_fraction": {
+        "n": 300,
+        "median": 0.016222895408163265
+      },
+      "laplacian_variance": {
+        "n": 300,
+        "median": 225.068816703342
+      },
+      "gray_entropy": {
+        "n": 300,
+        "median": 3.4968608909839505
+      },
+      "horizontal_texture": {
+        "n": 300,
+        "median": 1.2172785874439462
+      },
+      "mean_corner_gray": {
+        "n": 300,
+        "median": 205.74713010204084
+      },
+      "corner_near_black": {
+        "n": 300,
+        "median": 0.0
+      },
+      "corner_low_sat_fraction": {
+        "n": 300,
+        "median": 0.9982461734693877
+      },
+      "low_sat_corner_gray": {
+        "n": 299,
+        "median": 206.08864795918367
+      }
+    },
+    "synthetic/line/over": {
+      "mean_r": {
+        "n": 300,
+        "median": 169.97856544961735
+      },
+      "mean_g": {
+        "n": 300,
+        "median": 169.14323580994898
+      },
+      "mean_b": {
+        "n": 300,
+        "median": 166.05057198660717
+      },
+      "brightness": {
+        "n": 300,
+        "median": 168.00940688775512
+      },
+      "contrast": {
+        "n": 300,
+        "median": 57.429031384098565
+      },
+      "edge_fraction": {
+        "n": 300,
+        "median": 0.01783721301020408
+      },
+      "laplacian_variance": {
+        "n": 300,
+        "median": 212.74264800732257
+      },
+      "gray_entropy": {
+        "n": 300,
+        "median": 3.6794422443456423
+      },
+      "horizontal_texture": {
+        "n": 300,
+        "median": 1.2108624279308136
+      },
+      "mean_corner_gray": {
+        "n": 300,
+        "median": 194.05739795918367
+      },
+      "corner_near_black": {
+        "n": 300,
+        "median": 0.0
+      },
+      "corner_low_sat_fraction": {
+        "n": 300,
+        "median": 0.8123405612244898
+      },
+      "low_sat_corner_gray": {
+        "n": 289,
+        "median": 206.08864795918367
+      }
+    },
+    "synthetic/line/under": {
+      "mean_r": {
+        "n": 300,
+        "median": 182.41077407525512
+      },
+      "mean_g": {
+        "n": 300,
+        "median": 179.8257832429847
+      },
+      "mean_b": {
+        "n": 300,
+        "median": 178.88418765943877
+      },
+      "brightness": {
+        "n": 300,
+        "median": 178.12642498405614
+      },
+      "contrast": {
+        "n": 300,
+        "median": 53.362622484470144
+      },
+      "edge_fraction": {
+        "n": 300,
+        "median": 0.01628268494897959
+      },
+      "laplacian_variance": {
+        "n": 300,
+        "median": 232.55501394498253
+      },
+      "gray_entropy": {
+        "n": 300,
+        "median": 3.383220842646033
+      },
+      "horizontal_texture": {
+        "n": 300,
+        "median": 1.215977338244715
+      },
+      "mean_corner_gray": {
+        "n": 300,
+        "median": 205.68080357142856
+      },
+      "corner_near_black": {
+        "n": 300,
+        "median": 0.0
+      },
+      "corner_low_sat_fraction": {
+        "n": 300,
+        "median": 0.9985650510204082
+      },
+      "low_sat_corner_gray": {
+        "n": 291,
+        "median": 206.08864795918367
+      }
+    }
+  },
+  "domain_medians": {
+    "real": {
+      "mean_r": 161.51146962691325,
+      "mean_g": 162.61585220025512,
+      "mean_b": 159.7666115274235,
+      "brightness": 158.36267338966837,
+      "contrast": 58.794042875660836,
+      "edge_fraction": 0.027383609693877552,
+      "laplacian_variance": 95.64685762012962,
+      "gray_entropy": 6.603195910412104,
+      "horizontal_texture": 1.8506366111467007,
+      "mean_corner_gray": 194.42394770408163,
+      "corner_near_black": 0.0,
+      "corner_low_sat_fraction": 0.5,
+      "low_sat_corner_gray": 217.77981505102042
+    },
+    "synthetic": {
+      "mean_r": 174.2003946109694,
+      "mean_g": 168.45705117984693,
+      "mean_b": 167.9663683832908,
+      "brightness": 162.64456114477042,
+      "contrast": 56.56367335598849,
+      "edge_fraction": 0.017338966836734693,
+      "laplacian_variance": 221.86884163598725,
+      "gray_entropy": 4.002849233893791,
+      "horizontal_texture": 1.2262071588725176,
+      "mean_corner_gray": 178.78810586734693,
+      "corner_near_black": 0.0,
+      "corner_low_sat_fraction": 0.7401147959183674,
+      "low_sat_corner_gray": 206.0979076194236
+    }
+  }
+}

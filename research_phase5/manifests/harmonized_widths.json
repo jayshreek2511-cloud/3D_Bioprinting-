@@ -1,0 +1,2718 @@
+[
+  {
+    "id": "A-fixed-1.5-f056-base",
+    "geometry": "ee57d57969d4c652d78ac323b033d7d09f047cc6b2e17279a48957f97dd2a669",
+    "split": "train",
+    "original": 9.0,
+    "stations": [
+      9.99988120979514,
+      8.99989440870679,
+      8.99989440870679
+    ],
+    "median": 8.99989440870679,
+    "sd": 0.4874915870784685,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-1.5-f072-base",
+    "geometry": "dda6b83ac03362f804174919e1cc5a958a85fa56a4492bb18459bd6782017d52",
+    "split": "train",
+    "original": 10.0,
+    "stations": [
+      9.99976854926576,
+      9.999768549265761,
+      9.99976854926576
+    ],
+    "median": 9.999768549265761,
+    "sd": 1.3240182150652123e-15,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-1.5-f096-base",
+    "geometry": "e747e0e83bcd292380d31492caf1f9025b80e603a6f48af2463f6477afe29fd0",
+    "split": "train",
+    "original": 10.0,
+    "stations": [
+      9.999874719254372,
+      9.999874719254372,
+      9.999874719254372
+    ],
+    "median": 9.999874719254372,
+    "sd": 0.0,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-1.5-f128-base",
+    "geometry": "7cb0cbbc962d4d50330d71bee09ac0f3461b958674ca3888fe7dc6c75548a1d1",
+    "split": "train",
+    "original": 10.0,
+    "stations": [
+      9.99967215031491,
+      9.999672150314908,
+      9.999672150314908
+    ],
+    "median": 9.999672150314908,
+    "sd": 2.808666774861361e-15,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-1.5-f220-base",
+    "geometry": "294d7b98b8363911c583fa354f6e67760b1ce7b00122b6350377a775a68b4c9a",
+    "split": "train",
+    "original": 8.0,
+    "stations": [
+      8.999934219153122,
+      null,
+      null
+    ],
+    "median": 8.999934219153122,
+    "sd": 2.5121479338940403e-15,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-1.5-f270-base",
+    "geometry": "f0cee4a379f66c91e7995f0a328c9cac7f2fe3e5972ca92794ab57eadc793517",
+    "split": "train",
+    "original": 11.0,
+    "stations": [
+      9.999498324226394,
+      10.999442582473769,
+      9.999498324226394
+    ],
+    "median": 9.999498324226394,
+    "sd": 0.49687629670038624,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-2-f056-base",
+    "geometry": "4f4e4cc207f45d567f811b7a19eb228364dab311e2d2f2b0ffd506371e6679db",
+    "split": "train",
+    "original": 9.5,
+    "stations": [
+      9.999872130066937,
+      8.999886337837276,
+      8.999886337837276
+    ],
+    "median": 9.999872130066935,
+    "sd": 0.496896935102111,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-2-f072-base",
+    "geometry": "f86349a10693ed9c3621aee8aa2e6fd8feb59a7f03e90db1b6bf97cde9ace7ce",
+    "split": "train",
+    "original": 10.0,
+    "stations": [
+      9.999718011218697,
+      9.999718011218697,
+      9.999718011218697
+    ],
+    "median": 9.999718011218697,
+    "sd": 0.0,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-2-f096-base",
+    "geometry": "47ef9b83a5acefb45860a2ab43b2d31d96bf833bc1fb258f1fac75347e5a7620",
+    "split": "train",
+    "original": 10.0,
+    "stations": [
+      9.999789228771029,
+      9.999789228771029,
+      9.999789228771029
+    ],
+    "median": 9.999789228771029,
+    "sd": 0.0,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-2-f128-base",
+    "geometry": "02bbc81d6d0f5b156a8c473b4453974e457b826fbd32a2bb6e65a802fa2afa5e",
+    "split": "train",
+    "original": 10.0,
+    "stations": [
+      10.499585187198834,
+      9.999607019451526,
+      9.999607019451526
+    ],
+    "median": 9.999607019451526,
+    "sd": 0.3726617234495904,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-2-f172-base",
+    "geometry": "f0ec629603cbb286db9d51622fa79b02c8fb877283c33929e7125f09f7554083",
+    "split": "train",
+    "original": 12.0,
+    "stations": [
+      11.999226887035835,
+      11.999226887035835,
+      12.499191745537464
+    ],
+    "median": 11.999226887035835,
+    "sd": 0.37265180332356884,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-2-f220-base",
+    "geometry": "f2456411d2cf1131dd85f47b5dc8cbbd83b69fa4a157b02207f85aebdf707ff4",
+    "split": "train",
+    "original": 14.0,
+    "stations": [
+      13.998277619376623,
+      14.462885261557451,
+      15.297031745145631
+    ],
+    "median": 14.462885261557453,
+    "sd": 0.6652151031469509,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-2-f270-base",
+    "geometry": "3fcbf8a59b5b6b4e0c2c609579660b69694b8829b629a14f98b144432de30cd2",
+    "split": "train",
+    "original": 11.0,
+    "stations": [
+      11.154674084904924,
+      11.154674084904924,
+      11.154674084904924
+    ],
+    "median": 11.154674084904924,
+    "sd": 1.0255800994045674e-15,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-2-f306-base",
+    "geometry": "c108e70deb1a757b4d820aac07a591b53fb41c95a8b9a9f319681b565d4618d2",
+    "split": "train",
+    "original": 12.0,
+    "stations": [
+      11.999996570667166,
+      12.999996258909636,
+      11.999996570667166
+    ],
+    "median": 11.999996570667166,
+    "sd": 0.41573958003156414,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-2.5-f056-base",
+    "geometry": "40365f79a93b4bf35503b74331e276151c37d5afdfbe63378f86066587b4e3cd",
+    "split": "train",
+    "original": 11.0,
+    "stations": [
+      10.999977525595561,
+      10.999977525595561,
+      10.999977525595561
+    ],
+    "median": 10.999977525595561,
+    "sd": 0.0,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-2.5-f072-base",
+    "geometry": "890141d8d7611b21207009770b6d475b901531d69a20cd673549fb5327dda536",
+    "split": "train",
+    "original": 11.0,
+    "stations": [
+      10.99989759632782,
+      10.99989759632782,
+      10.99989759632782
+    ],
+    "median": 10.99989759632782,
+    "sd": 0.0,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-2.5-f096-base",
+    "geometry": "c14cc963e09744fab126409b61be5abb97c8d0c60b628465e2226d1ae4cf338d",
+    "split": "train",
+    "original": 11.0,
+    "stations": [
+      10.999971367572691,
+      10.999971367572691,
+      10.999971367572691
+    ],
+    "median": 10.999971367572691,
+    "sd": 1.2560739669470201e-15,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-2.5-f128-base",
+    "geometry": "b9e27f3fe1a6c0bf1e819b6f5ba7e23d27f2a15360e5cf59feb87f16afddc8fa",
+    "split": "train",
+    "original": 11.0,
+    "stations": [
+      10.999934415237767,
+      10.999934415237767,
+      10.999934415237767
+    ],
+    "median": 10.999934415237767,
+    "sd": 0.0,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-2.5-f172-base",
+    "geometry": "e2f70d7f1094053acc0abbcac7f6ac17c77530f0f43fb61a433bf557cc4afca7",
+    "split": "train",
+    "original": 13.0,
+    "stations": [
+      12.999783963733545,
+      12.999783963733547,
+      13.499774962222444
+    ],
+    "median": 12.999783963733547,
+    "sd": 0.3726712869197238,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-2.5-f220-base",
+    "geometry": "823995c1087027b0f0403671de4840f1daf20d24b3781975ea52300692ce96cb",
+    "split": "train",
+    "original": 14.0,
+    "stations": [
+      14.926364131755342,
+      14.926364131755342,
+      15.301202579244013
+    ],
+    "median": 14.926364131755342,
+    "sd": 0.1767005387124516,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-2.5-f270-base",
+    "geometry": "353bd75b20d4d77c131069c6a60bf6d8efff74480f5c93f46972bdd17ca010ff",
+    "split": "train",
+    "original": 11.0,
+    "stations": [
+      11.195557042004301,
+      11.195557042004301,
+      11.021121458480353
+    ],
+    "median": 11.195557042004301,
+    "sd": 0.25597986347119783,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-2.5-f306-base",
+    "geometry": "c97f95782bcdb40615a21d00153a7361e833f4af18cfac045dfc566e02c83dd7",
+    "split": "train",
+    "original": 13.0,
+    "stations": [
+      12.99918000643237,
+      12.999180006432372,
+      12.999180006432372
+    ],
+    "median": 12.99918000643237,
+    "sd": 1.3240182150652123e-15,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-3-f056-base",
+    "geometry": "33fad37856551f4aa0a4561c78a3e4a140f2cf5070cf5544a6647ce598efdd76",
+    "split": "train",
+    "original": 12.0,
+    "stations": [
+      12.999624685493725,
+      11.999655961702581,
+      11.999655961702581
+    ],
+    "median": 11.999655961702581,
+    "sd": 0.41572670687956037,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-3-f072-base",
+    "geometry": "40a02f74afd3f0270e80ffc67c44991d076fb6e564c2d4d9cedbcbca8e05d3b5",
+    "split": "train",
+    "original": 13.0,
+    "stations": [
+      12.99989668565966,
+      12.99989668565966,
+      12.499900990423841
+    ],
+    "median": 12.99989668565966,
+    "sd": 0.37267478766818657,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-3-f096-base",
+    "geometry": "8e1bf8305dfa2381f2f60cbe33e2093227a0970d6fb66eb239389ab5800f8c4b",
+    "split": "train",
+    "original": 13.0,
+    "stations": [
+      12.999181590611979,
+      12.999181590611979,
+      12.999181590611979
+    ],
+    "median": 12.999181590611979,
+    "sd": 0.0,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-3-f128-base",
+    "geometry": "289b1e442110b9dc79b8e99601a4eab521bcf8740cc57ccf0bbfad4f52b487fe",
+    "split": "train",
+    "original": 13.0,
+    "stations": [
+      12.999868680529186,
+      12.999868680529186,
+      12.999868680529186
+    ],
+    "median": 12.999868680529186,
+    "sd": 1.7763568394002505e-15,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-3-f172-base",
+    "geometry": "e5f41f0048ac5c1709d23c93b1ddfe4142ca20f02397ec3a61ca13e7a41daae1",
+    "split": "train",
+    "original": 14.0,
+    "stations": [
+      13.9999972989817,
+      13.9999972989817,
+      13.9999972989817
+    ],
+    "median": 13.9999972989817,
+    "sd": 5.921189464667501e-16,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-3-f220-base",
+    "geometry": "661b03b4a5b66019bc80b16893580f832d501db948db6e596ddb174aa2b9e3ce",
+    "split": "train",
+    "original": 15.0,
+    "stations": [
+      16.230759371452322,
+      16.23075937145232,
+      16.230759371452322
+    ],
+    "median": 16.230759371452322,
+    "sd": 0.2242272794301796,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-3-f270-base",
+    "geometry": "db612f6ef84ad516206cd773baee6ecbde24344934229c315d9bb934548bd959",
+    "split": "train",
+    "original": 13.0,
+    "stations": [
+      13.160778457756324,
+      13.352665042233117,
+      14.334082149633343
+    ],
+    "median": 13.352665042233117,
+    "sd": 0.5427849883384348,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-3-f306-base",
+    "geometry": "e8cee3f13151183e6d1355d73db2174fe099309dbf4303192f4f4f4040958013",
+    "split": "train",
+    "original": 14.0,
+    "stations": [
+      13.999901710222204,
+      13.999901710222204,
+      13.999901710222204
+    ],
+    "median": 13.999901710222204,
+    "sd": 1.7763568394002505e-15,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-3.5-f056-base",
+    "geometry": "bf62cc07b033c2b513112dd9b29be3984037a9b4c3a8f35157fc232504fbad09",
+    "split": "train",
+    "original": 15.0,
+    "stations": [
+      14.99999971926206,
+      14.99999971926206,
+      14.99999971926206
+    ],
+    "median": 14.99999971926206,
+    "sd": 9.362222582871203e-16,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-3.5-f072-base",
+    "geometry": "4d7b2deb12746f7503e60e67cc465126285f82f879593461efc62cb907b842c9",
+    "split": "train",
+    "original": 15.0,
+    "stations": [
+      14.999997975416827,
+      14.999997975416827,
+      14.999997975416827
+    ],
+    "median": 14.999997975416827,
+    "sd": 1.1842378929335002e-15,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-3.5-f096-base",
+    "geometry": "15bf41280e4c869d035dc241b53bae28412d3b723774d04d04ef3133b3981cf3",
+    "split": "train",
+    "original": 15.0,
+    "stations": [
+      14.999933430826154,
+      14.999933430826154,
+      14.999933430826154
+    ],
+    "median": 14.999933430826154,
+    "sd": 1.2560739669470201e-15,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-3.5-f128-base",
+    "geometry": "8f162570011cb89fa4025f6076972fed1b4e33f3728c9a87fe53e98373b93555",
+    "split": "train",
+    "original": 15.0,
+    "stations": [
+      14.999999462789896,
+      14.999999462789896,
+      14.999999462789896
+    ],
+    "median": 14.999999462789896,
+    "sd": 2.093456611578367e-15,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-3.5-f172-base",
+    "geometry": "fc176d14035c1e149630059335a747b07e7cc846a9f3048c836f8c42d2201930",
+    "split": "train",
+    "original": 14.0,
+    "stations": [
+      14.999973291074978,
+      14.49997424496516,
+      13.999975198855337
+    ],
+    "median": 14.49997424496516,
+    "sd": 0.4999990461098209,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-3.5-f220-base",
+    "geometry": "fa8cc11ca7e6d6c936cb5f2a35d0402d0ace0acaf10a6361a940b3cf0377cc81",
+    "split": "train",
+    "original": 16.0,
+    "stations": [
+      17.552807426341154,
+      17.552807426341154,
+      17.552807426341154
+    ],
+    "median": 17.552807426341154,
+    "sd": 0.30875394691865915,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-3.5-f270-base",
+    "geometry": "93345503e26cb819c9596e99bed60cc0a4bdf90aeb4045e0e769edc65cc5cc86",
+    "split": "train",
+    "original": 15.0,
+    "stations": [
+      15.430090779627303,
+      15.546312260990067,
+      15.546312260990067
+    ],
+    "median": 15.546312260990067,
+    "sd": 0.20574647145898586,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-3.5-f306-base",
+    "geometry": "8ab6ecb01c9a2cef4e44dd8138b834793663454c3120bfcac6185554eba893ae",
+    "split": "train",
+    "original": 15.0,
+    "stations": [
+      14.99953578121605,
+      14.99953578121605,
+      14.99953578121605
+    ],
+    "median": 14.99953578121605,
+    "sd": 0.0,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-4-f056-base",
+    "geometry": "2ccbde2a6454883d88bf6482630a5d0caa444a4c7a62b957fa55ff0f40b83460",
+    "split": "train",
+    "original": 16.0,
+    "stations": [
+      16.999999998986475,
+      15.99999999904982,
+      15.999999999049821
+    ],
+    "median": 16.499999999018147,
+    "sd": 0.4999999999683272,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-4-f072-base",
+    "geometry": "9187a905b5c46281ea2abd1f9f250a8bb7f34bc4683186094162565c1f8c932f",
+    "split": "train",
+    "original": 17.0,
+    "stations": [
+      16.998797234758456,
+      16.99879723475846,
+      16.998797234758456
+    ],
+    "median": 16.99879723475846,
+    "sd": 0.22904420445051657,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-4-f096-base",
+    "geometry": "c2a2b0282f2375e761232d7c3c59ff9930459bc879049026ea2c130a6bf29bab",
+    "split": "train",
+    "original": 17.0,
+    "stations": [
+      16.9991899035232,
+      16.9991899035232,
+      16.9991899035232
+    ],
+    "median": 16.9991899035232,
+    "sd": 3.1331989578411767e-15,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-4-f128-base",
+    "geometry": "ada0946a5f7c900ef0f5b303a101548c74f8f9d3b80453e5b25f324ede99a75d",
+    "split": "train",
+    "original": 17.0,
+    "stations": [
+      16.998974261799113,
+      16.998974261799113,
+      17.498942207480333
+    ],
+    "median": 16.998974261799113,
+    "sd": 0.37265410437137825,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-4-f172-base",
+    "geometry": "29c2d0a8903147995bb2fbca8393347f40faca9401dde02448d74bfd6cea2b98",
+    "split": "train",
+    "original": 15.0,
+    "stations": [
+      14.999233928420097,
+      14.999233928420097,
+      14.999233928420097
+    ],
+    "median": 14.999233928420097,
+    "sd": 9.362222582871203e-16,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-4-f220-base",
+    "geometry": "80400c779c0adc08d1ebf30367f1770dff20fc52c4c64c7da07daef9e7a0086d",
+    "split": "train",
+    "original": 16.0,
+    "stations": [
+      19.336212244671188,
+      17.993072366578303,
+      17.993072366578303
+    ],
+    "median": 17.993072366578303,
+    "sd": 0.9715653496327007,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-4-f270-base",
+    "geometry": "0706e36cf5c651ed9dda3b1247b7fea6ea9d442e81fcb5b9eb36b4f594dc4241",
+    "split": "train",
+    "original": 19.0,
+    "stations": [
+      19.246931655241358,
+      19.246931655241358,
+      19.246931655241358
+    ],
+    "median": 19.246931655241358,
+    "sd": 3.552713678800501e-15,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-4-f306-base",
+    "geometry": "e46d8ca4fa03f54c2d3593983aebeb5a3a8dd77cf06606a27d2445a4d3bf26ff",
+    "split": "train",
+    "original": 15.0,
+    "stations": [
+      15.31741343979255,
+      15.317413439792546,
+      15.317413439792547
+    ],
+    "median": 15.317413439792547,
+    "sd": 5.17892563931115e-15,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-5-f056-base",
+    "geometry": "88bb83774a864c29d21d009670823a6839d648c694f294434f556dc4f0031f8d",
+    "split": "train",
+    "original": 21.0,
+    "stations": [
+      20.998047057215693,
+      20.998047057215693,
+      20.998047057215693
+    ],
+    "median": 20.998047057215693,
+    "sd": 0.3726416053097833,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-5-f072-base",
+    "geometry": "1b1543bcc252c41aa96d35e0571da012e441f99e405a67d7b8d44a23ad16a607",
+    "split": "train",
+    "original": 22.0,
+    "stations": [
+      21.999697774983428,
+      21.999697774983428,
+      21.999697774983428
+    ],
+    "median": 21.999697774983428,
+    "sd": 0.0,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-5-f096-base",
+    "geometry": "5d8e166444e0e318be776ec517fdcf5649846706f414802959fb5fa71e3460bd",
+    "split": "train",
+    "original": 22.0,
+    "stations": [
+      21.999887942190867,
+      21.999887942190867,
+      21.999887942190867
+    ],
+    "median": 21.999887942190867,
+    "sd": 0.0,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-5-f128-base",
+    "geometry": "7d0a2e2750c25c02c9f28fb0f694ff0168ab496724b12992e1dc315d9ca878fc",
+    "split": "train",
+    "original": 22.0,
+    "stations": [
+      21.999659028092275,
+      21.999659028092275,
+      21.999659028092275
+    ],
+    "median": 21.999659028092275,
+    "sd": 3.552713678800501e-15,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-5-f172-base",
+    "geometry": "26393dd58cc451619b7c3425f39c2c9f83b39ca8b39d5e1a0fe46dbb1675417b",
+    "split": "train",
+    "original": 19.0,
+    "stations": [
+      18.999767238738567,
+      18.999767238738567,
+      18.999767238738567
+    ],
+    "median": 18.999767238738567,
+    "sd": 0.22905846161065305,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-5-f220-base",
+    "geometry": "d1830183a3a3918dc37d1d9ef55fbb33f64c4b592635622dac6a420385437eb2",
+    "split": "train",
+    "original": 21.0,
+    "stations": [
+      24.752713095414947,
+      23.465982350218553,
+      23.465982350218553
+    ],
+    "median": 23.465982350218553,
+    "sd": 0.8008269779976859,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-5-f270-base",
+    "geometry": "c54745302a91ddbb03e04891f754ad1bc6d91255058a8a1aac3f6490a1ae1a41",
+    "split": "train",
+    "original": 23.0,
+    "stations": [
+      23.360678593574267,
+      23.36067859357427,
+      23.53924419689076
+    ],
+    "median": 23.36067859357427,
+    "sd": 0.3440604262364382,
+    "visible_median": null
+  },
+  {
+    "id": "A-fixed-5-f306-base",
+    "geometry": "ce92861856a865cd2588e65d324fd02abf1586c13cead1909a077a377098e2d2",
+    "split": "train",
+    "original": 19.0,
+    "stations": [
+      19.678479970032946,
+      19.678479970032946,
+      19.428323466543848
+    ],
+    "median": 19.678479970032946,
+    "sd": 0.117924906650038,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-2-3-at-160-f156-base",
+    "geometry": "5b96c131ab7f89a5f5d3705b6b86667a568fc72a75cf25bad8471de4ad5cb4b1",
+    "split": "train",
+    "original": 12.0,
+    "stations": [
+      13.082145652639298,
+      13.0821456526393,
+      13.0821456526393
+    ],
+    "median": 13.0821456526393,
+    "sd": 0.23397496407319437,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-2-3-at-160-f161-base",
+    "geometry": "bab77d15bf08789387500cd441063b060c0f0103a437e5280a3a328694489930",
+    "split": "train",
+    "original": 13.0,
+    "stations": [
+      15.857563580323504,
+      15.8575635803235,
+      11.30534388774222
+    ],
+    "median": 15.533932646357407,
+    "sd": 2.419794499561912,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-2-3-at-160-f168-base",
+    "geometry": "5e590ea139b7cedbfb50a9d68aefbef5236d0a50f28fa3be57610d30337a7632",
+    "split": "train",
+    "original": 14.0,
+    "stations": [
+      13.997359418312005,
+      13.497460979146158,
+      10.997968783316928
+    ],
+    "median": 13.497460979146158,
+    "sd": 1.2232356808234979,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-2-3-at-160-f184-base",
+    "geometry": "38bc9e85b52b666d6d3a9c10e600d44d9450decb493e73c5cd91fa7de3e98967",
+    "split": "train",
+    "original": 14.0,
+    "stations": [
+      13.999989641100733,
+      13.999989641100733,
+      13.999989641100733
+    ],
+    "median": 13.999989641100733,
+    "sd": 0.0,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-2-3-at-48-f044-base",
+    "geometry": "9d9c6bc37afa990843f498a4cc198e8d519031c338becdb442fe6fb248f7e42c",
+    "split": "train",
+    "original": 8.0,
+    "stations": [
+      8.99993367293331,
+      6.499954400141651,
+      null
+    ],
+    "median": 8.99993367293331,
+    "sd": 1.6155360478084024,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-2-3-at-48-f049-base",
+    "geometry": "fea8d4d8663b60b588f8f8b5e556895772a06c07ebf9b2020580fa39b29d6bff",
+    "split": "train",
+    "original": 9.0,
+    "stations": [
+      8.995638246066221,
+      9.49536563644536,
+      6.497001294170528
+    ],
+    "median": 8.995638246066221,
+    "sd": 1.4448410034277033,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-2-3-at-48-f056-base",
+    "geometry": "c11b50ec6b9596c374d611159ccf0794d1a44870223b61dd5092b320c70fd395",
+    "split": "train",
+    "original": 9.5,
+    "stations": [
+      9.988845935387834,
+      8.990085275900299,
+      8.990085275900299
+    ],
+    "median": 9.988845935387834,
+    "sd": 0.4962881617481452,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-2-3-at-48-f072-base",
+    "geometry": "334797b02c66b470742aa487319a7243d20a1dfbe17d7b473f7d1ae3d6b3d92c",
+    "split": "train",
+    "original": 13.0,
+    "stations": [
+      12.998304995562137,
+      12.998304995562135,
+      11.998446245931957
+    ],
+    "median": 12.998304995562135,
+    "sd": 0.4874291622459572,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-2-4-at-160-f161-base",
+    "geometry": "01a10c411b92af15fad0cc2e01f68586715478e6b44b20a2c9a9601fc58213dc",
+    "split": "train",
+    "original": 13.0,
+    "stations": [
+      14.595920564247283,
+      15.008523935307881,
+      13.618486393072423
+    ],
+    "median": 14.595920564247283,
+    "sd": 1.0094252653594078,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-2-4-at-160-f168-base",
+    "geometry": "48a07577f3c61646e3abe5005e2b96a8a1750ee59faf520f0691bb4b1a39cc68",
+    "split": "train",
+    "original": 15.0,
+    "stations": [
+      14.99969178106581,
+      14.499702788884887,
+      12.4997468201612
+    ],
+    "median": 14.499702788884887,
+    "sd": 1.0999196658792456,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-2-4-at-160-f184-base",
+    "geometry": "4dc750aa7fca31cc27d322079663702ab541414edc4819a77a520c78121f5d00",
+    "split": "train",
+    "original": 15.0,
+    "stations": [
+      14.99910754222801,
+      14.99910754222801,
+      14.99910754222801
+    ],
+    "median": 14.99910754222801,
+    "sd": 4.1869132231567334e-16,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-2-4-at-48-f049-base",
+    "geometry": "4f85131f908d80d5395c1b99bef1e633c06f13bf59b35c92ccfdf6d596d7aacb",
+    "split": "train",
+    "original": 9.0,
+    "stations": [
+      8.967758435908209,
+      9.05744761333273,
+      6.477833924686894
+    ],
+    "median": 8.967758435908209,
+    "sd": 1.5481292764044885,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-2-4-at-48-f056-base",
+    "geometry": "90ffd62b58941aa7b02abf1f28eda55835892ba37b3462eb1af90153365d03ec",
+    "split": "train",
+    "original": 10.0,
+    "stations": [
+      10.983986063698222,
+      9.985587457328398,
+      8.987188850958576
+    ],
+    "median": 9.985587457328398,
+    "sd": 0.7358474596760969,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-2-4-at-48-f072-base",
+    "geometry": "d28a750f49d10740e44ef7ee651167fbf51ae4e9abfec52289b5ae4bf9accffc",
+    "split": "train",
+    "original": 17.0,
+    "stations": [
+      16.99986626248909,
+      16.99986626248909,
+      15.99987462108352
+    ],
+    "median": 16.99986626248909,
+    "sd": 0.6009201896871961,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-3-4-at-160-f156-base",
+    "geometry": "a7c31e6c6eb61892af5bfa704b336d2ab9865850c7bfd9aa8e589b71d157bdb1",
+    "split": "train",
+    "original": 14.0,
+    "stations": [
+      15.088661963906704,
+      14.643459755435439,
+      15.76144930715682
+    ],
+    "median": 15.088661963906704,
+    "sd": 0.7388142946796609,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-3-4-at-160-f161-base",
+    "geometry": "880953ecb06d7a5bbf27b95c13f7ab8e1e453c4c6990dae9a12d42757a204fde",
+    "split": "train",
+    "original": 14.0,
+    "stations": [
+      16.810843684041398,
+      16.810843684041398,
+      16.11621642285042
+    ],
+    "median": 16.810843684041398,
+    "sd": 1.17294177443033,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-3-4-at-160-f168-base",
+    "geometry": "89983fe0599f38e0d590e3f713033cc24fef42629325699ce74b5d517fd679f6",
+    "split": "train",
+    "original": 15.0,
+    "stations": [
+      14.99986504154366,
+      14.99986504154366,
+      13.9998746814334
+    ],
+    "median": 14.99986504154366,
+    "sd": 0.47139997650342846,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-3-4-at-160-f184-base",
+    "geometry": "608ed0f569bae566fe07835c820baecee57fa3f02642b646f78d25e7bba37a27",
+    "split": "train",
+    "original": 15.0,
+    "stations": [
+      14.99910754222801,
+      14.99910754222801,
+      14.99910754222801
+    ],
+    "median": 14.99910754222801,
+    "sd": 4.1869132231567334e-16,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-3-4-at-48-f044-base",
+    "geometry": "eaceacbe7c0090a5033b42220842f305fb4b2483baccf50a6c05699b291b7818",
+    "split": "train",
+    "original": 10.5,
+    "stations": [
+      11.999807931861152,
+      9.499851583710889,
+      null
+    ],
+    "median": 11.999807931861152,
+    "sd": 1.7380241201675304,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-3-4-at-48-f049-base",
+    "geometry": "ad2fc726349c2dc5bc8a8cf601d0eeed26a938e432a366ae7798eac9e6c07745",
+    "split": "train",
+    "original": 12.0,
+    "stations": [
+      11.995203266741505,
+      11.995203266741505,
+      8.996511466721095
+    ],
+    "median": 11.995203266741505,
+    "sd": 2.050903647207744,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-3-4-at-48-f056-base",
+    "geometry": "76efbeb560392a50083851f81028483b27bbc7aaf2657694dfd81d3e2755d0cc",
+    "split": "train",
+    "original": 12.0,
+    "stations": [
+      12.999198838179085,
+      11.999265601664161,
+      11.999265601664161
+    ],
+    "median": 11.999265601664161,
+    "sd": 0.5905242281751845,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-3-4-at-48-f072-base",
+    "geometry": "43e010cbf096e4b334823791232760e791c05ddeb8821439a5876bad3fe3174d",
+    "split": "train",
+    "original": 17.0,
+    "stations": [
+      16.999957693838997,
+      16.999957693838997,
+      15.999960337974061
+    ],
+    "median": 16.999957693838997,
+    "sd": 0.6009236236499064,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-4-2-at-160-f156-base",
+    "geometry": "f813d746c33079e67dc2bdb235acbc89bae7bbfac60f069ebc2e8eb0668a7dae",
+    "split": "train",
+    "original": 18.0,
+    "stations": [
+      21.571876249170987,
+      20.230081299120528,
+      20.230081299120528
+    ],
+    "median": 20.230081299120528,
+    "sd": 0.8851039892841616,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-4-2-at-160-f161-base",
+    "geometry": "c13b0d76dd174a95513262ce053f3bb535334bfe8cfa3deaf7b0fcd706df0aaa",
+    "split": "train",
+    "original": 15.5,
+    "stations": [
+      23.013796360675286,
+      17.65067407833514,
+      11.630134727390306
+    ],
+    "median": 17.65067407833514,
+    "sd": 4.767493060972806,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-4-2-at-160-f168-base",
+    "geometry": "58f6659baa64a1b2e39baf42c4a216b7025fd27bc743f2181652afcbb05fa4b1",
+    "split": "train",
+    "original": 11.0,
+    "stations": [
+      10.997715559780445,
+      11.497601337769467,
+      13.997030227714578
+    ],
+    "median": 11.997487115758489,
+    "sd": 1.6326201143297319,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-4-2-at-160-f184-base",
+    "geometry": "9f1159108bb503c0b299f56958bb609bb2d3c56754e53279857307b1fcc68636",
+    "split": "train",
+    "original": 13.0,
+    "stations": [
+      12.9999871237187,
+      12.9999871237187,
+      12.9999871237187
+    ],
+    "median": 12.9999871237187,
+    "sd": 2.808666774861361e-15,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-4-2-at-48-f044-base",
+    "geometry": "5a04dd9415e28226a458500dd80bf0535b01819fba1c38aa98d2f5c01811467d",
+    "split": "train",
+    "original": 15.0,
+    "stations": [
+      15.9995559937346,
+      13.999615194569985,
+      null
+    ],
+    "median": 15.999555993734598,
+    "sd": 1.7539118469273693,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-4-2-at-48-f049-base",
+    "geometry": "94ea1f51fec782ad6c267e4727e90e569b76cde2a0b21742ca1daa1d0c4f2e49",
+    "split": "train",
+    "original": 16.0,
+    "stations": [
+      15.999981406005883,
+      15.999981406005883,
+      13.999983885205099
+    ],
+    "median": 15.999981406005883,
+    "sd": 2.024538285745424,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-4-2-at-48-f056-base",
+    "geometry": "91f54210102851608b2850c3501677c3905a83bd62f18e5d2f24b6d7bc713915",
+    "split": "train",
+    "original": 16.5,
+    "stations": [
+      16.497016924836934,
+      15.997113153068,
+      15.997113153068002
+    ],
+    "median": 15.997113153068002,
+    "sd": 0.48740419937726503,
+    "visible_median": null
+  },
+  {
+    "id": "A-step-4-2-at-48-f072-base",
+    "geometry": "dac548c7e9011090d2db645e5fed430cf62750b640408892c65be87de24a6c07",
+    "split": "train",
+    "original": 10.0,
+    "stations": [
+      9.990010260171776,
+      9.990010260171776,
+      13.985570375803675
+    ],
+    "median": 9.990010260171776,
+    "sd": 1.7238871385272052,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-1.5-f056-base",
+    "geometry": "a49e589f13106e08d8170c64750caec592e06a968f48245539b23369758129e1",
+    "split": "train",
+    "original": 9.0,
+    "stations": [
+      9.999635341623573,
+      8.999675859220954,
+      8.999675859220954
+    ],
+    "median": 8.999675859220954,
+    "sd": 0.4478850602769513,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-1.5-f072-base",
+    "geometry": "d548f073fe97c1809ab7578d639d60b9e73362ab69fd9a076976872c967c2592",
+    "split": "train",
+    "original": 10.0,
+    "stations": [
+      9.99976854926576,
+      9.999768549265761,
+      9.99976854926576
+    ],
+    "median": 9.999768549265761,
+    "sd": 1.3240182150652123e-15,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-1.5-f096-base",
+    "geometry": "54e5bd6d082130a5668faa035ab63001d5bf433420c9838643ca0fb7d7037869",
+    "split": "train",
+    "original": 10.0,
+    "stations": [
+      9.999874719254372,
+      9.999874719254372,
+      9.999874719254372
+    ],
+    "median": 9.999874719254372,
+    "sd": 0.0,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-1.5-f128-base",
+    "geometry": "872e5a4a44f2281cd40efefba432e736a45ced24204a28a6821fd9908c80a93e",
+    "split": "train",
+    "original": 10.0,
+    "stations": [
+      9.99967215031491,
+      9.999672150314908,
+      9.999672150314908
+    ],
+    "median": 9.999672150314908,
+    "sd": 2.808666774861361e-15,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-1.5-f220-base",
+    "geometry": "fa8d9bc09f4cffab74a5f88133029369f47e8194c8097172b7870a722d98a823",
+    "split": "train",
+    "original": 8.0,
+    "stations": [
+      8.999934219153122,
+      null,
+      null
+    ],
+    "median": 8.999934219153122,
+    "sd": 2.5121479338940403e-15,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-1.5-f270-base",
+    "geometry": "56e814eb726cf44733e7b6a985b763ee1bb0992fcf22cc1b1fc50962f36c98cd",
+    "split": "train",
+    "original": 11.0,
+    "stations": [
+      9.999325005111313,
+      10.999250005679237,
+      9.999325005111313
+    ],
+    "median": 9.999325005111313,
+    "sd": 0.49686672748253197,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-2-f056-base",
+    "geometry": "c2a7c1b0ef16fa6a772e8e079cb146bd4fb329ef3d932e471266f18ea5751953",
+    "split": "train",
+    "original": 9.5,
+    "stations": [
+      9.999872130066937,
+      8.999886337837276,
+      8.999886337837276
+    ],
+    "median": 9.999872130066935,
+    "sd": 0.496896935102111,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-2-f072-base",
+    "geometry": "10bb2ef2f5d9a2da43918bb700ba630207f2cfd314fb0aa260cf5a5f09d0e006",
+    "split": "train",
+    "original": 10.0,
+    "stations": [
+      9.999718011218697,
+      9.999718011218697,
+      9.999718011218697
+    ],
+    "median": 9.999718011218697,
+    "sd": 0.0,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-2-f096-base",
+    "geometry": "8c60d9aef468d2dd4ef1e6f2556749a6a1b8fea9b8dde227db48354bdce6416c",
+    "split": "train",
+    "original": 10.0,
+    "stations": [
+      9.999789228771029,
+      9.999789228771029,
+      9.999789228771029
+    ],
+    "median": 9.999789228771029,
+    "sd": 0.0,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-2-f128-base",
+    "geometry": "bcaf2895359be2d66841d6dc2a901c624df64f76c1a235984b2ec024fb1095f3",
+    "split": "train",
+    "original": 10.0,
+    "stations": [
+      10.499585187198834,
+      9.999607019451526,
+      9.999607019451526
+    ],
+    "median": 9.999607019451526,
+    "sd": 0.3726617234495904,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-2-f172-base",
+    "geometry": "72b7f18ffc18a73968c73a6c10de1e966f3e36d1fcc5137dda77eb6be5f0547c",
+    "split": "train",
+    "original": 12.0,
+    "stations": [
+      11.999226887035835,
+      11.999226887035835,
+      12.499191745537464
+    ],
+    "median": 11.999226887035835,
+    "sd": 0.37265180332356884,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-2-f220-base",
+    "geometry": "52ebd2aea24ab4d0718d2f597a5986d50b7c6a7d111c41839e6b301b8a67cf43",
+    "split": "train",
+    "original": 14.0,
+    "stations": [
+      13.998277619376623,
+      14.462885261557451,
+      15.297031745145631
+    ],
+    "median": 14.462885261557453,
+    "sd": 0.6652151031469509,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-2-f270-base",
+    "geometry": "10729c3ead757e81234749c901566b23e70d7b8e518c9f2794b67228655de5b8",
+    "split": "train",
+    "original": 11.0,
+    "stations": [
+      11.154674084904924,
+      11.154674084904924,
+      11.154674084904924
+    ],
+    "median": 11.154674084904924,
+    "sd": 1.0255800994045674e-15,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-2-f306-base",
+    "geometry": "845717606d99a738526a71373f70c5495a083d72879db910fcb183babca1dcf3",
+    "split": "train",
+    "original": 12.0,
+    "stations": [
+      11.999996570667166,
+      12.999996258909636,
+      11.999996570667166
+    ],
+    "median": 11.999996570667166,
+    "sd": 0.41573958003156414,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-2.5-f056-base",
+    "geometry": "c37f574e40dad0c12401b5f37a4101eeca15eb7773b61c6e425ec1517419d3d3",
+    "split": "train",
+    "original": 11.0,
+    "stations": [
+      10.999977525595561,
+      10.999977525595561,
+      10.999977525595561
+    ],
+    "median": 10.999977525595561,
+    "sd": 0.0,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-2.5-f072-base",
+    "geometry": "a070ee3e450a31cc1b512bf6ba367fea1db45ae258b780ab8fec6d63714022bc",
+    "split": "train",
+    "original": 11.0,
+    "stations": [
+      10.99989759632782,
+      10.99989759632782,
+      10.99989759632782
+    ],
+    "median": 10.99989759632782,
+    "sd": 0.0,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-2.5-f096-base",
+    "geometry": "66f1dae079b0a2e037b6d1dd0283186fdb4ca9b0fb08066d4a90e0b8088406de",
+    "split": "train",
+    "original": 11.0,
+    "stations": [
+      10.999971367572691,
+      10.999971367572691,
+      10.999971367572691
+    ],
+    "median": 10.999971367572691,
+    "sd": 1.2560739669470201e-15,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-2.5-f128-base",
+    "geometry": "a8b1d6649c7ce3b23fcc269b38fdc473db974416fc265e23e541f8eb645fde87",
+    "split": "train",
+    "original": 11.0,
+    "stations": [
+      10.999934415237767,
+      10.999934415237767,
+      10.999934415237767
+    ],
+    "median": 10.999934415237767,
+    "sd": 0.0,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-2.5-f172-base",
+    "geometry": "f43f22f5bfea2d607fa37dbcca1ee5c7bc8609147ae64867f71591ea5c62b72a",
+    "split": "train",
+    "original": 13.0,
+    "stations": [
+      12.999503985281908,
+      12.999503985281908,
+      12.999503985281908
+    ],
+    "median": 12.999503985281908,
+    "sd": 0.0,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-2.5-f220-base",
+    "geometry": "6b55e7a220730b4e6d12c6884bb460788e6ab91636310c012440d926884b116a",
+    "split": "train",
+    "original": 14.0,
+    "stations": [
+      14.926364131755342,
+      14.926364131755342,
+      15.301202579244013
+    ],
+    "median": 14.926364131755342,
+    "sd": 0.1767005387124516,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-2.5-f270-base",
+    "geometry": "f959a1c15e01efdc22322f06e8644a0389954607868a226aa67f4bf325860ad4",
+    "split": "train",
+    "original": 11.0,
+    "stations": [
+      11.195557042004301,
+      11.195557042004301,
+      11.021121458480353
+    ],
+    "median": 11.195557042004301,
+    "sd": 0.25597986347119783,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-2.5-f306-base",
+    "geometry": "d0ed1661ebb70525b0fa09dab29bab7b4045cacfcaa34c1935be551379a64ea1",
+    "split": "train",
+    "original": 13.0,
+    "stations": [
+      12.99918000643237,
+      12.999180006432372,
+      12.999180006432372
+    ],
+    "median": 12.99918000643237,
+    "sd": 1.3240182150652123e-15,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-3-f056-base",
+    "geometry": "a680e350c04fb921afd45ad7a77cb1024544a0a3ab3d2095f711b91c616cc81d",
+    "split": "train",
+    "original": 12.0,
+    "stations": [
+      12.999624685493725,
+      11.999655961702581,
+      11.999655961702581
+    ],
+    "median": 11.999655961702581,
+    "sd": 0.41572670687956037,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-3-f072-base",
+    "geometry": "82b618f5ec6260ccd074f26614ad9a4d3882a76d3187662bf649ee2770782fd1",
+    "split": "train",
+    "original": 13.0,
+    "stations": [
+      12.99989668565966,
+      12.99989668565966,
+      12.499900990423841
+    ],
+    "median": 12.99989668565966,
+    "sd": 0.37267478766818657,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-3-f096-base",
+    "geometry": "9fc5b8d8f18497b41f0c2c6012295d2bcfba7268d30260ea71fae50f87f9f7d6",
+    "split": "train",
+    "original": 13.0,
+    "stations": [
+      12.999181590611979,
+      12.999181590611979,
+      12.999181590611979
+    ],
+    "median": 12.999181590611979,
+    "sd": 0.0,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-3-f128-base",
+    "geometry": "dceecb355e103e6951b8c1835b6e15d74ad9eb54092d3206f21d90d28c098899",
+    "split": "train",
+    "original": 13.0,
+    "stations": [
+      12.999868680529186,
+      12.999868680529186,
+      12.999868680529186
+    ],
+    "median": 12.999868680529186,
+    "sd": 1.7763568394002505e-15,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-3-f172-base",
+    "geometry": "52ac65949a85ec9f7fcb5449e0f0a8c0c3a66bdd8554043641b97ae07cea0960",
+    "split": "train",
+    "original": 14.0,
+    "stations": [
+      13.9999972989817,
+      13.9999972989817,
+      13.9999972989817
+    ],
+    "median": 13.9999972989817,
+    "sd": 5.921189464667501e-16,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-3-f220-base",
+    "geometry": "7528273411b16c139e37af7e9c689fb2789486ec0c7e949dd4d4e1721fa5eca0",
+    "split": "train",
+    "original": 15.0,
+    "stations": [
+      16.230759371452322,
+      16.23075937145232,
+      16.230759371452322
+    ],
+    "median": 16.230759371452322,
+    "sd": 0.2242272794301796,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-3-f270-base",
+    "geometry": "f22966cf78a2c4a528deb26f6feb6b9611d558dc742b6e033959acad84ac17de",
+    "split": "train",
+    "original": 13.0,
+    "stations": [
+      13.160778457756324,
+      13.352665042233117,
+      14.334082149633343
+    ],
+    "median": 13.352665042233117,
+    "sd": 0.5427849883384348,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-3-f306-base",
+    "geometry": "93fbaca8d75558bdfdb1d3db647ea3af9a0f2651e9f51979ec5128987d434fe2",
+    "split": "train",
+    "original": 14.0,
+    "stations": [
+      13.999955912723813,
+      13.999955912723813,
+      13.999955912723813
+    ],
+    "median": 13.999955912723813,
+    "sd": 1.1077531149480598e-15,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-3.5-f056-base",
+    "geometry": "7d83427269b89522c53b3684b6ad2a08d42648756855b458f0548d90a5057d52",
+    "split": "train",
+    "original": 15.0,
+    "stations": [
+      14.99999971926206,
+      14.99999971926206,
+      14.99999971926206
+    ],
+    "median": 14.99999971926206,
+    "sd": 9.362222582871203e-16,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-3.5-f072-base",
+    "geometry": "5e536d761db5cea3467162e1d947433d6cca70e60bd114b298ad14b1132a7bab",
+    "split": "train",
+    "original": 15.0,
+    "stations": [
+      14.999940531584402,
+      14.999940531584402,
+      14.999940531584402
+    ],
+    "median": 14.999940531584402,
+    "sd": 2.1349152226595846e-15,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-3.5-f096-base",
+    "geometry": "cede59254b003e7dd188138277dec4564e5541c6b919859114aeeb9a59107c7f",
+    "split": "train",
+    "original": 15.0,
+    "stations": [
+      14.999933430826154,
+      14.999933430826154,
+      14.999933430826154
+    ],
+    "median": 14.999933430826154,
+    "sd": 1.2560739669470201e-15,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-3.5-f128-base",
+    "geometry": "275f44e0ffa1dd6029e0582d13d0e71533f87e6b3bb07fbb5ab59771a3e170ae",
+    "split": "train",
+    "original": 15.0,
+    "stations": [
+      14.999999462789896,
+      14.999999462789896,
+      14.999999462789896
+    ],
+    "median": 14.999999462789896,
+    "sd": 2.093456611578367e-15,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-3.5-f172-base",
+    "geometry": "3639acc731d86ed17ec5c15e771d6be48a849ce87f0643b1465f1815664a392e",
+    "split": "train",
+    "original": 14.0,
+    "stations": [
+      14.999992052900009,
+      14.499992336725008,
+      13.999992620550007
+    ],
+    "median": 14.499992336725008,
+    "sd": 0.49999971617500094,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-3.5-f220-base",
+    "geometry": "ae1321d0f085dcd23aa65786e7cbe31757f72537513a9edf6bcd2c13fd2ac225",
+    "split": "train",
+    "original": 16.0,
+    "stations": [
+      17.552807426341154,
+      17.552807426341154,
+      17.552807426341154
+    ],
+    "median": 17.552807426341154,
+    "sd": 0.30875394691865915,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-3.5-f270-base",
+    "geometry": "e47f2549a137d9ac5189a2362c51ae6afebced9324984a2f5922d350e2a0becd",
+    "split": "train",
+    "original": 15.0,
+    "stations": [
+      15.430090779627303,
+      15.546312260990067,
+      15.546312260990067
+    ],
+    "median": 15.546312260990067,
+    "sd": 0.20574647145898586,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-3.5-f306-base",
+    "geometry": "15f951cbd71ad389b3d282f9f15dfccf95c8d49e766a9f2c2bcaf3211fd10e31",
+    "split": "train",
+    "original": 15.0,
+    "stations": [
+      14.99953578121605,
+      14.99953578121605,
+      14.99953578121605
+    ],
+    "median": 14.99953578121605,
+    "sd": 0.0,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-4-f056-base",
+    "geometry": "a0d38917945415ed4adc5341330e1037f6a2722edcfcc34c7663971d8f8da15f",
+    "split": "train",
+    "original": 16.0,
+    "stations": [
+      16.999999998986475,
+      15.99999999904982,
+      15.999999999049821
+    ],
+    "median": 16.499999999018147,
+    "sd": 0.4999999999683272,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-4-f072-base",
+    "geometry": "9d3780db9d7f1ea4a9cb45061db7c0ea55786c5c0d9ccd53c04f244b1c42b964",
+    "split": "train",
+    "original": 17.0,
+    "stations": [
+      16.998797234758456,
+      16.99879723475846,
+      16.998797234758456
+    ],
+    "median": 16.99879723475846,
+    "sd": 0.22904420445051657,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-4-f096-base",
+    "geometry": "8ddf507c2ce76ced310f53ae5e7ea8eaeb9aa944a17e2a247de907f52fb9304c",
+    "split": "train",
+    "original": 17.0,
+    "stations": [
+      16.9991899035232,
+      16.9991899035232,
+      16.9991899035232
+    ],
+    "median": 16.9991899035232,
+    "sd": 3.1331989578411767e-15,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-4-f128-base",
+    "geometry": "baa703c65fc913bc6a73eaa98b86369178026d30907ed9ebb20da4cb2ffe2475",
+    "split": "train",
+    "original": 17.0,
+    "stations": [
+      16.999565736195244,
+      16.999565736195244,
+      17.999538594707445
+    ],
+    "median": 16.999565736195244,
+    "sd": 0.41572842584729286,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-4-f172-base",
+    "geometry": "5bdbc736c17ae0e1392fc06a5057b184c60cb6869b96ee00c519758421b794aa",
+    "split": "train",
+    "original": 15.0,
+    "stations": [
+      14.999233928420097,
+      14.999233928420097,
+      14.999233928420097
+    ],
+    "median": 14.999233928420097,
+    "sd": 9.362222582871203e-16,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-4-f220-base",
+    "geometry": "104473f2003b27853dbc9b766f015f4b7c76ebefb9b21e3ccd53ae12f4483c55",
+    "split": "train",
+    "original": 16.0,
+    "stations": [
+      19.336212244671188,
+      17.993072366578303,
+      17.993072366578303
+    ],
+    "median": 17.993072366578303,
+    "sd": 0.9715653496327007,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-4-f270-base",
+    "geometry": "4082f604f3c90213b23248bf6ed3cf71fc5f56873a4b17173a3866cda5e59546",
+    "split": "train",
+    "original": 19.0,
+    "stations": [
+      19.246931655241358,
+      19.246931655241358,
+      19.246931655241358
+    ],
+    "median": 19.246931655241358,
+    "sd": 3.552713678800501e-15,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-4-f306-base",
+    "geometry": "38f37450a004563d5415f324dbd9165327bed7a0a69b25480eed8f95e7d4c0b3",
+    "split": "train",
+    "original": 15.0,
+    "stations": [
+      15.31741343979255,
+      15.317413439792546,
+      15.317413439792547
+    ],
+    "median": 15.317413439792547,
+    "sd": 5.17892563931115e-15,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-5-f056-base",
+    "geometry": "ae694bd607276cd232e7db746f9234de07deec043eba61d554765080a90df862",
+    "split": "train",
+    "original": 21.0,
+    "stations": [
+      20.998047057215693,
+      20.998047057215693,
+      20.998047057215693
+    ],
+    "median": 20.998047057215693,
+    "sd": 0.3726416053097833,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-5-f072-base",
+    "geometry": "f492af6657aa2fa14d52bdda351751637d53fcbb9a88badf604fff2598f2dae2",
+    "split": "train",
+    "original": 22.0,
+    "stations": [
+      21.999697774983428,
+      21.999697774983428,
+      21.999697774983428
+    ],
+    "median": 21.999697774983428,
+    "sd": 0.0,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-5-f096-base",
+    "geometry": "7606ba2c3a903a315a78bcdc00998c0e7bd8e5eecbf204722f368110097d907c",
+    "split": "train",
+    "original": 22.0,
+    "stations": [
+      21.999887942190867,
+      21.999887942190867,
+      21.999887942190867
+    ],
+    "median": 21.999887942190867,
+    "sd": 0.0,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-5-f128-base",
+    "geometry": "0c8f3aafad02913aefbbd945f7ac38f3fd83957d1faf7ea27f1a800766076aa4",
+    "split": "train",
+    "original": 22.0,
+    "stations": [
+      21.999659028092275,
+      21.999659028092275,
+      21.999659028092275
+    ],
+    "median": 21.999659028092275,
+    "sd": 3.552713678800501e-15,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-5-f172-base",
+    "geometry": "a5807f329a24ba7db575abf9b1b16418f2d09c5184ace7380f2ca8130c79dd14",
+    "split": "train",
+    "original": 19.0,
+    "stations": [
+      18.99980447887379,
+      18.99980447887379,
+      18.99980447887379
+    ],
+    "median": 18.99980447887379,
+    "sd": 0.0,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-5-f220-base",
+    "geometry": "9cbccf51f82c501ffeb24b22aea954cf6e673305f2e84af060459288140a4187",
+    "split": "train",
+    "original": 21.0,
+    "stations": [
+      24.752713095414947,
+      23.465982350218553,
+      23.465982350218553
+    ],
+    "median": 23.465982350218553,
+    "sd": 0.8008269779976859,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-5-f270-base",
+    "geometry": "f32492f09c4ef5c4bc815743eeba08c432cc0b40f3524f3fbb64ac678d3780d3",
+    "split": "train",
+    "original": 23.0,
+    "stations": [
+      22.376284667845553,
+      22.780256958671018,
+      23.53698512575057
+    ],
+    "median": 22.868445927734538,
+    "sd": 0.5772436579520936,
+    "visible_median": null
+  },
+  {
+    "id": "B-fixed-5-f306-base",
+    "geometry": "5e68fe12d0f5145fe66d3d0a75a16bdad47fd506a46707a3b3722bfa955e137f",
+    "split": "train",
+    "original": 19.0,
+    "stations": [
+      19.678479970032946,
+      19.678479970032946,
+      19.428323466543848
+    ],
+    "median": 19.678479970032946,
+    "sd": 0.117924906650038,
+    "visible_median": null
+  },
+  {
+    "id": "straight-fixed-2-f035-base",
+    "geometry": "4b23076f9aee7c1ddcf5c82d14224e645270bf7b0f565983a7e995855ed6dd3a",
+    "split": "train",
+    "original": 11.302429061317092,
+    "stations": [
+      11.630045772944001,
+      11.302429061317092,
+      11.630045772944001
+    ],
+    "median": 11.630045772944001,
+    "sd": 0.6255809104376882,
+    "visible_median": null
+  },
+  {
+    "id": "straight-fixed-2-f050-base",
+    "geometry": "62e000e0c08793cf25464d57293b240515a0971709bc2a70ebf719d05af3248d",
+    "split": "train",
+    "original": 11.629253990016563,
+    "stations": [
+      11.629253990016565,
+      11.629253990016561,
+      10.551171342901782
+    ],
+    "median": 10.923163265367648,
+    "sd": 0.5899749934550688,
+    "visible_median": null
+  },
+  {
+    "id": "straight-fixed-2-f066-base",
+    "geometry": "c63102953f8284fd707bb0088ca4ec9e27d13404da3a1c86197c580a83c327bd",
+    "split": "train",
+    "original": 11.630145258750762,
+    "stations": [
+      11.630145258750762,
+      11.959519028305053,
+      11.630145258750762
+    ],
+    "median": 11.630145258750762,
+    "sd": 0.4823073400128709,
+    "visible_median": null
+  },
+  {
+    "id": "straight-fixed-2-f081-base",
+    "geometry": "34cc4d12952a667232659ed661da70ce97b05902701a214783c35266f07096b3",
+    "split": "train",
+    "original": 11.256460834252486,
+    "stations": [
+      10.217802632949684,
+      11.256460834252485,
+      10.92374757267189
+    ],
+    "median": 10.883229156110879,
+    "sd": 0.5505245478619004,
+    "visible_median": null
+  },
+  {
+    "id": "straight-fixed-2-f094-base",
+    "geometry": "557e855666442b92e65a6e0f5d90c7bb9069545a2d81717a6fc41f6d65b40064",
+    "split": "train",
+    "original": 11.629947884896762,
+    "stations": [
+      11.629947884896762,
+      11.62994788489676,
+      11.62994788489676
+    ],
+    "median": 11.62994788489676,
+    "sd": 0.6659597472051041,
+    "visible_median": null
+  },
+  {
+    "id": "straight-fixed-2-f110-base",
+    "geometry": "d7093e42b5af526a20ecd28557bf2d98859459b1f0e9bdd5216eb6e87a6a8c1a",
+    "split": "train",
+    "original": 11.630137693707383,
+    "stations": [
+      11.630137693707383,
+      11.630137693707383,
+      11.630137693707383
+    ],
+    "median": 11.630137693707383,
+    "sd": 0.5470327826699685,
+    "visible_median": 11.63014405136354
+  },
+  {
+    "id": "straight-fixed-3-f035-base",
+    "geometry": "aec898eebf4d57653ad8440a16c5bdcc5e150c587b4220971f7d4133f5ffa540",
+    "split": "train",
+    "original": 13.371071487166724,
+    "stations": [
+      13.041337687712437,
+      13.371071487166724,
+      13.041337687712437
+    ],
+    "median": 13.041337687712437,
+    "sd": 0.4200420684883669,
+    "visible_median": null
+  },
+  {
+    "id": "straight-fixed-3-f050-base",
+    "geometry": "f2e3ee1acd3a8bf39d98f717d9f277d208666655a3c89cf9136406b977fd021b",
+    "split": "train",
+    "original": 13.70595390596965,
+    "stations": [
+      13.041594578572932,
+      13.70595390596965,
+      13.041594578572933
+    ],
+    "median": 13.041594578572933,
+    "sd": 0.6327918670955949,
+    "visible_median": null
+  },
+  {
+    "id": "straight-fixed-3-f066-base",
+    "geometry": "8e2766aa9b22bbbb52699bc24f7980a32542cda76b1825bb9d3b0aeee4daf3e2",
+    "split": "train",
+    "original": 13.040965484784845,
+    "stations": [
+      13.040965484784845,
+      13.040965484784845,
+      13.040965484784845
+    ],
+    "median": 13.040965484784845,
+    "sd": 0.5817197670080944,
+    "visible_median": null
+  },
+  {
+    "id": "straight-fixed-3-f081-base",
+    "geometry": "7f45494314f995e2a5a91be49bef28faa560996c720ba493dab4cffd6e5f64d2",
+    "split": "train",
+    "original": 13.701973332027684,
+    "stations": [
+      13.37170534959391,
+      13.701973332027684,
+      13.041437367160132
+    ],
+    "median": 13.701973332027684,
+    "sd": 0.4192263644458061,
+    "visible_median": null
+  },
+  {
+    "id": "straight-fixed-3-f094-base",
+    "geometry": "e515468e2c1de0f4e3e6740d341c495d0c3cd95408abee7adc34a7e69ff785df",
+    "split": "train",
+    "original": 13.041390411597526,
+    "stations": [
+      13.041390411597526,
+      13.041390411597526,
+      13.375742867966782
+    ],
+    "median": 13.041390411597526,
+    "sd": 0.6139021493420554,
+    "visible_median": null
+  },
+  {
+    "id": "straight-fixed-3-f110-base",
+    "geometry": "504b3c93114e9b78067ba8421667c5b4d6c9daf44a586c5fb2ab2e887d8b71b7",
+    "split": "train",
+    "original": 13.041422947007685,
+    "stations": [
+      13.041422947007685,
+      13.375595388653483,
+      13.041422947007685
+    ],
+    "median": 13.041422947007685,
+    "sd": 0.5265260679264854,
+    "visible_median": 13.041053839199993
+  },
+  {
+    "id": "straight-fixed-4-f035-base",
+    "geometry": "54e38b2773c0b39498818be76f0d426a398ce8fd36f01c33458f44ca4d8b2f8d",
+    "split": "train",
+    "original": 17.985036975916913,
+    "stations": [
+      18.691360354408893,
+      18.01831286802622,
+      18.691360354408893
+    ],
+    "median": 18.691360354408893,
+    "sd": 0.5311230056138355,
+    "visible_median": null
+  },
+  {
+    "id": "straight-fixed-4-f050-base",
+    "geometry": "8659db86b7143989b0e2352703be36de0fbd4b9ab9c55820f7de64f894231a51",
+    "split": "train",
+    "original": 18.35410689335259,
+    "stations": [
+      18.69163679679827,
+      18.354106893352593,
+      18.35410689335259
+    ],
+    "median": 18.69163679679827,
+    "sd": 0.5894006480335683,
+    "visible_median": null
+  },
+  {
+    "id": "straight-fixed-4-f066-base",
+    "geometry": "eb15c9499de0fd5f00b5f894a3e05db1466acd727c4f7ed02b58d4d25e966318",
+    "split": "train",
+    "original": 18.35634418466759,
+    "stations": [
+      18.68947270991734,
+      18.356344184667595,
+      18.35634418466759
+    ],
+    "median": 18.68947270991734,
+    "sd": 0.47737873223890653,
+    "visible_median": null
+  },
+  {
+    "id": "straight-fixed-4-f081-base",
+    "geometry": "8bc0eb1e2e979c62c2ac0785823a3b74dda902ff278d2d36a7e21ca588fd406c",
+    "split": "train",
+    "original": 18.691546273068354,
+    "stations": [
+      17.960429025739046,
+      18.691546273068354,
+      18.69154627306835
+    ],
+    "median": 18.69154627306835,
+    "sd": 0.5793069112790621,
+    "visible_median": null
+  },
+  {
+    "id": "straight-fixed-4-f094-base",
+    "geometry": "92fbfa7b264e8f12ff9ff1423eb3e7ad4b68b5bb10d0bb0915293d02251b24c7",
+    "split": "train",
+    "original": 17.98528773131813,
+    "stations": [
+      17.278795394564312,
+      17.98528773131813,
+      17.278795394564312
+    ],
+    "median": 17.278795394564312,
+    "sd": 0.6754181112552904,
+    "visible_median": null
+  },
+  {
+    "id": "straight-fixed-4-f110-base",
+    "geometry": "8baa5d969992d4fbaff357bbaa3abfd32e8e92c16b936df7278c8473a016471a",
+    "split": "train",
+    "original": 18.354951568347968,
+    "stations": [
+      18.691298195409395,
+      18.354951568347968,
+      17.2786834685223
+    ],
+    "median": 18.01860494128654,
+    "sd": 0.7774281850036076,
+    "visible_median": 18.35563937947375
+  },
+  {
+    "id": "straight-step-2-4-f048-base",
+    "geometry": "6e64c1de6054f9c952d6730c11dbb7cc588456a5957d920869dc09175fc6032a",
+    "split": "train",
+    "original": 11.629186547170018,
+    "stations": [
+      11.629186547170017,
+      11.629186547170017,
+      10.55124646328424
+    ],
+    "median": 10.923077682220145,
+    "sd": 0.5899733865954881,
+    "visible_median": null
+  },
+  {
+    "id": "straight-step-2-4-f059-base",
+    "geometry": "cba992b979678bca8f4c9cce2a418b9a967337e34ac6ff5b83ac252fbd6a5816",
+    "split": "train",
+    "original": 11.630076877473535,
+    "stations": [
+      11.630076877473535,
+      11.630076877473535,
+      11.630076877473535
+    ],
+    "median": 11.630076877473535,
+    "sd": 0.6183141428727831,
+    "visible_median": null
+  },
+  {
+    "id": "straight-step-2-4-f066-base",
+    "geometry": "b9514c6388c6c49c94c523a20912b873b764888e276741a494afb63716e9561c",
+    "split": "train",
+    "original": 11.630097943638745,
+    "stations": [
+      13.040890577341596,
+      11.630097943638745,
+      11.301976380646703
+    ],
+    "median": 11.630097943638745,
+    "sd": 1.1523420798933246,
+    "visible_median": null
+  },
+  {
+    "id": "straight-step-2-4-f076-base",
+    "geometry": "c9dddd595677bcd438f4cee92bdd170da7cb793843f271616776ebaf45585d15",
+    "split": "train",
+    "original": 17.613265892325487,
+    "stations": [
+      18.35571745796593,
+      17.613265892325487,
+      14.824839173290872
+    ],
+    "median": 17.278316018210695,
+    "sd": 1.6013850655508837,
+    "visible_median": null
+  },
+  {
+    "id": "straight-step-2-4-f087-base",
+    "geometry": "6a0bd15d536048aba2d96894d978a292e23c898afcc2f7b2b72838d938a6fa4c",
+    "split": "train",
+    "original": 17.616613241807364,
+    "stations": [
+      18.691687489064222,
+      17.616613241807364,
+      18.69168748906422
+    ],
+    "median": 18.3538945549983,
+    "sd": 0.6021859981628865,
+    "visible_median": 18.017187590015197
+  },
+  {
+    "id": "straight-step-4-2-f048-base",
+    "geometry": "caec9844bdc7491b67b5ab5087d5636b2130b20029cbce73c0a9d671690fa587",
+    "split": "train",
+    "original": 18.35031556615256,
+    "stations": [
+      18.691524141907678,
+      18.35031556615256,
+      17.960561193924228
+    ],
+    "median": 18.691524141907678,
+    "sd": 0.5362166545636448,
+    "visible_median": null
+  },
+  {
+    "id": "straight-step-4-2-f059-base",
+    "geometry": "a010f5832f9091315306a3a89f3035c9d2ac6712ac8a98a425f5277207e1cbde",
+    "split": "train",
+    "original": 18.69074893955058,
+    "stations": [
+      18.355645359480256,
+      19.025852519620905,
+      18.69074893955058
+    ],
+    "median": 18.69074893955058,
+    "sd": 0.5340388407808032,
+    "visible_median": null
+  },
+  {
+    "id": "straight-step-4-2-f066-base",
+    "geometry": "dd5624e32f8730706a3601c4430ac1915fc36b57d036e50f8937426d9a7f5474",
+    "split": "train",
+    "original": 18.35558702520752,
+    "stations": [
+      17.278406095481827,
+      18.35558702520752,
+      18.69081051908487
+    ],
+    "median": 18.02036353133017,
+    "sd": 0.7773566122938363,
+    "visible_median": null
+  },
+  {
+    "id": "straight-step-4-2-f076-base",
+    "geometry": "bc066073eaeedc26a6e155245aff16a85f3f91d6e4653c11531b8a15168de0ee",
+    "split": "train",
+    "original": 12.6721663091915,
+    "stations": [
+      10.212998503556829,
+      12.6721663091915,
+      17.278665560969912
+    ],
+    "median": 12.6721663091915,
+    "sd": 3.2621844831557,
+    "visible_median": null
+  },
+  {
+    "id": "straight-step-4-2-f087-base",
+    "geometry": "35931788c0ca8974c5d8ccb19392919a3b5ce91c6559c1ae254f7e942f4e80cf",
+    "split": "train",
+    "original": 10.895432505747246,
+    "stations": [
+      11.258968534919335,
+      10.895432505747245,
+      10.552151927365962
+    ],
+    "median": 10.895432505747246,
+    "sd": 0.5730683686146266,
+    "visible_median": 10.895710752776383
+  },
+  {
+    "id": "arc-fixed-2-f039-base",
+    "geometry": "db1fe63cced8c9d18307edbdb6a2644bf728b842885b6c50246d3921f2062ca1",
+    "split": "held_trajectory",
+    "original": 11.123478359008143,
+    "stations": [
+      10.983745680617975,
+      11.123478359008143,
+      11.816641239282259
+    ],
+    "median": 11.26321103739831,
+    "sd": 0.5310398440117303,
+    "visible_median": null
+  },
+  {
+    "id": "arc-fixed-2-f057-base",
+    "geometry": "091e05db076d0f1ca6f96c336d23a73e9881b7ebdb787fe0a98ac0fbdbbfb9d3",
+    "split": "held_trajectory",
+    "original": 10.191857964499794,
+    "stations": [
+      11.181912708925031,
+      10.191857964499794,
+      10.191857964499794
+    ],
+    "median": 10.191857964499796,
+    "sd": 0.5949488577569306,
+    "visible_median": null
+  },
+  {
+    "id": "arc-fixed-2-f074-base",
+    "geometry": "948c7f7261f9786b680338f8762eefc64ebf7a1a5bce786d7d578396dcd1c679",
+    "split": "held_trajectory",
+    "original": 10.990419198119795,
+    "stations": [
+      9.991377278307816,
+      10.990419198119794,
+      10.990419198119794
+    ],
+    "median": 10.990419198119794,
+    "sd": 0.41534139766236766,
+    "visible_median": null
+  },
+  {
+    "id": "arc-fixed-2-f091-base",
+    "geometry": "38f38a3f685a280f291042b5034bf973678799d5e737242ff3b06e941cc4c6b3",
+    "split": "held_trajectory",
+    "original": 10.655666428472024,
+    "stations": [
+      11.417918917661726,
+      10.830378555082316,
+      10.830378555082316
+    ],
+    "median": 10.830378555082316,
+    "sd": 0.5709621677616725,
+    "visible_median": null
+  },
+  {
+    "id": "arc-fixed-2-f106-base",
+    "geometry": "50442dd9c4309e9d2b60a78a13b4478d0107e46a7fa4e2fe426ae7ee1878c9f9",
+    "split": "held_trajectory",
+    "original": 10.99509152632652,
+    "stations": [
+      11.813495746295875,
+      10.995091526326522,
+      10.99509152632652
+    ],
+    "median": 10.995091526326522,
+    "sd": 0.5716075792633624,
+    "visible_median": null
+  },
+  {
+    "id": "arc-fixed-2-f125-base",
+    "geometry": "b2888a0af592a05564aba1bcca3bfef7cded09a8bce128dd6725875c494bb67b",
+    "split": "held_trajectory",
+    "original": 11.124220795491455,
+    "stations": [
+      10.975215948922104,
+      11.273225642060808,
+      11.815449813761699
+    ],
+    "median": 11.544337727911255,
+    "sd": 0.4824356029761239,
+    "visible_median": 11.26930947591573
+  },
+  {
+    "id": "arc-fixed-3-f039-base",
+    "geometry": "40135191b9fdbfae560d52bba3833dd092659278cd78140d1b8dd77bc5ed042c",
+    "split": "held_trajectory",
+    "original": 13.201650438284695,
+    "stations": [
+      13.201650438284693,
+      13.201650438284695,
+      13.201650438284695
+    ],
+    "median": 13.201650438284695,
+    "sd": 0.4878030656600072,
+    "visible_median": null
+  },
+  {
+    "id": "arc-fixed-3-f057-base",
+    "geometry": "880d2f5994761ea0a4c69076fedff881e64e938a3aae84f988614ac5e909abcd",
+    "split": "held_trajectory",
+    "original": 13.36124731934844,
+    "stations": [
+      13.36124731934844,
+      13.257577312738473,
+      13.153907306128506
+    ],
+    "median": 13.257577312738473,
+    "sd": 0.543505988578276,
+    "visible_median": null
+  },
+  {
+    "id": "arc-fixed-3-f074-base",
+    "geometry": "2f492e30938b22ed3ac494343bff6d012f6e3a0dcacd698adc7602490037f52a",
+    "split": "held_trajectory",
+    "original": 14.033031864824089,
+    "stations": [
+      13.535810861687512,
+      14.033031864824089,
+      14.033031864824089
+    ],
+    "median": 14.033031864824089,
+    "sd": 0.4454137650171845,
+    "visible_median": null
+  },
+  {
+    "id": "arc-fixed-3-f091-base",
+    "geometry": "14001aa62975ad6a9aaa6f56476f00bda8bfc38aa99477bf2289daa1261009a6",
+    "split": "held_trajectory",
+    "original": 13.529881969311731,
+    "stations": [
+      13.349036839765805,
+      13.815185999498519,
+      13.634340869952588
+    ],
+    "median": 13.63434086995259,
+    "sd": 0.49297932873498634,
+    "visible_median": null
+  },
+  {
+    "id": "arc-fixed-3-f106-base",
+    "geometry": "b619fb550e9877992af09a0332bf51147cc73a124685f6b3c37b9fcb31afd6f1",
+    "split": "held_trajectory",
+    "original": 13.20571096451335,
+    "stations": [
+      13.20571096451335,
+      13.20571096451335,
+      13.497240958233025
+    ],
+    "median": 13.20571096451335,
+    "sd": 0.3227234953278448,
+    "visible_median": null
+  },
+  {
+    "id": "arc-fixed-3-f125-base",
+    "geometry": "9915080a5263c67c25c48acb8b30bd9602e6c2a442260ce487a30fec6fc7ff0e",
+    "split": "held_trajectory",
+    "original": 13.61410521924056,
+    "stations": [
+      13.348955781407572,
+      13.348955781407572,
+      13.772861166625606
+    ],
+    "median": 13.50771172879262,
+    "sd": 0.5819525456728754,
+    "visible_median": 13.77291571572184
+  },
+  {
+    "id": "arc-fixed-4-f039-base",
+    "geometry": "96a426ceaaaf3b7105737c946e8793fabaece21af0cb6627fb7a39ca56629e86",
+    "split": "held_trajectory",
+    "original": 17.917613972389947,
+    "stations": [
+      17.383068602424483,
+      17.917613972389947,
+      18.489370262867126
+    ],
+    "median": 17.917613972389947,
+    "sd": 0.614967331843735,
+    "visible_median": null
+  },
+  {
+    "id": "arc-fixed-4-f057-base",
+    "geometry": "2880c0447a20731f2646a73347424b57203e9a2c1a453faffdff1f48b675cb92",
+    "split": "held_trajectory",
+    "original": 17.48820778235721,
+    "stations": [
+      17.26766546619043,
+      17.48820778235721,
+      16.512830375001585
+    ],
+    "median": 17.26766546619043,
+    "sd": 0.44533233625699625,
+    "visible_median": null
+  },
+  {
+    "id": "arc-fixed-4-f074-base",
+    "geometry": "e659721b427bbec15b7bd1746cb91c49839d9d3f2ed6755a257f53ac4a01edee",
+    "split": "held_trajectory",
+    "original": 16.071385786489596,
+    "stations": [
+      16.0713857864896,
+      16.011036309336387,
+      16.131735263642806
+    ],
+    "median": 16.0713857864896,
+    "sd": 0.40059581353180207,
+    "visible_median": null
+  },
+  {
+    "id": "arc-fixed-4-f091-base",
+    "geometry": "848cad45bda6066e6405f54aebd8a77cc27141a46ad588ca9ff4812bf1c9dff9",
+    "split": "held_trajectory",
+    "original": 16.23138181350795,
+    "stations": [
+      16.426204108089568,
+      16.23138181350795,
+      17.34716941369875
+    ],
+    "median": 17.152347119117138,
+    "sd": 0.6587923153697445,
+    "visible_median": null
+  },
+  {
+    "id": "arc-fixed-4-f106-base",
+    "geometry": "32660e04cc1b67be8d3257a43c7561273f2722487ed661c9ab41319de3e287d1",
+    "split": "held_trajectory",
+    "original": 18.802874290966688,
+    "stations": [
+      18.80287429096669,
+      18.802874290966688,
+      17.704714648447272
+    ],
+    "median": 18.195714467042993,
+    "sd": 0.5949290769958284,
+    "visible_median": null
+  },
+  {
+    "id": "arc-fixed-4-f125-base",
+    "geometry": "706f9fe48197516734daa9748310bfdd3c9b63fb334b448364419284d52f5bf4",
+    "split": "held_trajectory",
+    "original": 18.201512396846987,
+    "stations": [
+      17.37682634406437,
+      18.201512396846987,
+      19.026198449629604
+    ],
+    "median": 18.201512396846987,
+    "sd": 0.7910536216174929,
+    "visible_median": 18.202014723858817
+  },
+  {
+    "id": "arc-step-2-4-f056-base",
+    "geometry": "d46f94ae8d98afd2f7782630c19519832ff677008684f1cc61d749a02e70282d",
+    "split": "held_trajectory",
+    "original": 10.209517006299073,
+    "stations": [
+      11.194757151595399,
+      10.209517006299075,
+      11.194757151595397
+    ],
+    "median": 10.209517006299075,
+    "sd": 0.592055643751914,
+    "visible_median": null
+  },
+  {
+    "id": "arc-step-2-4-f067-base",
+    "geometry": "38b23eaae3efecbbf7d36ed6bd4d67e5f14e69a06e1fc84ff86ef685c1c45d84",
+    "split": "held_trajectory",
+    "original": 10.995881111085072,
+    "stations": [
+      10.995881111085072,
+      10.995881111085072,
+      10.995881111085072
+    ],
+    "median": 10.995881111085072,
+    "sd": 2.2932668186396043e-15,
+    "visible_median": null
+  },
+  {
+    "id": "arc-step-2-4-f074-base",
+    "geometry": "d18eb3004efb298f8f1195f76dcd0c46d3c8d348a46ce75709b04000aa7df960",
+    "split": "held_trajectory",
+    "original": 10.046747349692327,
+    "stations": [
+      12.541142258034002,
+      10.046747349692327,
+      11.044505313028996
+    ],
+    "median": 11.044505313028996,
+    "sd": 1.4042185463776082,
+    "visible_median": null
+  },
+  {
+    "id": "arc-step-2-4-f084-base",
+    "geometry": "f5e525777c56146b7754e8b86118900c090bda96f458f057acbd077bfb83736f",
+    "split": "held_trajectory",
+    "original": 16.78774693304312,
+    "stations": [
+      16.52385111509863,
+      16.78774693304312,
+      15.077024330766562
+    ],
+    "median": 16.52385111509863,
+    "sd": 1.0073025157280844,
+    "visible_median": null
+  },
+  {
+    "id": "arc-step-2-4-f095-base",
+    "geometry": "af0ec64a902514a7e307de700fd95128ca34548f591fdb4114ece992434933db",
+    "split": "held_trajectory",
+    "original": 17.10015188008579,
+    "stations": [
+      17.32275169204381,
+      17.32275169204381,
+      17.545351504001832
+    ],
+    "median": 17.32275169204381,
+    "sd": 0.4944637188933142,
+    "visible_median": 17.32252830105859
+  },
+  {
+    "id": "arc-step-4-2-f056-base",
+    "geometry": "b6590a6712bf72510e7a0bc75f16e535063b6b0aba45229d85ba173358f48f4d",
+    "split": "held_trajectory",
+    "original": 17.492078438805862,
+    "stations": [
+      17.49207843880586,
+      17.492078438805862,
+      16.520389551260905
+    ],
+    "median": 17.49207843880586,
+    "sd": 0.6049687011586624,
+    "visible_median": null
+  },
+  {
+    "id": "arc-step-4-2-f067-base",
+    "geometry": "353234d1acbe92e1f2a9a3ca92d3fd3e245745a8842bfaa383cd4051768a8d7f",
+    "split": "held_trajectory",
+    "original": 16.032115400194897,
+    "stations": [
+      16.032115400194897,
+      16.032115400194897,
+      17.030655944180875
+    ],
+    "median": 16.032115400194897,
+    "sd": 0.5897017545832393,
+    "visible_median": null
+  },
+  {
+    "id": "arc-step-4-2-f074-base",
+    "geometry": "4c53b4369279cb3b8fd5cda85117e2f9a379605a1b3fcaa7cc4786ec2e1bc17c",
+    "split": "held_trajectory",
+    "original": 16.032628646816043,
+    "stations": [
+      15.034260861915339,
+      16.032628646816043,
+      16.032628646816043
+    ],
+    "median": 16.032628646816043,
+    "sd": 0.49609294079641447,
+    "visible_median": null
+  },
+  {
+    "id": "arc-step-4-2-f084-base",
+    "geometry": "272bd7f2bbbd7001d5e6a3a67dc1aaf8526b61f63ab8968b487d79daafb4b8ff",
+    "split": "held_trajectory",
+    "original": 11.432019520473169,
+    "stations": [
+      9.97925052318492,
+      11.432019520473167,
+      15.306070179908492
+    ],
+    "median": 11.432019520473167,
+    "sd": 2.2027733127448914,
+    "visible_median": null
+  },
+  {
+    "id": "arc-step-4-2-f095-base",
+    "geometry": "184ccb475f32b135772e10eb2605afab680da4c866500881495e009aab096409",
+    "split": "held_trajectory",
+    "original": 11.274641264700431,
+    "stations": [
+      10.845777718107996,
+      11.274641264700431,
+      10.39409307745587
+    ],
+    "median": 10.845777718107998,
+    "sd": 0.5724218109148882,
+    "visible_median": 10.845846033414768
+  }
+]

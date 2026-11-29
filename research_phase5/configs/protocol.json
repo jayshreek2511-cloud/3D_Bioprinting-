@@ -1,0 +1,17 @@
+{
+ "replication_seeds":[42,43,44,45,46,47,48,49],
+ "confirmatory_seeds":[42,43,44,45,46],
+ "specificity_controls":["correct","shuffle","within","class_mean","constant","emitter","detached"],
+ "screen_seed":42,
+ "updates":150,
+ "batch_size":32,
+ "lr":0.0003,
+ "weight":0.1,
+ "checkpoint":"held authored trajectory base macro F1",
+ "official_test_used":false,
+ "calibration_seed":13939769,
+ "risk_false_rejection_targets":[0.05,0.10,0.20],
+ "efficiency_budgets":[48,96,192,384,768,1536],
+ "efficiency_subset_seeds":[13939763,13939764,13939765],
+ "decision":"correct targets must beat shuffled/class-conditional controls and add benefit beyond official synthetic at multiple budgets without an adverse matched-risk tradeoff"
+}

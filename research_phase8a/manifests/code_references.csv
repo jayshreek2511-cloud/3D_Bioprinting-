@@ -1,0 +1,10 @@
+artifact,source_reference,scope
+Keras original,research_audit/original_code/baseline/BASELINE CNN(EXTRACTED).py,baseline split and callbacks
+Original archive,research_audit/reports/BASELINE_CODE_AUDIT.md,hash provenance and historical metrics
+Phase 3 B03/B04,research_trials/scripts/train_official.py:28,Hybrid and frozen DINO feature extractor at lines 28 and 83
+DINO architecture,research_trials/checkpoints/dinov2_source/dinov2/models/vision_transformer.py:182,position interpolation and ViT-S constructor at line 364
+Phase 4 H01-H03,research_phase4/scripts/controlled_learning.py:116,Network and matched run block at line 328
+Phase 4 archived logs,research_phase4/logs/transformers.log,three seeds per head and best updates
+Phase 4 latency,research_phase4/results/attention_inference.json,archived CUDA timing
+Phase 5 non-executed H branches,research_phase5/scripts/exact_replay.py:134,copied definitions not additional runs
+Official partitions,research_trials/manifests/official_development.csv,frozen train-derived fit and development IDs

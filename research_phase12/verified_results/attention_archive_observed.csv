@@ -1,0 +1,17 @@
+Contrast,Endpoint,Seed 51 pp,Seed 52 pp,Seed 53 pp,Mean pp,"Seed SD [range], pp",Image interval pp
+attention minus static fine,all,-0.45,+1.95,+5.82,+2.44,"3.164 [-0.450, 5.820]","[+1.21, +3.60]"
+attention minus static fine,infill,-2.28,-4.12,+3.52,-0.96,"3.987 [-4.120, 3.520]","[-2.79, +0.79]"
+attention minus static fine,line,+1.42,+7.97,+8.23,+5.87,"3.859 [1.420, 8.230]","[+4.27, +7.41]"
+attention minus static fine,defect_accept,-8.25,-3.60,+8.93,-0.98,"8.886 [-8.250, 8.930]",—
+attention minus static coarse,all,-1.16,-0.03,+0.42,-0.25,"0.814 [-1.160, 0.420]","[-1.23, +0.63]"
+attention minus static coarse,infill,-2.43,-0.44,+1.45,-0.47,"1.940 [-2.430, 1.450]","[-1.91, +1.01]"
+attention minus static coarse,line,+0.19,+0.14,-0.59,-0.09,"0.437 [-0.590, 0.190]","[-1.36, +1.13]"
+attention minus static coarse,defect_accept,+0.53,+4.28,-1.73,+1.03,"3.036 [-1.730, 4.280]",—
+fine attention minus pool,all,-2.22,+4.94,+1.99,+1.57,"3.598 [-2.220, 4.940]","[+0.41, +2.55]"
+fine attention minus pool,infill,-6.06,+7.50,+1.50,+0.98,"6.795 [-6.060, 7.500]","[-0.50, +2.57]"
+fine attention minus pool,line,+1.56,+2.64,+2.41,+2.21,"0.569 [1.560, 2.640]","[+0.75, +3.58]"
+fine attention minus pool,defect_accept,+9.98,+0.83,+7.65,+6.15,"4.755 [0.830, 9.980]",—
+fine attention minus R18,all,-5.03,-1.92,-2.26,-3.07,"1.706 [-5.030, -1.920]","[-4.24, -2.00]"
+fine attention minus R18,infill,-5.17,-3.64,-0.84,-3.21,"2.196 [-5.170, -0.840]","[-5.02, -1.42]"
+fine attention minus R18,line,-4.92,-0.15,-3.67,-2.91,"2.473 [-4.920, -0.150]","[-4.34, -1.44]"
+fine attention minus R18,defect_accept,+10.88,+1.88,+6.15,+6.30,"4.502 [1.880, 10.880]",—

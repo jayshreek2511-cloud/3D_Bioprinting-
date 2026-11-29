@@ -1,0 +1,28 @@
+{
+  "budget": 25000,
+  "validation": {
+    "R18": [
+      0.9340901502838879,
+      0.9224323675380058,
+      0.9284375471327446
+    ],
+    "Mobile": [
+      0.9467841113648547,
+      0.9416066486819231,
+      0.9462398981299325
+    ],
+    "Swin": [
+      0.9502589288655542,
+      0.9550247814048838,
+      0.9453865436105117
+    ]
+  },
+  "strong_cnn": "Mobile",
+  "delta": [
+    0.0034748175006994453,
+    0.013418132722960663,
+    -0.0008533545194208125
+  ],
+  "advance": false,
+  "rule": "Continue if Swin differs from strongest CNN by at least one point mean on validation, with the same direction on two paired seeds. This includes robust losses."
+}

@@ -1,0 +1,22 @@
+# Research trial matrix
+
+The decision criteria are matched pretrained controls, paired seed changes, error directions, geometry and appearance cohorts, reproducible exposures, and compute. These are provisional development comparisons. Weak and negative effects are retained. No real-run independence claim is supported.
+
+| Trial | Phase 4 evidence | Decision and remaining requirement |
+|---|---|---|
+| T01 CNN–Transformer | H02 is 0.913 real macro F1 versus 0.911 global pooling and 0.908 matched MLP. Directions vary across paired seeds. | Retain as a control comparison. Require an independently grouped effect before using attention as the contribution. |
+| T02 Nozzle-relative attention | No direct supervised Phase 4 test. Real reviewer sheets are blank. | Pending human centers, center error and known inference geometry. |
+| T03 Cartesian–polar representation | Phase 2 perturbation evidence remains. No defensible center-grounded learning comparison. | Pending annotations, center stability and repeatability. |
+| T04 Geometry-supervised multitask | E01–E07 compare width, coverage, projected and optical targets under shared exposure budgets. Loss/gradient and auxiliary metrics show what each objective learned. | Retain for controlled follow-up where auxiliary quality and real discrimination improve together. Compare under a locked real cohort. |
+| T05 Ordinal nominal amount | G02/G03 and steady-only G03 separate plain ordinal prediction from auxiliary use. | Inspect steady and post-step strata. Stable effect across both is an open question. Severity is a separate target. |
+| T06 Synthetic quantitative supervision | 24 optical target checks and four authored routes improve experimental control. Generated-only versus official-only provisional real F1 was 0.329 versus 0.511 at equal images and steps. | Useful for supervised geometry, with weak evidence for standalone classification transfer. Test optical and material diversity. |
+| T07 Cross-domain contrastive | C04/C06 support official synthetics at a low real-data budget. Direct cross-domain contrastive learning was not run. | Keep conditional on justified cross-domain positives and independent real partitions. |
+| T08 Counterfactual training | F01–F08 separate augmented renders, embedding consistency, projection, ranking and variance. The original 96-update failures recover on synthetic after longer training, while real transfer remains limited. | Prefer measured geometry and error tradeoffs over appearance distance alone. No universal objective validated. |
+| T09 Pattern conditioning | G04/G05 compare a pattern embedding and two heads under common data. Benefit depends on cohort and error direction. | Validate where the print program supplies pattern at inference. Avoid routing claims without testing incorrect pattern labels. |
+| T10 Foundation-model transfer | Phase 3 frozen DINOv2 reference remains; Phase 4 pretrained ResNet18 replicated and improved modestly with longer training. | Retain both as references rather than selecting an architecture from provisional data. |
+| T11 Selective calibration | Good→Over and defective→Good rates now available across many trials. No independent calibration cohort. | Record probabilities and assess risk–coverage on new run groups. |
+| T12 Conformal prediction | No new real-run assignments recovered. Perceptual groups are unsuitable substitutes. | Postpone until exchangeable calibration/test units can be justified. |
+| T13 Geometry–appearance disentanglement | Actual different-geometry separation, same-geometry appearance distance, projection/backbone rank, class separation and width-probe results available. | Reject apparent improvements that also remove discriminative geometry. Use held trajectory and matched palette jointly. |
+| T14 Command versus geometry | Width/coverage/masks and ordinal target ablations show when annotated variables help. Projected targets and Cryptomatte differ in meaning. | Retain as a measurement-driven hypothesis. Calibrate labels and verify real segmentation before claims. |
+| T15 Temporal response | Authored new route families include both rising and falling step states. Geometry histories and temporal controls still depend on the simulator. | Test repeated matched steps on independent geometries and future real timestamped runs. |
+| T16 History-aware attention | Merged liquid meshes lack verified age even with optical visibility. No reliable real-available history input established. | Postponed. Do not substitute simulated history for real inference input. |

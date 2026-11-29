@@ -1,0 +1,1 @@
+{"bake": "smoke-p5-parallel_tight-fixed-3", "seconds": 28.74991410000075, "results": [["FINISHED"], ["FINISHED"]], "path_length": 194.0, "end": 256, "points": [[-29, -10, 0], [29, -10, 0], [29, 0, 0], [-29, 0, 0], [-29, 10, 0], [29, 10, 0]]}

@@ -1,0 +1,74 @@
+{
+  "0": {
+    "pairs": 4852,
+    "cross_folder_pairs": 1649,
+    "cross_class_pairs": 2987,
+    "cross_folder_cross_class_pairs": 1007,
+    "identity_would_match": 1212,
+    "largest_components": [
+      237,
+      99,
+      35,
+      26,
+      17,
+      12,
+      11,
+      11
+    ]
+  },
+  "3": {
+    "pairs": 57572,
+    "cross_folder_pairs": 18773,
+    "cross_class_pairs": 36850,
+    "cross_folder_cross_class_pairs": 11949,
+    "identity_would_match": 9298,
+    "largest_components": [
+      978,
+      974,
+      4,
+      3,
+      3,
+      2,
+      2,
+      2
+    ]
+  },
+  "6": {
+    "pairs": 279335,
+    "cross_folder_pairs": 91612,
+    "cross_class_pairs": 182153,
+    "cross_folder_cross_class_pairs": 59624,
+    "identity_would_match": 42991,
+    "largest_components": [
+      2345,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "registered_pairs": 192,
+  "registration_edge_median": 0.621001548540798,
+  "exact_release_groups": {
+    "groups": 232,
+    "member_images": 473,
+    "split_spanning_groups": 42,
+    "split_spanning_members": 88,
+    "decoded_matches_equal_byte_matches": true,
+    "conflicting_label_groups": 0,
+    "cross_strata": {
+      "augmented_synth_line": 42
+    },
+    "cross_class_group_counts": {
+      "over": 2,
+      "under": 40
+    },
+    "cross_individual_images_by_split": {
+      "test": 44,
+      "train": 44
+    }
+  }
+}

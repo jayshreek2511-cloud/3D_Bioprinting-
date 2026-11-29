@@ -1,0 +1,30 @@
+00:01.953  blend            | Read blend: "<LOCAL_WORKSPACE>\research_pilots\simulation\working.blend"
+00:12.485  reports          | Fluid: Bake Data complete (7.40s)
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+00:13.547  reports          | Fluid: Bake Mesh complete (1.01s)
+00:14.844  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_scale-3-f01-f96-r50.png'
+00:15.766  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_reference-f24.png'
+00:16.782  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_reference-f48.png'
+00:17.797  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_reference-f72.png'
+00:18.844  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_light-intensity.png'
+00:19.813  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_light-direction.png'
+00:20.688  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_camera-focal.png'
+00:21.563  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_camera-shift.png'
+00:22.422  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_camera-position.png'
+00:23.266  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_camera-angle.png'
+00:24.141  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_material-color.png'
+00:25.000  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_material-roughness.png'
+00:25.047  reports          | Fluid: Free Mesh complete (0.03s)
+00:25.141  reports          | Fluid: Free Data complete (0.05s)
+00:31.141  reports          | Fluid: Bake Data complete (5.93s)
+00:31.985  reports          | Fluid: Bake Mesh complete (0.80s)
+00:32.875  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_scale-2-f01-f96-r50.png'
+00:32.922  reports          | Fluid: Free Mesh complete (0.02s)
+00:33.000  reports          | Fluid: Free Data complete (0.04s)
+00:39.547  reports          | Fluid: Bake Data complete (6.47s)
+00:40.625  reports          | Fluid: Bake Mesh complete (1.04s)
+00:41.578  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\extended_scale-4-f01-f96-r50.png'
+00:41.625  reports          | Fluid: Free Mesh complete (0.03s)
+00:41.719  reports          | Fluid: Free Data complete (0.05s)
+
+Blender quit

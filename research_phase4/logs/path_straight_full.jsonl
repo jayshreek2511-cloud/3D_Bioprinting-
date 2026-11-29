@@ -1,0 +1,12 @@
+{"bake": "straight-fixed-2", "seconds": 11.461073599999509, "results": [["FINISHED"], ["FINISHED"]], "path_length": 89.37561188601732, "end": 118, "points": [[-36, -29, 0], [32, 29, 0]]}
+{"bake": "straight-fixed-2", "frame": 110, "status": "cryptomatte", "path": "simulation/buffers/straight-fixed-2-f110.exr", "image_id": "straight-fixed-2-f110-base"}
+{"bake": "straight-fixed-3", "seconds": 12.485046100000545, "results": [["FINISHED"], ["FINISHED"]], "path_length": 89.37561188601732, "end": 118, "points": [[-36, -29, 0], [32, 29, 0]]}
+{"bake": "straight-fixed-3", "frame": 110, "status": "cryptomatte", "path": "simulation/buffers/straight-fixed-3-f110.exr", "image_id": "straight-fixed-3-f110-base"}
+{"bake": "straight-fixed-4", "seconds": 12.73094669999955, "results": [["FINISHED"], ["FINISHED"]], "path_length": 89.37561188601732, "end": 118, "points": [[-36, -29, 0], [32, 29, 0]]}
+{"bake": "straight-fixed-4", "frame": 110, "status": "cryptomatte", "path": "simulation/buffers/straight-fixed-4-f110.exr", "image_id": "straight-fixed-4-f110-base"}
+{"bake": "straight-step-2-4", "seconds": 12.516550199999983, "results": [["FINISHED"], ["FINISHED"]], "path_length": 89.37561188601732, "end": 118, "points": [[-36, -29, 0], [32, 29, 0]]}
+{"bake": "straight-step-2-4", "frame": 87, "status": "cryptomatte", "path": "simulation/buffers/straight-step-2-4-f087.exr", "image_id": "straight-step-2-4-f087-base"}
+{"bake": "straight-step-4-2", "seconds": 12.660495800000717, "results": [["FINISHED"], ["FINISHED"]], "path_length": 89.37561188601732, "end": 118, "points": [[-36, -29, 0], [32, 29, 0]]}
+{"bake": "straight-step-4-2", "frame": 87, "status": "cryptomatte", "path": "simulation/buffers/straight-step-4-2-f087.exr", "image_id": "straight-step-4-2-f087-base"}
+{"bake": "straight-step-3-2", "seconds": 12.258860199999617, "results": [["FINISHED"], ["FINISHED"]], "path_length": 89.37561188601732, "end": 118, "points": [[-36, -29, 0], [32, 29, 0]]}
+{"bake": "straight-step-3-2", "frame": 87, "status": "cryptomatte", "path": "simulation/buffers/straight-step-3-2-f087.exr", "image_id": "straight-step-3-2-f087-base"}

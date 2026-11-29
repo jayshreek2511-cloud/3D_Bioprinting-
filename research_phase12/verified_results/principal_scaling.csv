@@ -1,0 +1,12 @@
+Protocol,Fit images,Exposure / selection,ResNet18,MobileNetV3-L,Swin-T
+Small matched,500,"1,440 updates",81.1,—,84.6
+Small matched,"1,000","1,440 updates",85.8,—,87.5
+Small matched,"2,000","1,440 updates",88.6,—,89.4
+Small matched,"4,000","1,440 updates",90.8,—,92.1
+Balanced,"4,000",Validation-selected,91.0,92.3,93.6
+Balanced,"10,000",Validation-selected,92.8,94.3,95.1
+Balanced,"25,000",Validation-selected,93.9,95.6,95.9
+Balanced,"50,000",Validation-selected,95.1,96.5,96.7
+Balanced,"100,000",Validation-selected,95.7,96.4,97.0
+Full mixed,"480,725","7,512 updates",97.4,98.6,98.8
+Full real,"322,543","5,040 updates",—,98.453,98.403

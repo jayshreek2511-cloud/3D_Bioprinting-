@@ -1,0 +1,27 @@
+{"bake_id": "A-visibilityv3", "scales": [3.0], "anchor": null, "configuration": "A", "flip_ratio": 0.9700000286102295, "seconds": 54.18328790000123, "data": ["FINISHED"], "mesh": ["FINISHED"], "initial": {"flip_ratio": 0.8999999761581421, "resolution": 50, "engine": "BLENDER_EEVEE"}, "cache_bytes": 140101250}
+{"bake_id": "A-visibilityv3", "frame": 56, "status": "visibility_pass", "path": "simulation/buffers/A-visibilityv3-f056-crypto.exr"}
+{"bake_id": "A-visibilityv3", "frame": 56, "status": "world_shader", "path": "simulation/synthetic/A-visibilityv3-f056-world-shader.png", "geometry_equal": true, "buffers_equal": true}
+{"bake_id": "A-visibilityv3", "frame": 72, "status": "visibility_pass", "path": "simulation/buffers/A-visibilityv3-f072-crypto.exr"}
+{"bake_id": "A-visibilityv3", "frame": 72, "status": "world_shader", "path": "simulation/synthetic/A-visibilityv3-f072-world-shader.png", "geometry_equal": true, "buffers_equal": true}
+{"bake_id": "A-visibilityv3", "frame": 96, "status": "visibility_pass", "path": "simulation/buffers/A-visibilityv3-f096-crypto.exr"}
+{"bake_id": "A-visibilityv3", "frame": 96, "status": "world_shader", "path": "simulation/synthetic/A-visibilityv3-f096-world-shader.png", "geometry_equal": true, "buffers_equal": true}
+{"bake_id": "A-visibilityv3", "frame": 128, "status": "visibility_pass", "path": "simulation/buffers/A-visibilityv3-f128-crypto.exr"}
+{"bake_id": "A-visibilityv3", "frame": 128, "status": "world_shader", "path": "simulation/synthetic/A-visibilityv3-f128-world-shader.png", "geometry_equal": true, "buffers_equal": true}
+{"bake_id": "A-visibilityv3", "frame": 172, "status": "visibility_pass", "path": "simulation/buffers/A-visibilityv3-f172-crypto.exr"}
+{"bake_id": "A-visibilityv3", "frame": 172, "status": "world_shader", "path": "simulation/synthetic/A-visibilityv3-f172-world-shader.png", "geometry_equal": true, "buffers_equal": true}
+{"bake_id": "A-visibilityv3", "frame": 220, "status": "visibility_pass", "path": "simulation/buffers/A-visibilityv3-f220-crypto.exr"}
+{"bake_id": "A-visibilityv3", "frame": 220, "status": "world_shader", "path": "simulation/synthetic/A-visibilityv3-f220-world-shader.png", "geometry_equal": true, "buffers_equal": true}
+{"bake_id": "A-visibilityv3", "frame": 270, "status": "visibility_pass", "path": "simulation/buffers/A-visibilityv3-f270-crypto.exr"}
+{"bake_id": "A-visibilityv3", "frame": 270, "status": "world_shader", "path": "simulation/synthetic/A-visibilityv3-f270-world-shader.png", "geometry_equal": true, "buffers_equal": true}
+{"bake_id": "A-visibilityv3", "frame": 306, "status": "visibility_pass", "path": "simulation/buffers/A-visibilityv3-f306-crypto.exr"}
+{"bake_id": "A-visibilityv3", "frame": 306, "status": "world_shader", "path": "simulation/synthetic/A-visibilityv3-f306-world-shader.png", "geometry_equal": true, "buffers_equal": true}
+{"bake_id": "A-visibilityv3", "frame": 320, "status": "visibility_pass", "path": "simulation/buffers/A-visibilityv3-f320-crypto.exr"}
+{"bake_id": "A-visibilityv3", "frame": 320, "status": "world_shader", "path": "simulation/synthetic/A-visibilityv3-f320-world-shader.png", "geometry_equal": true, "buffers_equal": true}
+{"bake_id": "A-visibilityv3", "frame": 335, "status": "visibility_pass", "path": "simulation/buffers/A-visibilityv3-f335-crypto.exr"}
+{"bake_id": "A-visibilityv3", "frame": 335, "status": "world_shader", "path": "simulation/synthetic/A-visibilityv3-f335-world-shader.png", "geometry_equal": true, "buffers_equal": true}
+{"bake_id": "A-visibilityv3", "frame": 350, "status": "visibility_pass", "path": "simulation/buffers/A-visibilityv3-f350-crypto.exr"}
+{"bake_id": "A-visibilityv3", "frame": 350, "status": "world_shader", "path": "simulation/synthetic/A-visibilityv3-f350-world-shader.png", "geometry_equal": true, "buffers_equal": true}
+{"bake_id": "A-visibilityv3", "frame": 365, "status": "visibility_pass", "path": "simulation/buffers/A-visibilityv3-f365-crypto.exr"}
+{"bake_id": "A-visibilityv3", "frame": 365, "status": "world_shader", "path": "simulation/synthetic/A-visibilityv3-f365-world-shader.png", "geometry_equal": true, "buffers_equal": true}
+{"bake_id": "A-visibilityv3", "frame": 380, "status": "invalid_cage"}
+{"bake_id": "A-visibilityv3", "frame": 380, "status": "visibility_pass", "path": "simulation/buffers/A-visibilityv3-f380-crypto.exr"}

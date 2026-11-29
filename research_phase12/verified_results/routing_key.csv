@@ -1,0 +1,5 @@
+Policy,Escalated %,Overall F1 %,Infill F1 %,Corrected,Introduced
+R18/entropy/10/replace,9.400,98.853,98.304,30,6
+R18/entropy/20/replace,19.300,98.902,98.504,32,7
+R18/entropy/30/replace,29.350,98.902,98.504,32,7
+R18/entropy/50/replace,49.400,98.952,98.504,33,7

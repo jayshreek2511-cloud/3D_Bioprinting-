@@ -1,0 +1,7 @@
+# Final exploratory decision
+
+**Retain the conventional three-model ensemble with ordinary confidence referral as the reference for independent real validation.** Calibration chose confidence stability for the ensemble. Its evaluation AURC was 0.00927, compared with 0.00918 for ordinary ensemble confidence. Both committed nine binary errors at the 80% calibration target. Matching evaluation coverage retrospectively at 80% differed by one decision. The paired descriptive interval spans zero. No reproducible advantage for a combined score has been established.
+
+Feature distributions offer an auditable comparison, but their standalone ranking was weaker than ensemble confidence on nominal real errors. Mild route-preserving image changes and matched simulation interventions probe different sensitivities. Simulator stability is useful for diagnosing render dependence. The tested real approximation stability signal did not justify adding inference costs to the reference policy.
+
+The strongest study design is independent whole-run evaluation, with matched coverage and reviewer-observed labels alongside command labels. Preserve the Phase 5 specificity and replication findings and the Phase 6 confidence study as comparative evidence. Lock the operating range, margin of practical improvement, and disaggregated analysis before collecting a confirmatory cohort. Prior literature establishes uncertainty-aware bioprinting precedent. This is an exploratory reference choice without a final novelty claim.

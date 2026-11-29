@@ -1,0 +1,11 @@
+00:01.578  blend            | Read blend: "<LOCAL_WORKSPACE>\research_pilots\simulation\working.blend"
+00:38.484  reports          | Fluid: Bake Data complete (34.71s)
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+00:46.015  reports          | Fluid: Bake Mesh complete (7.47s)
+00:47.937  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\infill_scale-3-f01-f405-r50.png'
+00:49.219  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\infill_f330.png'
+00:50.609  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\infill_f365.png'
+00:50.750  reports          | Fluid: Free Mesh complete (0.10s)
+00:51.000  reports          | Fluid: Free Data complete (0.19s)
+
+Blender quit

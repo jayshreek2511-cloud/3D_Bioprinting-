@@ -1,0 +1,113 @@
+00:02.062  blend            | Read blend: "<LOCAL_WORKSPACE>\research_phase5\simulation\working.blend"
+00:12.484  reports          | Fluid: Bake Data complete (10.03s)
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+00:13.843  reports          | Fluid: Bake Mesh complete (1.32s)
+00:14.281  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-2-f033-base.png'
+00:14.421  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-2-f033-held_palette.png'
+00:14.562  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-2-f033-zoom.png'
+00:14.703  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-2-f048-base.png'
+00:14.828  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-2-f048-held_palette.png'
+00:14.968  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-2-f048-zoom.png'
+00:15.109  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-2-f062-base.png'
+00:15.250  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-2-f062-held_palette.png'
+00:15.468  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-2-f062-zoom.png'
+00:15.609  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-2-f077-base.png'
+00:15.750  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-2-f077-held_palette.png'
+00:15.875  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-2-f077-zoom.png'
+00:16.031  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-2-f089-base.png'
+00:16.171  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-2-f089-held_palette.png'
+00:16.296  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-2-f089-zoom.png'
+00:16.453  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-2-f105-base.png'
+00:16.578  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-2-f105-held_palette.png'
+00:16.718  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-2-f105-zoom.png'
+00:16.859  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\buffers\p5-straight-fixed-2-f105.exr'
+00:16.906  reports          | Fluid: Free Mesh complete (0.04s)
+00:17.015  reports          | Fluid: Free Data complete (0.07s)
+00:26.187  reports          | Fluid: Bake Data complete (9.09s)
+00:27.625  reports          | Fluid: Bake Mesh complete (1.37s)
+00:27.828  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-3-f033-base.png'
+00:27.968  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-3-f033-held_palette.png'
+00:28.109  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-3-f033-zoom.png'
+00:28.265  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-3-f048-base.png'
+00:28.406  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-3-f048-held_palette.png'
+00:28.546  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-3-f048-zoom.png'
+00:28.703  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-3-f062-base.png'
+00:28.875  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-3-f062-held_palette.png'
+00:29.000  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-3-f062-zoom.png'
+00:29.171  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-3-f077-base.png'
+00:29.328  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-3-f077-held_palette.png'
+00:29.468  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-3-f077-zoom.png'
+00:29.687  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-3-f089-base.png'
+00:29.906  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-3-f089-held_palette.png'
+00:30.046  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-3-f089-zoom.png'
+00:30.234  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-3-f105-base.png'
+00:30.484  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-3-f105-held_palette.png'
+00:30.656  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-3-f105-zoom.png'
+00:30.796  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\buffers\p5-straight-fixed-3-f105.exr'
+00:30.843  reports          | Fluid: Free Mesh complete (0.03s)
+00:30.968  reports          | Fluid: Free Data complete (0.07s)
+00:41.343  reports          | Fluid: Bake Data complete (10.28s)
+00:43.203  reports          | Fluid: Bake Mesh complete (1.79s)
+00:43.406  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-4-f033-base.png'
+00:43.546  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-4-f033-held_palette.png'
+00:43.687  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-4-f033-zoom.png'
+00:43.843  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-4-f048-base.png'
+00:44.000  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-4-f048-held_palette.png'
+00:44.140  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-4-f048-zoom.png'
+00:44.375  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-4-f062-base.png'
+00:44.515  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-4-f062-held_palette.png'
+00:44.671  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-4-f062-zoom.png'
+00:44.843  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-4-f077-base.png'
+00:45.000  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-4-f077-held_palette.png'
+00:45.125  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-4-f077-zoom.png'
+00:45.296  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-4-f089-base.png'
+00:45.437  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-4-f089-held_palette.png'
+00:45.578  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-4-f089-zoom.png'
+00:45.750  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-4-f105-base.png'
+00:45.906  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-4-f105-held_palette.png'
+00:46.062  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-fixed-4-f105-zoom.png'
+00:46.203  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\buffers\p5-straight-fixed-4-f105.exr'
+00:46.312  reports          | Fluid: Free Mesh complete (0.09s)
+00:46.437  reports          | Fluid: Free Data complete (0.06s)
+00:56.093  reports          | Fluid: Bake Data complete (9.56s)
+00:57.750  reports          | Fluid: Bake Mesh complete (1.59s)
+00:57.953  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-2-4-f045-base.png'
+00:58.093  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-2-4-f045-held_palette.png'
+00:58.250  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-2-4-f045-zoom.png'
+00:58.406  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-2-4-f056-base.png'
+00:58.546  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-2-4-f056-held_palette.png'
+00:58.718  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-2-4-f056-zoom.png'
+00:58.875  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-2-4-f063-base.png'
+00:59.015  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-2-4-f063-held_palette.png'
+00:59.156  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-2-4-f063-zoom.png'
+00:59.343  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-2-4-f073-base.png'
+00:59.484  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-2-4-f073-held_palette.png'
+00:59.625  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-2-4-f073-zoom.png'
+00:59.781  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-2-4-f084-base.png'
+00:59.921  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-2-4-f084-held_palette.png'
+01:00.078  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-2-4-f084-zoom.png'
+01:00.218  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\buffers\p5-straight-step-2-4-f084.exr'
+01:00.250  reports          | Fluid: Free Mesh complete (0.04s)
+01:00.390  reports          | Fluid: Free Data complete (0.07s)
+01:10.593  reports          | Fluid: Bake Data complete (10.07s)
+01:12.234  reports          | Fluid: Bake Mesh complete (1.59s)
+01:12.468  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-4-2-f045-base.png'
+01:12.703  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-4-2-f045-held_palette.png'
+01:12.859  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-4-2-f045-zoom.png'
+01:13.031  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-4-2-f056-base.png'
+01:13.187  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-4-2-f056-held_palette.png'
+01:13.343  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-4-2-f056-zoom.png'
+01:13.515  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-4-2-f063-base.png'
+01:13.687  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-4-2-f063-held_palette.png'
+01:13.828  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-4-2-f063-zoom.png'
+01:14.000  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-4-2-f073-base.png'
+01:14.156  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-4-2-f073-held_palette.png'
+01:14.312  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-4-2-f073-zoom.png'
+01:14.484  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-4-2-f084-base.png'
+01:14.640  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-4-2-f084-held_palette.png'
+01:14.796  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\renders\p5-straight-step-4-2-f084-zoom.png'
+01:14.937  render           | Saved: '<LOCAL_WORKSPACE>\research_phase5\simulation\buffers\p5-straight-step-4-2-f084.exr'
+01:14.984  reports          | Fluid: Free Mesh complete (0.04s)
+01:15.125  reports          | Fluid: Free Data complete (0.08s)
+
+Blender quit

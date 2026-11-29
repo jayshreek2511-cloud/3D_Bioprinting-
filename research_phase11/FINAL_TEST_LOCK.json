@@ -1,0 +1,1061 @@
+{
+  "protocol_version": "11.1",
+  "frozen_utc": "2026-11-29T05:30:31.977137+00:00",
+  "primary": "Swin_51",
+  "comparators": [
+    "R18_51",
+    "Mobile_51"
+  ],
+  "seed_replications": [
+    "Swin_52",
+    "R18_52",
+    "Mobile_52"
+  ],
+  "seed_rule": "Preserve Phase 10 prespecified seed 51 and validation-selected checkpoint of each backbone. Evaluate seed 52 descriptively. Rank horizons by validation overall macro F1, infill macro F1, then earliest update. Never rank seeds by exposed evaluation.",
+  "models": {
+    "Swin_51": {
+      "model": "Swin",
+      "seed": 51,
+      "budget": "full",
+      "cohorts": [
+        "evaluation",
+        "calibration",
+        "simulation"
+      ],
+      "source": "research_phase10/checkpoints/Swin_full_51_s7512.pt",
+      "sha256": "ede3049c27585dc9b59c38b76b5f085d9c6efaec6909126c406d54eab9158f03",
+      "checkpoint": "Swin_full_51_s7512",
+      "validation": {
+        "all": {
+          "n": 600,
+          "accuracy": 0.9783333333333334,
+          "f1": 0.9784197687952053,
+          "class_f1": [
+            0.9705882352941176,
+            0.9798994974874372,
+            0.9847715736040609
+          ],
+          "precision": [
+            0.9519230769230769,
+            0.9848484848484849,
+            1.0
+          ],
+          "recall": [
+            0.99,
+            0.975,
+            0.97
+          ],
+          "confusion": [
+            [
+              198,
+              2,
+              0
+            ],
+            [
+              5,
+              195,
+              0
+            ],
+            [
+              5,
+              1,
+              194
+            ]
+          ],
+          "good_to_over": 0.0,
+          "defect_accept": 0.025,
+          "good_flag": 0.01
+        },
+        "line": {
+          "n": 300,
+          "accuracy": 0.99,
+          "f1": 0.9899997499937498,
+          "class_f1": [
+            0.9849246231155779,
+            0.9850746268656716,
+            1.0
+          ],
+          "precision": [
+            0.98989898989899,
+            0.9801980198019802,
+            1.0
+          ],
+          "recall": [
+            0.98,
+            0.99,
+            1.0
+          ],
+          "confusion": [
+            [
+              98,
+              2,
+              0
+            ],
+            [
+              1,
+              99,
+              0
+            ],
+            [
+              0,
+              0,
+              100
+            ]
+          ],
+          "good_to_over": 0.0,
+          "defect_accept": 0.005,
+          "good_flag": 0.02
+        },
+        "infill": {
+          "n": 300,
+          "accuracy": 0.9666666666666667,
+          "f1": 0.9668764177772058,
+          "class_f1": [
+            0.9569377990430622,
+            0.9746192893401016,
+            0.9690721649484536
+          ],
+          "precision": [
+            0.9174311926605505,
+            0.9896907216494846,
+            1.0
+          ],
+          "recall": [
+            1.0,
+            0.96,
+            0.94
+          ],
+          "confusion": [
+            [
+              100,
+              0,
+              0
+            ],
+            [
+              4,
+              96,
+              0
+            ],
+            [
+              5,
+              1,
+              94
+            ]
+          ],
+          "good_to_over": 0.0,
+          "defect_accept": 0.045,
+          "good_flag": 0.0
+        }
+      },
+      "composition": {
+        "synthetic/line/over": 51455,
+        "synthetic/line/good": 15638,
+        "synthetic/line/under": 21176,
+        "synthetic/infill/over": 41396,
+        "synthetic/infill/good": 12814,
+        "synthetic/infill/under": 15703,
+        "real/line/over": 11986,
+        "real/line/good": 35162,
+        "real/line/under": 11460,
+        "real/infill/over": 56340,
+        "real/infill/good": 153252,
+        "real/infill/under": 54343
+      },
+      "order_hash": "4569c88d5198557ce4b0c99555d7684c17d680358fd932df10501a4df9c93342",
+      "temperature": 1.2682139661745646,
+      "calibration_logits_sha256": "b2574ab92c561455669e218088b55f0303efcad4254b205ed951d443d6d35779",
+      "referral_cutoffs": {
+        "0.5": 0.9996506221150642,
+        "0.7": 0.9982972858270163,
+        "0.8": 0.9950309430975448,
+        "0.9": 0.9827327103249581,
+        "0.95": 0.9556332890590327
+      }
+    },
+    "R18_51": {
+      "model": "R18",
+      "seed": 51,
+      "budget": "full",
+      "cohorts": [
+        "evaluation",
+        "calibration",
+        "simulation"
+      ],
+      "source": "research_phase10/checkpoints/R18_full_51_s7512.pt",
+      "sha256": "035ef98ca7191bc33590598c663ed007bdc1503a7b4e49ef0e59ad9368fc29d8",
+      "checkpoint": "R18_full_51_s7512",
+      "validation": {
+        "all": {
+          "n": 600,
+          "accuracy": 0.9666666666666667,
+          "f1": 0.96681033023949,
+          "class_f1": [
+            0.9556650246305419,
+            0.9651741293532339,
+            0.9795918367346939
+          ],
+          "precision": [
+            0.941747572815534,
+            0.9603960396039604,
+            1.0
+          ],
+          "recall": [
+            0.97,
+            0.97,
+            0.96
+          ],
+          "confusion": [
+            [
+              194,
+              6,
+              0
+            ],
+            [
+              6,
+              194,
+              0
+            ],
+            [
+              6,
+              2,
+              192
+            ]
+          ],
+          "good_to_over": 0.0,
+          "defect_accept": 0.03,
+          "good_flag": 0.03
+        },
+        "line": {
+          "n": 300,
+          "accuracy": 0.99,
+          "f1": 0.9900165004125103,
+          "class_f1": [
+            0.9850746268656716,
+            0.99,
+            0.9949748743718593
+          ],
+          "precision": [
+            0.9801980198019802,
+            0.99,
+            1.0
+          ],
+          "recall": [
+            0.99,
+            0.99,
+            0.99
+          ],
+          "confusion": [
+            [
+              99,
+              1,
+              0
+            ],
+            [
+              1,
+              99,
+              0
+            ],
+            [
+              1,
+              0,
+              99
+            ]
+          ],
+          "good_to_over": 0.0,
+          "defect_accept": 0.01,
+          "good_flag": 0.01
+        },
+        "infill": {
+          "n": 300,
+          "accuracy": 0.9433333333333334,
+          "f1": 0.94371796588227,
+          "class_f1": [
+            0.926829268292683,
+            0.9405940594059405,
+            0.9637305699481865
+          ],
+          "precision": [
+            0.9047619047619048,
+            0.9313725490196079,
+            1.0
+          ],
+          "recall": [
+            0.95,
+            0.95,
+            0.93
+          ],
+          "confusion": [
+            [
+              95,
+              5,
+              0
+            ],
+            [
+              5,
+              95,
+              0
+            ],
+            [
+              5,
+              2,
+              93
+            ]
+          ],
+          "good_to_over": 0.0,
+          "defect_accept": 0.05,
+          "good_flag": 0.05
+        }
+      },
+      "composition": {
+        "synthetic/line/over": 51455,
+        "synthetic/line/good": 15638,
+        "synthetic/line/under": 21176,
+        "synthetic/infill/over": 41396,
+        "synthetic/infill/good": 12814,
+        "synthetic/infill/under": 15703,
+        "real/line/over": 11986,
+        "real/line/good": 35162,
+        "real/line/under": 11460,
+        "real/infill/over": 56340,
+        "real/infill/good": 153252,
+        "real/infill/under": 54343
+      },
+      "order_hash": "4569c88d5198557ce4b0c99555d7684c17d680358fd932df10501a4df9c93342",
+      "temperature": 1.0271311714792264,
+      "calibration_logits_sha256": "1f63382b0a1d9be42baee3444cbffcca07377e50b2092ff11162f9dde893bbd0",
+      "referral_cutoffs": {
+        "0.5": 0.9993950173642627,
+        "0.7": 0.9966257100512814,
+        "0.8": 0.9902497609512779,
+        "0.9": 0.9661928798846556,
+        "0.95": 0.9215872522881933
+      }
+    },
+    "Mobile_51": {
+      "model": "Mobile",
+      "seed": 51,
+      "budget": "full",
+      "cohorts": [
+        "evaluation",
+        "calibration",
+        "simulation"
+      ],
+      "source": "research_phase10/checkpoints/Mobile_full_51_s7512.pt",
+      "sha256": "e8cd0b69e836e277eed97dc174a2e6a7fb09339c6be4e016584def7be009b848",
+      "checkpoint": "Mobile_full_51_s7512",
+      "validation": {
+        "all": {
+          "n": 600,
+          "accuracy": 0.9733333333333334,
+          "f1": 0.9733983398339833,
+          "class_f1": [
+            0.9653465346534653,
+            0.97,
+            0.9848484848484849
+          ],
+          "precision": [
+            0.9558823529411765,
+            0.97,
+            0.9948979591836735
+          ],
+          "recall": [
+            0.975,
+            0.97,
+            0.975
+          ],
+          "confusion": [
+            [
+              195,
+              5,
+              0
+            ],
+            [
+              5,
+              194,
+              1
+            ],
+            [
+              4,
+              1,
+              195
+            ]
+          ],
+          "good_to_over": 0.0,
+          "defect_accept": 0.0225,
+          "good_flag": 0.025
+        },
+        "line": {
+          "n": 300,
+          "accuracy": 0.9866666666666667,
+          "f1": 0.9866831670791769,
+          "class_f1": [
+            0.9850746268656716,
+            0.98,
+            0.9949748743718593
+          ],
+          "precision": [
+            0.9801980198019802,
+            0.98,
+            1.0
+          ],
+          "recall": [
+            0.99,
+            0.98,
+            0.99
+          ],
+          "confusion": [
+            [
+              99,
+              1,
+              0
+            ],
+            [
+              2,
+              98,
+              0
+            ],
+            [
+              0,
+              1,
+              99
+            ]
+          ],
+          "good_to_over": 0.0,
+          "defect_accept": 0.01,
+          "good_flag": 0.01
+        },
+        "infill": {
+          "n": 300,
+          "accuracy": 0.96,
+          "f1": 0.9601440324072916,
+          "class_f1": [
+            0.9458128078817734,
+            0.96,
+            0.9746192893401016
+          ],
+          "precision": [
+            0.9320388349514563,
+            0.96,
+            0.9896907216494846
+          ],
+          "recall": [
+            0.96,
+            0.96,
+            0.96
+          ],
+          "confusion": [
+            [
+              96,
+              4,
+              0
+            ],
+            [
+              3,
+              96,
+              1
+            ],
+            [
+              4,
+              0,
+              96
+            ]
+          ],
+          "good_to_over": 0.0,
+          "defect_accept": 0.035,
+          "good_flag": 0.04
+        }
+      },
+      "composition": {
+        "synthetic/line/over": 51455,
+        "synthetic/line/good": 15638,
+        "synthetic/line/under": 21176,
+        "synthetic/infill/over": 41396,
+        "synthetic/infill/good": 12814,
+        "synthetic/infill/under": 15703,
+        "real/line/over": 11986,
+        "real/line/good": 35162,
+        "real/line/under": 11460,
+        "real/infill/over": 56340,
+        "real/infill/good": 153252,
+        "real/infill/under": 54343
+      },
+      "order_hash": "4569c88d5198557ce4b0c99555d7684c17d680358fd932df10501a4df9c93342",
+      "temperature": 1.1139721511432972,
+      "calibration_logits_sha256": "20a1eb38ee4f989be9b3925f12bb1a8b9c070a8b62ac36d7d2e3fb3c24cccaa7",
+      "referral_cutoffs": {
+        "0.5": 0.999816755541466,
+        "0.7": 0.9986623035831466,
+        "0.8": 0.9955892620597913,
+        "0.9": 0.9736075076980597,
+        "0.95": 0.9097816701859988
+      }
+    },
+    "Swin_52": {
+      "model": "Swin",
+      "seed": 52,
+      "budget": "full",
+      "cohorts": [
+        "evaluation",
+        "calibration",
+        "simulation"
+      ],
+      "source": "research_phase10/checkpoints/Swin_full_52_s7512.pt",
+      "sha256": "0425730d8ebeefbe8723e1b42a7eb9044b50878f60ba250f35cdff60bd2f7f0b",
+      "checkpoint": "Swin_full_52_s7512",
+      "validation": {
+        "all": {
+          "n": 600,
+          "accuracy": 0.9733333333333334,
+          "f1": 0.9735011097701806,
+          "class_f1": [
+            0.9611650485436893,
+            0.9744897959183674,
+            0.9848484848484849
+          ],
+          "precision": [
+            0.9339622641509434,
+            0.9947916666666666,
+            0.9948979591836735
+          ],
+          "recall": [
+            0.99,
+            0.955,
+            0.975
+          ],
+          "confusion": [
+            [
+              198,
+              1,
+              1
+            ],
+            [
+              9,
+              191,
+              0
+            ],
+            [
+              5,
+              0,
+              195
+            ]
+          ],
+          "good_to_over": 0.005,
+          "defect_accept": 0.035,
+          "good_flag": 0.01
+        },
+        "line": {
+          "n": 300,
+          "accuracy": 0.9866666666666667,
+          "f1": 0.9866613311991462,
+          "class_f1": [
+            0.9803921568627451,
+            0.9795918367346939,
+            1.0
+          ],
+          "precision": [
+            0.9615384615384616,
+            1.0,
+            1.0
+          ],
+          "recall": [
+            1.0,
+            0.96,
+            1.0
+          ],
+          "confusion": [
+            [
+              100,
+              0,
+              0
+            ],
+            [
+              4,
+              96,
+              0
+            ],
+            [
+              0,
+              0,
+              100
+            ]
+          ],
+          "good_to_over": 0.0,
+          "defect_accept": 0.02,
+          "good_flag": 0.0
+        },
+        "infill": {
+          "n": 300,
+          "accuracy": 0.96,
+          "f1": 0.9603610675039246,
+          "class_f1": [
+            0.9423076923076923,
+            0.9693877551020408,
+            0.9693877551020408
+          ],
+          "precision": [
+            0.9074074074074074,
+            0.9895833333333334,
+            0.9895833333333334
+          ],
+          "recall": [
+            0.98,
+            0.95,
+            0.95
+          ],
+          "confusion": [
+            [
+              98,
+              1,
+              1
+            ],
+            [
+              5,
+              95,
+              0
+            ],
+            [
+              5,
+              0,
+              95
+            ]
+          ],
+          "good_to_over": 0.01,
+          "defect_accept": 0.05,
+          "good_flag": 0.02
+        }
+      },
+      "composition": {
+        "synthetic/line/over": 51455,
+        "synthetic/line/good": 15638,
+        "synthetic/line/under": 21176,
+        "synthetic/infill/over": 41396,
+        "synthetic/infill/good": 12814,
+        "synthetic/infill/under": 15703,
+        "real/line/over": 11986,
+        "real/line/good": 35162,
+        "real/line/under": 11460,
+        "real/infill/over": 56340,
+        "real/infill/good": 153252,
+        "real/infill/under": 54343
+      },
+      "order_hash": "1c782ae23271d44f5b655eecb626ecad594cf9e016a51805b69c09bff51bf893",
+      "temperature": 1.1877988709135912,
+      "calibration_logits_sha256": "6c2da56afe7ca73534cb64f07501e96ddce8b583c5294f59e1f5d60496ab2dc9",
+      "referral_cutoffs": {
+        "0.5": 0.999508515891769,
+        "0.7": 0.9978969208221352,
+        "0.8": 0.9941325695054848,
+        "0.9": 0.9768478786064557,
+        "0.95": 0.9413818711852927
+      }
+    },
+    "R18_52": {
+      "model": "R18",
+      "seed": 52,
+      "budget": "full",
+      "cohorts": [
+        "evaluation",
+        "calibration",
+        "simulation"
+      ],
+      "source": "research_phase10/checkpoints/R18_full_52_s7512.pt",
+      "sha256": "a224593508ebc6ca0c72a4ef4f46290761f24aa2e54e861efb67ceea98824648",
+      "checkpoint": "R18_full_52_s7512",
+      "validation": {
+        "all": {
+          "n": 600,
+          "accuracy": 0.9616666666666667,
+          "f1": 0.9619690821275996,
+          "class_f1": [
+            0.9473684210526315,
+            0.961439588688946,
+            0.9770992366412213
+          ],
+          "precision": [
+            0.908256880733945,
+            0.9894179894179894,
+            0.9948186528497409
+          ],
+          "recall": [
+            0.99,
+            0.935,
+            0.96
+          ],
+          "confusion": [
+            [
+              198,
+              1,
+              1
+            ],
+            [
+              13,
+              187,
+              0
+            ],
+            [
+              7,
+              1,
+              192
+            ]
+          ],
+          "good_to_over": 0.005,
+          "defect_accept": 0.05,
+          "good_flag": 0.01
+        },
+        "line": {
+          "n": 300,
+          "accuracy": 0.9866666666666667,
+          "f1": 0.9866613311991462,
+          "class_f1": [
+            0.9803921568627451,
+            0.9795918367346939,
+            1.0
+          ],
+          "precision": [
+            0.9615384615384616,
+            1.0,
+            1.0
+          ],
+          "recall": [
+            1.0,
+            0.96,
+            1.0
+          ],
+          "confusion": [
+            [
+              100,
+              0,
+              0
+            ],
+            [
+              4,
+              96,
+              0
+            ],
+            [
+              0,
+              0,
+              100
+            ]
+          ],
+          "good_to_over": 0.0,
+          "defect_accept": 0.02,
+          "good_flag": 0.0
+        },
+        "infill": {
+          "n": 300,
+          "accuracy": 0.9366666666666666,
+          "f1": 0.9374203024873694,
+          "class_f1": [
+            0.9158878504672897,
+            0.9430051813471503,
+            0.9533678756476683
+          ],
+          "precision": [
+            0.8596491228070176,
+            0.978494623655914,
+            0.989247311827957
+          ],
+          "recall": [
+            0.98,
+            0.91,
+            0.92
+          ],
+          "confusion": [
+            [
+              98,
+              1,
+              1
+            ],
+            [
+              9,
+              91,
+              0
+            ],
+            [
+              7,
+              1,
+              92
+            ]
+          ],
+          "good_to_over": 0.01,
+          "defect_accept": 0.08,
+          "good_flag": 0.02
+        }
+      },
+      "composition": {
+        "synthetic/line/over": 51455,
+        "synthetic/line/good": 15638,
+        "synthetic/line/under": 21176,
+        "synthetic/infill/over": 41396,
+        "synthetic/infill/good": 12814,
+        "synthetic/infill/under": 15703,
+        "real/line/over": 11986,
+        "real/line/good": 35162,
+        "real/line/under": 11460,
+        "real/infill/over": 56340,
+        "real/infill/good": 153252,
+        "real/infill/under": 54343
+      },
+      "order_hash": "1c782ae23271d44f5b655eecb626ecad594cf9e016a51805b69c09bff51bf893",
+      "temperature": 1.061752886867536,
+      "calibration_logits_sha256": "bfb1a7ea575c2ff865e4ad857cd6906ff35d6a90cc6707ddff476ce5a6afa5e4",
+      "referral_cutoffs": {
+        "0.5": 0.9987062045459609,
+        "0.7": 0.9914461194232967,
+        "0.8": 0.9720546042678789,
+        "0.9": 0.9156971793541104,
+        "0.95": 0.8356946767669986
+      }
+    },
+    "Mobile_52": {
+      "model": "Mobile",
+      "seed": 52,
+      "budget": "full",
+      "cohorts": [
+        "evaluation",
+        "calibration",
+        "simulation"
+      ],
+      "source": "research_phase10/checkpoints/Mobile_full_52_s7512.pt",
+      "sha256": "3cdf4704e545f5c046016c2b8f0e6fe8ee4220d7b5fb645f2c2136681650ce0c",
+      "checkpoint": "Mobile_full_52_s7512",
+      "validation": {
+        "all": {
+          "n": 600,
+          "accuracy": 0.9833333333333333,
+          "f1": 0.9834125569419688,
+          "class_f1": [
+            0.9754901960784313,
+            0.9848484848484849,
+            0.98989898989899
+          ],
+          "precision": [
+            0.9567307692307693,
+            0.9948979591836735,
+            1.0
+          ],
+          "recall": [
+            0.995,
+            0.975,
+            0.98
+          ],
+          "confusion": [
+            [
+              199,
+              1,
+              0
+            ],
+            [
+              5,
+              195,
+              0
+            ],
+            [
+              4,
+              0,
+              196
+            ]
+          ],
+          "good_to_over": 0.0,
+          "defect_accept": 0.0225,
+          "good_flag": 0.005
+        },
+        "line": {
+          "n": 300,
+          "accuracy": 0.9966666666666667,
+          "f1": 0.9966665833312499,
+          "class_f1": [
+            0.9950248756218906,
+            0.9949748743718593,
+            1.0
+          ],
+          "precision": [
+            0.9900990099009901,
+            1.0,
+            1.0
+          ],
+          "recall": [
+            1.0,
+            0.99,
+            1.0
+          ],
+          "confusion": [
+            [
+              100,
+              0,
+              0
+            ],
+            [
+              1,
+              99,
+              0
+            ],
+            [
+              0,
+              0,
+              100
+            ]
+          ],
+          "good_to_over": 0.0,
+          "defect_accept": 0.005,
+          "good_flag": 0.0
+        },
+        "infill": {
+          "n": 300,
+          "accuracy": 0.97,
+          "f1": 0.9702442884017435,
+          "class_f1": [
+            0.9565217391304348,
+            0.9746192893401016,
+            0.9795918367346939
+          ],
+          "precision": [
+            0.9252336448598131,
+            0.9896907216494846,
+            1.0
+          ],
+          "recall": [
+            0.99,
+            0.96,
+            0.96
+          ],
+          "confusion": [
+            [
+              99,
+              1,
+              0
+            ],
+            [
+              4,
+              96,
+              0
+            ],
+            [
+              4,
+              0,
+              96
+            ]
+          ],
+          "good_to_over": 0.0,
+          "defect_accept": 0.04,
+          "good_flag": 0.01
+        }
+      },
+      "composition": {
+        "synthetic/line/over": 51455,
+        "synthetic/line/good": 15638,
+        "synthetic/line/under": 21176,
+        "synthetic/infill/over": 41396,
+        "synthetic/infill/good": 12814,
+        "synthetic/infill/under": 15703,
+        "real/line/over": 11986,
+        "real/line/good": 35162,
+        "real/line/under": 11460,
+        "real/infill/over": 56340,
+        "real/infill/good": 153252,
+        "real/infill/under": 54343
+      },
+      "order_hash": "1c782ae23271d44f5b655eecb626ecad594cf9e016a51805b69c09bff51bf893",
+      "temperature": 1.4138264811567283,
+      "calibration_logits_sha256": "224b1f63cb57866d5f9cee3987b7bb971731398ca22a055ab9097a14356d41c1",
+      "referral_cutoffs": {
+        "0.5": 0.9995127619686217,
+        "0.7": 0.9959300625841956,
+        "0.8": 0.9885389386961456,
+        "0.9": 0.9579981600628239,
+        "0.95": 0.9079550064519717
+      }
+    }
+  },
+  "training": {
+    "manifest": "research_phase9/manifests/full_eligible.csv.gz",
+    "sha256": "84ece99bbd5b6169c5c51f1b9a0c652acbea837c5bf34c538ed2c11e6b999a10",
+    "n": 480725
+  },
+  "baseline_development": {
+    "Swin_seed51_macro_f1": 0.9895219108359955,
+    "Swin_two_seed_endpoint_mean": 0.987520041106899
+  },
+  "architecture": {
+    "Swin": "torchvision swin_t with three-class linear head",
+    "Mobile": "torchvision mobilenet_v3_large with three-class terminal linear head",
+    "R18": "Phase 8B trained torchvision ResNet18 wrapper with 512-to-3 head"
+  },
+  "torch": "2.11.0+cu128",
+  "torchvision": "0.26.0+cu128",
+  "class_index": [
+    "good",
+    "under",
+    "over"
+  ],
+  "preprocessing": {
+    "shape": [
+      224,
+      224,
+      3
+    ],
+    "color": "Pillow RGB at native resolution; no resize",
+    "scale": "divide by 255",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "precision": "BF16 autocast, float32 logits; CUDA",
+    "batch": 64
+  },
+  "evaluation": {
+    "primary_metric": "three-class macro F1 on all decodable released official-test images",
+    "co_report": "accuracy",
+    "secondary_metrics": [
+      "macro precision",
+      "macro recall",
+      "weighted F1",
+      "balanced accuracy",
+      "per-class precision/recall/F1",
+      "confusion and directional errors",
+      "NLL",
+      "Brier",
+      "ECE",
+      "AUROC",
+      "AP",
+      "risk\u2013coverage",
+      "referral workload",
+      "confidence >= 0.9 error counts"
+    ],
+    "duplicate_rule": "Remove every test member of a repeated byte SHA or repeated decoded-pixel SHA group within official release across train/test. Exact comparisons use union of archived and current test identities. Raw retains readable official images.",
+    "perceptual_rule": "Common exact-filtered test subsets with nearest 64-bit grayscale dHash distance from eligible fit >3, >4 and >6. Use audited hashes. No provenance claims.",
+    "bootstrap": "2000 paired stratified image bootstrap replicates via multinomial resampling of joint truth/prediction cells, stratified by domain, pattern and truth. Two-sided 95% percentile intervals for point precision; Bonferroni 97.5% paired two-sided intervals for two confirmatory macro F1 contrasts on raw official benchmark. Positive lower bound required for superiority claim. Exact/perceptual and subgroup inference descriptive.",
+    "seed": 11051,
+    "calibration": "Phase 10 temperatures and thresholds computed only on fixed 600-image calibration. Higher confidence scores automatically classified. No ensemble.",
+    "balanced_summary": "Equal weight to the 12 domain \u00d7 pattern \u00d7 true-class strata using row-normalized stratum confusion counts. Omit if any stratum empty.",
+    "timing": "Reuse Phase 10 full standalone native JPEG batch-1 panels, hardware and 3-repeat measured trials. Supplement with CUDA allocated per-model peak and workload MAC convention on pre-test inputs."
+  },
+  "phase10": {
+    "FINAL_METHODOLOGY_DECISION.md": "0ec863e24428fda19ebcfd6ada3919d8134b05778b656496443b43a385300e81",
+    "RESERVED_TEST_EVALUATION_PROTOCOL.md": "63b6fb7f41b9f60f5b24bd6d821d342cd551c9f17e8363a25c663558ec909937",
+    "FROZEN_PROTOCOL.md": "9d2c8dd1ab21910bd6e678f0d6be3e58b6075c889815df951710e429ac637fa3",
+    "NONINFERIORITY_ANALYSIS.md": "961be585acc2c9080581d8c9122bbd2014eed7e846bb07d65fe298f6b39b4841",
+    "configs/lock.json": "460eb530e471e1908ec4c8a6c9ff01f5ae6a89f6cd4e8124d5a81338d653eafb"
+  },
+  "source_sha256": {
+    "research_phase8c/scripts/architectures.py": "cea3a98ec665e38a9d6c01329bf172c7db1fc83ded7b5b06faf19049f1b3485f",
+    "research_phase8b/scripts/models.py": "2cb9a279ac28f320067f92a8e0a9b5c29b6c470fe4173c172fcb26d8a817f41b",
+    "research_phase8b/scripts/train.py": "ca5a06d0697063f813fd9eb57126cd729dfece89fa5a3b93f81c221e185e45da",
+    "research_phase8c/configs/recipes.json": "8c16179bc04d31c085395c05ca67dff7f1710c5956b13ca3dcd0ed34fffeef68",
+    "research_phase8c/configs/protocol.json": "46582cb84b4c69dda939d3003b51656ea2254e360b2634c6582559ebc280bfeb",
+    "research_phase9/scripts/train9.py": "c0be80f0d138e521f040b5dd7359c27ed2690f16997643a4ea79d2a6017c3f87",
+    "research_phase9/configs/protocol.json": "94e319048894741630729b3c5069554f847a7b75258caf7907f9844e0413f110",
+    "research_phase11/research_code/audit.py": "d879dd768a6c924c98d5f3aaebd530f299a9a06b7299ebf2351d9e7ae41e4b53",
+    "research_phase11/research_code/common.py": "719f029f70ecc1f04a9e49c11ae62a2ef9a7f39b9d58e2bc7b967e47c78d6291",
+    "research_phase11/research_code/freeze.py": "062692c411468f91b25466f04655a1dfe6184d60b2f03fbd41c95f6dee8f99ed",
+    "research_phase11/research_code/infer.py": "81eca34335e504da7134cb4d8fbf578b370dfaf28c08b7a2bbe2e3f3587103c4",
+    "research_phase11/research_code/perceptual.py": "9a932a93bec7bb2d4191b58bbcecd40e91bb47898129ae9461998b3dffd2afbc"
+  }
+}

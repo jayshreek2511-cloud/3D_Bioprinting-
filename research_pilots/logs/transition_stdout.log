@@ -1,0 +1,18 @@
+00:01.563  blend            | Read blend: "<LOCAL_WORKSPACE>\research_pilots\simulation\working.blend"
+00:11.438  reports          | Fluid: Bake Data complete (7.65s)
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+00:12.563  reports          | Fluid: Bake Mesh complete (1.07s)
+00:14.078  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\transition_step-2-to-4-f01-f96-r50.png'
+00:15.203  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\transition_f40.png'
+00:16.281  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\transition_f46.png'
+00:17.328  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\transition_f47.png'
+00:18.406  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\transition_f48.png'
+00:19.375  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\transition_f49.png'
+00:20.360  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\transition_f52.png'
+00:21.328  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\transition_f56.png'
+00:22.344  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\transition_f64.png'
+00:23.406  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\transition_f80.png'
+00:23.469  reports          | Fluid: Free Mesh complete (0.03s)
+00:23.578  reports          | Fluid: Free Data complete (0.06s)
+
+Blender quit

@@ -1,0 +1,74 @@
+{
+  "expected_release": 122380,
+  "archived_rows": 122380,
+  "local_image_files": 122380,
+  "untracked_paths": [],
+  "expected_paths_missing": [],
+  "readable": 122380,
+  "local_changed": 0,
+  "status": {
+    "readable": 122380
+  },
+  "strata": {
+    "release": {
+      "real/infill/good": 38831,
+      "real/infill/over": 14865,
+      "real/infill/under": 13219,
+      "real/line/good": 9047,
+      "real/line/over": 3255,
+      "real/line/under": 3157,
+      "synthetic/infill/good": 3971,
+      "synthetic/infill/over": 10141,
+      "synthetic/infill/under": 3571,
+      "synthetic/line/good": 3837,
+      "synthetic/line/over": 13733,
+      "synthetic/line/under": 4753
+    },
+    "readable": {
+      "real/infill/good": 38831,
+      "real/infill/over": 14865,
+      "real/infill/under": 13219,
+      "real/line/good": 9047,
+      "real/line/over": 3255,
+      "real/line/under": 3157,
+      "synthetic/infill/good": 3971,
+      "synthetic/infill/over": 10141,
+      "synthetic/infill/under": 3571,
+      "synthetic/line/good": 3837,
+      "synthetic/line/over": 13733,
+      "synthetic/line/under": 4753
+    },
+    "filtered": {
+      "real/infill/good": 38815,
+      "real/infill/over": 14861,
+      "real/infill/under": 13219,
+      "real/line/good": 9041,
+      "real/line/over": 3255,
+      "real/line/under": 3157,
+      "synthetic/infill/good": 3971,
+      "synthetic/infill/over": 10139,
+      "synthetic/infill/under": 3569,
+      "synthetic/line/good": 3837,
+      "synthetic/line/over": 13721,
+      "synthetic/line/under": 4705
+    }
+  },
+  "exact": {
+    "sha256": {
+      "affected_test_images": 90,
+      "within_current_test_groups": 25,
+      "within_current_test_members": 50,
+      "cross_partition_test_images": 44,
+      "cross_partition_groups": 42
+    },
+    "decoded_sha256": {
+      "affected_test_images": 90,
+      "within_current_test_groups": 25,
+      "within_current_test_members": 50,
+      "cross_partition_test_images": 44,
+      "cross_partition_groups": 42
+    }
+  },
+  "archive_provenance_sha256": "35cf7674be4bbb20d6d1ebcf7fbfbbfd82a0d3231e46f136812ea6a47a14a458",
+  "manifest_sha256": "47b1ac6b2c4567478df5c91f20f0609fb6decf1d0f08b1c7f0aaa34c3492c5f3"
+}

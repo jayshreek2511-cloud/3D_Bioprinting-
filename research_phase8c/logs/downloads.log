@@ -1,0 +1,25 @@
+curl: (6) Could not resolve host: download.pytorch.org
+curl: (6) Could not resolve host: dl.fbaipublicfiles.com
+curl: (6) Could not resolve host: download.pytorch.org
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+
+  0      0   0      0   0      0      0      0                              0
+ 58 108.1M  58 63.54M   0      0 47.34M      0   00:02   00:01   00:01 63.54M
+100 108.1M 100 108.1M   0      0 59.54M      0   00:01   00:01         63.54M
+100 108.1M 100 108.1M   0      0 59.53M      0   00:01   00:01         63.54M
+100 108.1M 100 108.1M   0      0 59.53M      0   00:01   00:01         63.54M
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+
+  0      0   0      0   0      0      0      0                              0
+100 21.11M 100 21.11M   0      0 30.90M      0                              0
+100 21.11M 100 21.11M   0      0 30.90M      0                              0
+100 21.11M 100 21.11M   0      0 30.89M      0                              0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+
+  0      0   0      0   0      0      0      0                              0
+100 21.85M 100 21.85M   0      0 23.86M      0                              0
+100 21.85M 100 21.85M   0      0 23.86M      0                              0
+100 21.85M 100 21.85M   0      0 23.86M      0                              0

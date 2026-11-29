@@ -1,0 +1,17 @@
+00:05.844  blend            | Read blend: "<LOCAL_WORKSPACE>\research_trials\simulation\working.blend"
+01:04.813  reports          | Fluid: Bake Data complete (58.07s)
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+01:17.938  reports          | Fluid: Bake Mesh complete (13.06s)
+01:18.703  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-visibility-f072-base.png'
+Traceback (most recent call last):
+  File "<LOCAL_WORKSPACE>\research_trials\scripts\simulation.py", line 261, in <module>
+    run('visibility',365,[3.0])
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LOCAL_WORKSPACE>\research_trials\scripts\simulation.py", line 243, in run
+    scene.render.image_settings.file_format='OPEN_EXR_MULTILAYER'
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: bpy_struct: item.attr = val: enum "OPEN_EXR_MULTILAYER" not found in ('AVIF', 'JPEG', 'OPEN_EXR', 'PNG', 'WEBP', 'BMP', 'CINEON', 'DPX', 'IRIS', 'JPEG2000', 'HDR', 'TARGA', 'TARGA_RAW', 'TIFF')
+
+Error: script failed, file: '<LOCAL_WORKSPACE>\research_trials\scripts\simulation.py', exiting.
+
+Blender quit

@@ -1,0 +1,12 @@
+{
+  "python": "3.12.10",
+  "os": "Windows-11-10.0.26200-SP0",
+  "torch": "2.11.0+cu128",
+  "torchvision": "0.26.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA RTX PRO 4500 Blackwell",
+  "disk_free": 748132237312,
+  "torch_device_memory_bytes": 34207236096,
+  "cumulative_pipeline_seconds": 1962.19840200002,
+  "official_test_used": false
+}

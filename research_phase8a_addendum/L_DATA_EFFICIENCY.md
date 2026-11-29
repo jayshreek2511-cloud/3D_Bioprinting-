@@ -1,0 +1,16 @@
+# L. Data efficiency
+
+The feasibility roster implements **500, 1,000, 2,000 and 4,000** nested fit counts in each of three disjoint subset draws. Use identical subset membership for each architecture at each budget and retain the same validation, calibration and evaluation images. Reusing the evaluation cohort across budgets supports paired contrasts. It also makes the points correlated. The old Phase 5 geometry-efficiency trials investigated a different intervention on smaller pools and cannot establish Transformer data efficiency.
+
+## Separate image efficiency from compute
+
+- Primary curve holds optimizer updates fixed within and across budgets. At 360 × 64, the nominal exposure budgets average 46.1, 23.0, 11.5 and 5.8 presentations per unique image. Balance or cycle the draws deterministically and record distinct IDs seen, repetitions and optimizer steps. Architecture comparisons within each point use paired draws.
+- Prespecify one equal-epoch or constant-exposure-per-image sensitivity. That comparison scales updates with the subset and answers a different question. Record total wall time, head MACs, peak VRAM and warmed inference time. A model can need fewer task images while using more compute.
+- Begin with the 2,000-image resolution and same-grid attention contrasts. Propose five paired optimizer seeds for the first subset. Use at least three matched optimizer seeds for each of the other two subset draws in a positive follow-up. Run only the surviving architecture and its named strongest control for the full learning curve, using at least three matched optimizer seeds per draw and point. Do not use evaluation to select the promising arm. If an evaluation-based choice is made, its later measurement on those same images stays exploratory.
+- Retain discrete measured budget points. No extrapolation from a four-point curve. Report matched-budget F1 and directed errors, the mean of measured F1 over the log-budget range if useful, and the smallest measured budget clearing a predeclared target. The target must be set from validation or a practical requirement before evaluation. Report “unreached” where necessary.
+
+## Evidence threshold
+
+A 2,000-image win is evidence at one budget. For a data-efficiency claim, require the gain to recur across subset draws and at two adjacent measured budgets. A stronger fixed comparison is the candidate at 2,000 versus the same-grid control at 4,000. Predeclare candidate noninferiority within 1 percentage point of real-infill F1, a comparable defective→Good rate within 1 point, and no material line degradation. Require an uncertainty interval consistent with that margin. Describe a passed result as requiring fewer **task-specific supervised training images for the measured endpoint under shared pretraining and the specified data mix**. A result may remain favorable on image count but unfavorable on compute.
+
+Learning-curve estimation and data-efficient Transformers are established. The value here would be the controlled head and grid comparison under matched mixed-source budgets and known provenance limits. [Classification learning curves](https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/1472-6947-12-8) · [DeiT](https://proceedings.mlr.press/v139/touvron21a.html)

@@ -1,0 +1,8 @@
+{
+  "source_ablation": {"updates":120,"batch":32,"per_stratum_per_source":32,"seeds":[42,43,44],"stage_switch":60},
+  "geometry": {"updates":150,"batch":32,"seeds_main":[42,43,44],"screen_seed":42,"mask_weights":[0.05,0.1,0.25,0.5]},
+  "counterfactual": {"updates":150,"batch":32,"paired_states_per_batch":16,"good_under_over_per_batch":[6,5,5],"seeds":[42,43,44],"main_weight":0.1,"original_weight":0.75,"projection_weight_screen":[0.01,0.05,0.1,0.25]},
+  "ordinal_pattern": {"updates":150,"batch":32,"seeds":[42,43,44],"mix":"mixed","auxiliary_weight":0.1},
+  "attention": {"updates":360,"batch":64,"seeds":[42,43,44]},
+  "use_official_test": false
+}

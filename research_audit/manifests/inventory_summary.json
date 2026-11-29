@@ -1,0 +1,20 @@
+{
+  "scope": "release",
+  "images": 610696,
+  "unreadable": 0,
+  "other_files": {
+    "": 1
+  },
+  "dimensions": {
+    "224x224x3": 610696
+  },
+  "groups": {
+    "sha256": 232,
+    "decoded_sha256": 232
+  },
+  "cross_split_groups": {
+    "sha256": 42,
+    "decoded_sha256": 42
+  },
+  "skipped_hot_bucket_queries": 0
+}

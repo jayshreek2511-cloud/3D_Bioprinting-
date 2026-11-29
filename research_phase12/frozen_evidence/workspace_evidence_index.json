@@ -1,0 +1,58 @@
+{
+  "research_audit": {
+    "inventoried_files": 54,
+    "historical_items_packaged": 7
+  },
+  "research_phase10": {
+    "inventoried_files": 259,
+    "historical_items_packaged": 43
+  },
+  "research_phase11": {
+    "inventoried_files": 31,
+    "historical_items_packaged": 0
+  },
+  "research_phase4": {
+    "inventoried_files": 224,
+    "historical_items_packaged": 3
+  },
+  "research_phase5": {
+    "inventoried_files": 568,
+    "historical_items_packaged": 4
+  },
+  "research_phase6": {
+    "inventoried_files": 51,
+    "historical_items_packaged": 2
+  },
+  "research_phase7": {
+    "inventoried_files": 29,
+    "historical_items_packaged": 4
+  },
+  "research_phase8a": {
+    "inventoried_files": 28,
+    "historical_items_packaged": 1
+  },
+  "research_phase8a_addendum": {
+    "inventoried_files": 17,
+    "historical_items_packaged": 2
+  },
+  "research_phase8b": {
+    "inventoried_files": 334,
+    "historical_items_packaged": 100
+  },
+  "research_phase8c": {
+    "inventoried_files": 445,
+    "historical_items_packaged": 85
+  },
+  "research_phase9": {
+    "inventoried_files": 557,
+    "historical_items_packaged": 99
+  },
+  "research_pilots": {
+    "inventoried_files": 61,
+    "historical_items_packaged": 2
+  },
+  "research_trials": {
+    "inventoried_files": 124,
+    "historical_items_packaged": 2
+  }
+}

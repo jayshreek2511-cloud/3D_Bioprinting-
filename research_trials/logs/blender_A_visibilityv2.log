@@ -1,0 +1,16 @@
+00:02.296  blend            | Read blend: "<LOCAL_WORKSPACE>\research_trials\simulation\working.blend"
+00:54.687  reports          | Fluid: Bake Data complete (51.93s)
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+01:08.796  reports          | Fluid: Bake Mesh complete (14.03s)
+Traceback (most recent call last):
+  File "<LOCAL_WORKSPACE>\research_trials\scripts\simulation.py", line 277, in <module>
+    run(suite,365,[3.0])
+    ~~~^^^^^^^^^^^^^^^^^
+  File "<LOCAL_WORKSPACE>\research_trials\scripts\simulation.py", line 223, in run
+    seconds=time.perf_counter()-start,data=list(a),mesh=list(b),initial=original,
+                                                                        ^^^^^^^^
+UnboundLocalError: cannot access local variable 'original' where it is not associated with a value
+
+Error: script failed, file: '<LOCAL_WORKSPACE>\research_trials\scripts\simulation.py', exiting.
+
+Blender quit

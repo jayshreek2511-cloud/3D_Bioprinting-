@@ -1,0 +1,6 @@
+{
+  "run": "smoke",
+  "seconds": 10.6453162,
+  "peak_working_set_observed_bytes": 345473024,
+  "exit_code": 0
+}

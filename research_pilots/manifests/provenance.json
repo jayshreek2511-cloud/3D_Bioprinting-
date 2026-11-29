@@ -1,0 +1,196 @@
+{
+  "directory_strata": [
+    {
+      "domain": "real",
+      "pattern": "infill",
+      "split": "test",
+      "extrusion_class": "good",
+      "numeric_filenames": 38831
+    },
+    {
+      "domain": "real",
+      "pattern": "infill",
+      "split": "test",
+      "extrusion_class": "over",
+      "numeric_filenames": 14865
+    },
+    {
+      "domain": "real",
+      "pattern": "infill",
+      "split": "test",
+      "extrusion_class": "under",
+      "numeric_filenames": 13219
+    },
+    {
+      "domain": "real",
+      "pattern": "infill",
+      "split": "train",
+      "extrusion_class": "good",
+      "numeric_filenames": 154247
+    },
+    {
+      "domain": "real",
+      "pattern": "infill",
+      "split": "train",
+      "extrusion_class": "over",
+      "numeric_filenames": 57311
+    },
+    {
+      "domain": "real",
+      "pattern": "infill",
+      "split": "train",
+      "extrusion_class": "under",
+      "numeric_filenames": 55301
+    },
+    {
+      "domain": "real",
+      "pattern": "line",
+      "split": "test",
+      "extrusion_class": "good",
+      "numeric_filenames": 9047
+    },
+    {
+      "domain": "real",
+      "pattern": "line",
+      "split": "test",
+      "extrusion_class": "over",
+      "numeric_filenames": 3255
+    },
+    {
+      "domain": "real",
+      "pattern": "line",
+      "split": "test",
+      "extrusion_class": "under",
+      "numeric_filenames": 3157
+    },
+    {
+      "domain": "real",
+      "pattern": "line",
+      "split": "train",
+      "extrusion_class": "good",
+      "numeric_filenames": 36119
+    },
+    {
+      "domain": "real",
+      "pattern": "line",
+      "split": "train",
+      "extrusion_class": "over",
+      "numeric_filenames": 12927
+    },
+    {
+      "domain": "real",
+      "pattern": "line",
+      "split": "train",
+      "extrusion_class": "under",
+      "numeric_filenames": 12405
+    },
+    {
+      "domain": "synthetic",
+      "pattern": "infill",
+      "split": "test",
+      "extrusion_class": "good",
+      "numeric_filenames": 3971
+    },
+    {
+      "domain": "synthetic",
+      "pattern": "infill",
+      "split": "test",
+      "extrusion_class": "over",
+      "numeric_filenames": 10141
+    },
+    {
+      "domain": "synthetic",
+      "pattern": "infill",
+      "split": "test",
+      "extrusion_class": "under",
+      "numeric_filenames": 3571
+    },
+    {
+      "domain": "synthetic",
+      "pattern": "infill",
+      "split": "train",
+      "extrusion_class": "good",
+      "numeric_filenames": 13081
+    },
+    {
+      "domain": "synthetic",
+      "pattern": "infill",
+      "split": "train",
+      "extrusion_class": "over",
+      "numeric_filenames": 41671
+    },
+    {
+      "domain": "synthetic",
+      "pattern": "infill",
+      "split": "train",
+      "extrusion_class": "under",
+      "numeric_filenames": 15971
+    },
+    {
+      "domain": "synthetic",
+      "pattern": "line",
+      "split": "test",
+      "extrusion_class": "good",
+      "numeric_filenames": 3837
+    },
+    {
+      "domain": "synthetic",
+      "pattern": "line",
+      "split": "test",
+      "extrusion_class": "over",
+      "numeric_filenames": 13733
+    },
+    {
+      "domain": "synthetic",
+      "pattern": "line",
+      "split": "test",
+      "extrusion_class": "under",
+      "numeric_filenames": 4753
+    },
+    {
+      "domain": "synthetic",
+      "pattern": "line",
+      "split": "train",
+      "extrusion_class": "good",
+      "numeric_filenames": 15911
+    },
+    {
+      "domain": "synthetic",
+      "pattern": "line",
+      "split": "train",
+      "extrusion_class": "over",
+      "numeric_filenames": 51739
+    },
+    {
+      "domain": "synthetic",
+      "pattern": "line",
+      "split": "train",
+      "extrusion_class": "under",
+      "numeric_filenames": 21633
+    }
+  ],
+  "gcode_M221_count": 66,
+  "gcode_percent_counts": {
+    "95.0": 31,
+    "50.0": 8,
+    "150.0": 8,
+    "25.0": 8,
+    "200.0": 8,
+    "40.0": 1,
+    "170.0": 1,
+    "100.0": 1
+  },
+  "source_file_sha256": {
+    "data-cleanup\\image_augmentation.py": "6ea8dc5557a90dea2552552da7ba8a1c0db0daf622c8c2fb1f68303c0573ec32",
+    "data-cleanup\\image_restructure.py": "205a9bf00dc2ba01b1d45d17015af20ecefa0ea90fa173ca1e49c669ee81b580",
+    "data-cleanup\\README.md": "8ff93185eddedd255f29c4963f0e021d90694278aa0c6ec6863e55dc63a278a9",
+    "real-image-generation\\Big Data Gather.gcode": "f77356fae8337c7fc7159777672de7959527fdea3412cbc904d1eb4d05a41fd5",
+    "real-image-generation\\frame_extractor.py": "db8bb52856711597c0cb38a439151ed47837f9c1666f50e530c76e47be5d1bd7",
+    "real-image-generation\\README.md": "c10b9c4d85150005b4e969a2a4c557e509b90cd8521828d0617c084cbce12d8d",
+    "synth-image-generation\\data_gather.bat": "48d96eeb7466e0b92d9a9af0825f49127686424887414b052b0c15b4f6b03c4b",
+    "synth-image-generation\\headless.py": "cbffbb6d1d13ba4d9a28ed881bf8d65aa24e127a4a1f49c6dde0a248d031f7d7",
+    "synth-image-generation\\README.md": "abc9a0c5e7c74acc639b1773028b76ef94408a239529d4f64b2ac749373bd152",
+    "synth-image-generation\\sim.blend": "c4131871aae2df733cd3947dff59a306caa2cd781303363a0df291378c3e7daa"
+  },
+  "working_scene_sha256": "c4131871aae2df733cd3947dff59a306caa2cd781303363a0df291378c3e7daa"
+}

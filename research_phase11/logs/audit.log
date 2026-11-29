@@ -1,0 +1,9 @@
+audited 2048
+audited 18432
+audited 34816
+audited 51200
+audited 67584
+audited 83968
+audited 100352
+audited 116736
+Audit complete 122380 {'sha256': {'affected_test_images': 90, 'within_current_test_groups': 25, 'within_current_test_members': 50, 'cross_partition_test_images': 44, 'cross_partition_groups': 42}, 'decoded_sha256': {'affected_test_images': 90, 'within_current_test_groups': 25, 'within_current_test_members': 50, 'cross_partition_test_images': 44, 'cross_partition_groups': 42}}

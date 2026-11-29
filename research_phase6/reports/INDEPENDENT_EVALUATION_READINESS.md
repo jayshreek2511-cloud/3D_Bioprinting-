@@ -1,0 +1,7 @@
+# Independent real evaluation readiness
+
+The two prior 48-image geometry review sheets have 0 and 0 completed responses. The separate 120-image error review is prepared with two empty forms. The original author request was checked and remains unsent. It asks for released-image to run, video, frame and augmentation-parent mappings, grouped split assignments, time synchronization, labeling and optical calibration. Those records remain unresolved.
+
+An institutional collection is technically plausible based on the published camera and calibration approach and the prior acquisition protocol. Workspace records provide no evidence of local facility access, funding, staffing or a scheduled session. An initial independent acquisition should retain synchronized video, print program and settings, camera and scale calibration, session and run identifiers, and unaugmented source frames. Keep line and infill and both change directions within the plan. Assign whole runs to fit, calibration and locked evaluation before processing. Capture observed judgments and physical measurement eligibility separately from command labels. Have two independent reviewers mark visibility, ambiguity, observed category and uncertainty, then adjudicate discordant cases separately. Choose eventual sample size from variability across pilot runs and a predefined precision objective.
+
+[Published acquisition](https://doi.org/10.1002/adfm.202424553)

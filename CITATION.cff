@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Cite this repository and cite the upstream dataset separately when using its data."
+title: "Extrusion classification for 3D bioprinting"
+type: software
+authors:
+  - name: "Jayshree"
+repository-code: "https://github.com/jayshreek2511-cloud/3D_Bioprinting-"

@@ -1,0 +1,1 @@
+{"seeds":[42,43,44],"batch_size":128,"early_stop_patience":5,"long_epoch_cap":30,"gpu_hours_cap":24,"official_test_used":false,"screen_seed":42,"resize":128,"learning_rate_pretrained":0.0003,"learning_rate_scratch":0.001}

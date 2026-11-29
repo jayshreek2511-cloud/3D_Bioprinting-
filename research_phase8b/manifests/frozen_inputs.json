@@ -1,0 +1,35 @@
+{
+  "roster_sha256": "c48507922edb5390fb58b65a85c76870b0fa94d3ba563227ab94edfdea0c3228",
+  "protocol_sha256": "869d041d1050b47bc0547883b5d7bb9b311ca6466b92554cde8859181dcd6ce8",
+  "config_sha256": "f931524726a9f2072c176b9c6b4ce523e6b19d2522f31db35c41570d0ef6294f",
+  "prior_reports": {
+    "research_phase8a/ARCHITECTURE_COMPARISON_FAIRNESS.md": "442d64d60949a8c572de06cec41946a62d623976a702758a42fda2e91a16e524",
+    "research_phase8a/CANDIDATE_ARCHITECTURES.md": "a244a50af3cb4102be4ffa81f537e9e30e7eaf636d8e2ae6c2693ce08032b03e",
+    "research_phase8a/DATASET_CONSTRAINTS.md": "220f53a4fe5c1f89c55866bdaea72b3a7e3fa183efc1f1d1ce93f318d03e913c",
+    "research_phase8a/EXECUTIVE_SUMMARY_FOR_CHATGPT.md": "b227c1fb97d4ee596a1dcd58e6abc87d229e00fa935d8b8313ff7d2382b89629",
+    "research_phase8a/MASTER_PHASE8A_REPORT.md": "822093ef31599c09fdcf87d1207160d84e217545cbbdf0cb2f25dbbfbbaeb11b",
+    "research_phase8a/ORIGINAL_PROJECT_RECONSTRUCTION.md": "6065383dd428f52b8265ba0328af389d58d54f2da72dae74979afab91fd2aeac",
+    "research_phase8a/PATTERN_SPECIFIC_TRANSFORMER_RESULTS.md": "58098b55f0498e9c10a2f9643b78b815f5c5615bb32426a4a9ed027d547743cb",
+    "research_phase8a/PHASE8A_PROGRESS.md": "cf3c5aea8c3a85939a734614b444a034b76c07d475ef09b574d95f4fed60ca95",
+    "research_phase8a/PROPOSED_EXPERIMENTS.md": "fcb27116bd7ae1e1d485f0ce3c415e11ed1965fa77970f5a461449f24706cbe2",
+    "research_phase8a/RESEARCH_DIRECTION_DECISION.md": "aa1bd0217fd38ee19479dc787abee43703f2b4bd7e6177b8a0546679755069ac",
+    "research_phase8a/SPATIAL_TOKENIZATION_AUDIT.md": "6fcc9b976386c75f515d7b8fecdf4c9912880c75820d1e458375921a588b5beb",
+    "research_phase8a/TARGETED_TRANSFORMER_LITERATURE.md": "6397e76dcb64b1aae56165a0073e9c0026b7145b1f064565bb9e3a5753686daa",
+    "research_phase8a/TRANSFORMER_EXPERIMENT_INVENTORY.md": "20446a8c3a922abd7a617d0bdde3e7d2d6755d37a8bc5fff009d123070dfa1e9",
+    "research_phase8a_addendum/K_SMALL_DATA_PROTOCOL.md": "46dac132a914d8725068de78731971bbde72940a79e196c3a771d81cf3ea0fce",
+    "research_phase8a_addendum/L_DATA_EFFICIENCY.md": "59dcda4c4d4b9b9f53b915dac72f0e7a987150e73cbdd1a63e33d18f09ce485c",
+    "research_phase8a_addendum/M_SPLIT_FEASIBILITY.md": "b3360e26e681e643123e20a4d784dca7088eb7c091df8fb9d2f56d2e0cec9e34",
+    "research_phase8a_addendum/MASTER_PHASE8A_ADDENDUM.md": "4c690a1123a051172d1a337a27d95b5c56e63480fef0e3c822103522af2b2359",
+    "research_phase8a_addendum/N_RESEARCH_SIGNIFICANCE.md": "d99dc96ada049c996c65368c738f99f5c7a54744c2ce10781d2b2d3f0e8edf88",
+    "research_phase8a_addendum/O_PUBLICATION_FEASIBILITY.md": "37427322cb73347a788ca084eca8c051fc9256872a77b2a4598bdafbe7286a8f",
+    "research_phase8a_addendum/P_RESEARCH_DECISION.md": "a6928b43f9eace7ddd491a0745389ac8085e6c0297a68b7eeda067895a180c1c",
+    "research_phase8a_addendum/PHASE8A_ADDENDUM_PROGRESS.md": "fe40014ce49c6fdef115dbfface00e970cd0ba0dd0f97a445803a72e96cff27d"
+  },
+  "historical_records": 10020,
+  "training_pools": [
+    82001,
+    82002,
+    82003
+  ],
+  "test_opened": false
+}

@@ -1,0 +1,28 @@
+BLENDER-v400 1188340 bytes
+Scene Scene {'r.engine': 'BLENDER_EEVEE', 'r.xsch': 700, 'r.ysch': 700, 'r.size': 100, 'r.sfra': 1, 'r.efra': 1000, 'r.frs_sec': 24}
+Object Camera {'loc': [0.013439, 0.019599, -41.406837], 'rot': [3.141593, 0.0, 0.0], 'size': [1.0, 1.0, 1.0]}
+Object Cylinder {'loc': [0.0, 0.0, 4.942313], 'rot': [0.0, 0.0, 0.0], 'size': [7.074108, 7.074108, 7.074107]}
+Object Cylinder.001 {'loc': [0.007839, 0.001748, -9.407755], 'rot': [0.0, 0.0, 0.0], 'size': [3.0, 3.0, 0.933]}
+FluidFlowSettings  {'type': 4, 'behavior': 0, 'source': 1, 'surface_distance': 0.0}
+Object Liquid Domain {'loc': [0.249988, -0.041247, -3.990295], 'rot': [0.0, 0.0, 0.0], 'size': [83.327644, 81.046608, 3.16123]}
+FluidDomainSettings  {'type': 1, 'maxres': 50, 'simulation_method': 1, 'cache_frame_start': 1, 'cache_frame_end': 1000, 'cache_directory': '//..\\..\\..\\..\\var\\folders\\wy\\z34jmyfx2gjcs_3v4jqbjr040000gn\\T\\blender_hZUt3q\\cache_fluid_a9b5de04'}
+Object NurbsPath {'loc': [-59.878189, -60.162952, 0.0], 'rot': [0.0, 0.0, 0.0], 'size': [1.0, 1.0, 1.0]}
+Object Plane {'loc': [0.0, 0.0, 24.899673], 'rot': [0.0, 0.0, 0.0], 'size': [145.523453, 146.333527, 234.310898]}
+Object Polygon {'loc': [0.0, 0.0, 0.0], 'rot': [0.0, -0.0, 0.0], 'size': [2.609806, 2.609806, 2.609806]}
+Object Spiral {'loc': [0.0, 0.0, 0.0], 'rot': [0.0, -0.0, 0.0], 'size': [1.0, 1.0, 1.0]}
+Object Spiral.002 {'loc': [-8.25, 10.87, 0.0], 'rot': [0.0, -0.0, 0.602139], 'size': [1.0, 1.0, 1.0]}
+Object Sun {'loc': [0.0, 0.0, -524.689026], 'rot': [3.120173, 0.029459, 3.022144], 'size': [1.0, 1.0, 1.0]}
+Camera Camera {'type': 0, 'lens': 26.90559, 'sensor_x': 36.0, 'sensor_y': 24.0, 'ortho_scale': 7.314286}
+Lamp Sun {'type': 1, 'energy': 5.0, 'r': 1.0, 'g': 1.0, 'b': 1.0, 'sun_angle': 0.00918}
+Mesh Cube.006 
+Mesh Cylinder 
+Mesh Cylinder.001 
+Mesh Plane 
+World World 
+Material Dots Stroke 
+Material Material.001 
+Material Material.002 
+Material Material.003 
+Material Material.004 
+Image Render Result 
+{'Scene': 1, 'Object': 10, 'FluidFlowSettings': 1, 'FluidDomainSettings': 1, 'Camera': 1, 'Lamp': 1, 'Mesh': 4, 'World': 1, 'Material': 5, 'Image': 1}

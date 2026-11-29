@@ -1,0 +1,9 @@
+# Synthetic pilot dataset
+
+The learning manifest contains **1,257 validated 128 × 128 renders**, **405 bake/frame states**, and **399 distinct liquid mesh hashes**. Three base/style images are present for each accepted state. Forty-two states also include a camera variant. The training partition holds 790 images and 254 states from 26 bakes (A/B). Held development holds 467 images and 151 states from 19 bakes (C). The held palette is restricted to C. The render count is within the requested initial range. The number of geometry states is based on the validated mesh and sampling budget, with temporal frames concentrated near designed transitions.
+
+The freeze checked file availability, mesh validity, buffer consistency, appearance differences and cross-split RGB/geometry/bake overlap. No cross-split exact decoded-image or world-mesh hash matched. Six planned states with empty camera projections were filtered upstream. Six within-partition repeated world-mesh states were reduced to one state each for the matched learning protocol, giving **251 fit and 148 development geometry samples**. This excludes additional dedicated visibility images from the learning dataset.
+
+Every row records configuration, authored path position, bake, frame, appearance, camera treatment, corrected nominal class, emitter scale, transition designation, projected area, eligibility and relevant 80 px buffer path. For a shifted camera the camera-specific area and buffer are separate. Styles, projections and correlated frames stay with their bake. The dataset remains strongly dependent through the shared authored path and closely related numerical settings. Held-C and held-palette metrics should be read as controlled development evidence.
+
+The large local tree is excluded from the share package. The manifests, comparison panels and representative masks remain available for audit. [Authors' scene source](https://zenodo.org/records/13981630)

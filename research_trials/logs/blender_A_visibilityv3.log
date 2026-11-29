@@ -1,0 +1,54 @@
+00:02.282  blend            | Read blend: "<LOCAL_WORKSPACE>\research_trials\simulation\working.blend"
+00:49.188  reports          | Fluid: Bake Data complete (46.46s)
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+00:56.844  reports          | Fluid: Bake Mesh complete (7.60s)
+00:57.422  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-visibilityv3-f056-base.png'
+00:57.563  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\buffers\A-visibilityv3-f056-crypto.exr'
+00:57.703  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-visibilityv3-f056-world-shader.png'
+00:57.844  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-visibilityv3-f072-base.png'
+00:57.985  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\buffers\A-visibilityv3-f072-crypto.exr'
+00:58.125  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-visibilityv3-f072-world-shader.png'
+00:58.266  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-visibilityv3-f096-base.png'
+00:58.407  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\buffers\A-visibilityv3-f096-crypto.exr'
+00:58.547  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-visibilityv3-f096-world-shader.png'
+00:58.688  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-visibilityv3-f128-base.png'
+00:58.828  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\buffers\A-visibilityv3-f128-crypto.exr'
+00:58.969  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-visibilityv3-f128-world-shader.png'
+00:59.125  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-visibilityv3-f172-base.png'
+00:59.266  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\buffers\A-visibilityv3-f172-crypto.exr'
+00:59.422  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-visibilityv3-f172-world-shader.png'
+00:59.578  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-visibilityv3-f220-base.png'
+00:59.735  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\buffers\A-visibilityv3-f220-crypto.exr'
+00:59.891  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-visibilityv3-f220-world-shader.png'
+01:00.063  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-visibilityv3-f270-base.png'
+01:00.219  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\buffers\A-visibilityv3-f270-crypto.exr'
+01:00.391  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-visibilityv3-f270-world-shader.png'
+01:00.563  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-visibilityv3-f306-base.png'
+01:00.703  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\buffers\A-visibilityv3-f306-crypto.exr'
+01:00.875  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-visibilityv3-f306-world-shader.png'
+01:01.047  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-visibilityv3-f320-base.png'
+01:01.188  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\buffers\A-visibilityv3-f320-crypto.exr'
+01:01.391  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-visibilityv3-f320-world-shader.png'
+01:01.578  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-visibilityv3-f335-base.png'
+01:01.735  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\buffers\A-visibilityv3-f335-crypto.exr'
+01:01.922  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-visibilityv3-f335-world-shader.png'
+01:02.125  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-visibilityv3-f350-base.png'
+01:02.282  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\buffers\A-visibilityv3-f350-crypto.exr'
+01:02.485  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-visibilityv3-f350-world-shader.png'
+01:02.688  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-visibilityv3-f365-base.png'
+01:02.891  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\buffers\A-visibilityv3-f365-crypto.exr'
+01:03.125  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-visibilityv3-f365-world-shader.png'
+01:03.282  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\buffers\A-visibilityv3-f380-crypto.exr'
+01:03.438  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-visibilityv3-f380-world-shader.png'
+Traceback (most recent call last):
+  File "<LOCAL_WORKSPACE>\research_trials\scripts\simulation.py", line 277, in <module>
+    run(suite,365,[3.0])
+    ~~~^^^^^^^^^^^^^^^^^
+  File "<LOCAL_WORKSPACE>\research_trials\scripts\simulation.py", line 266, in run
+    geometry_equal=baseline_buffers[0]==changed[0],
+                   ~~~~~~~~~~~~~~~~^^^
+TypeError: 'NoneType' object is not subscriptable
+
+Error: script failed, file: '<LOCAL_WORKSPACE>\research_trials\scripts\simulation.py', exiting.
+
+Blender quit

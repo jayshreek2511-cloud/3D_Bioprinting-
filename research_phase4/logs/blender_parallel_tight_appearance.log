@@ -1,0 +1,24 @@
+00:02.265  blend            | Read blend: "<LOCAL_WORKSPACE>\research_phase4\simulation\working.blend"
+00:24.265  reports          | Fluid: Bake Data complete (21.61s)
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+00:28.187  reports          | Fluid: Bake Mesh complete (3.88s)
+00:28.515  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_tight-step-3-4-f119-base.png'
+00:28.625  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_tight-step-3-4-f119-color.png'
+00:28.734  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_tight-step-3-4-f119-held_palette.png'
+00:28.875  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_tight-step-3-4-f130-base.png'
+00:29.000  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_tight-step-3-4-f130-color.png'
+00:29.125  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_tight-step-3-4-f130-held_palette.png'
+00:29.265  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_tight-step-3-4-f137-base.png'
+00:29.390  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_tight-step-3-4-f137-color.png'
+00:29.515  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_tight-step-3-4-f137-held_palette.png'
+00:29.671  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_tight-step-3-4-f147-base.png'
+00:29.796  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_tight-step-3-4-f147-color.png'
+00:29.921  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_tight-step-3-4-f147-held_palette.png'
+00:30.062  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_tight-step-3-4-f158-base.png'
+00:30.187  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_tight-step-3-4-f158-color.png'
+00:30.328  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_tight-step-3-4-f158-held_palette.png'
+00:30.437  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\buffers\parallel_tight-step-3-4-f158.exr'
+00:30.500  reports          | Fluid: Free Mesh complete (0.05s)
+00:30.656  reports          | Fluid: Free Data complete (0.12s)
+
+Blender quit

@@ -1,0 +1,31 @@
+{
+  "checks": [
+    {
+      "seed": 42,
+      "epoch": 12,
+      "checkpoint_sha256": "e6ac457f45251f65b87d6de7e33508952390d259106e4c8311d6411cf4ed4ed8",
+      "archive_matches": 1200,
+      "phase6_argmax_matches": 1221,
+      "phase6_max_logit_difference": 0.0023619418945308723
+    },
+    {
+      "seed": 43,
+      "epoch": 2,
+      "checkpoint_sha256": "a17e3f47be37ca299f912890fb5c222f47c10ec6199734822b6c38677d004400",
+      "archive_matches": 1200,
+      "phase6_argmax_matches": 1221,
+      "phase6_max_logit_difference": 0.001823971069335073
+    },
+    {
+      "seed": 44,
+      "epoch": 14,
+      "checkpoint_sha256": "61495409a12ad0e5dd641fec29e421c5e6ad6ba6b87eb939a2b404fe2cf7ab6f",
+      "archive_matches": 1200,
+      "phase6_argmax_matches": 1221,
+      "phase6_max_logit_difference": 0.0020351532714846243
+    }
+  ],
+  "fit_images": 6000,
+  "device": "cuda",
+  "wall_seconds": 7.520928300000378
+}

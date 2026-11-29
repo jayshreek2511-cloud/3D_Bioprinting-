@@ -1,0 +1,26 @@
+00:02.047  blend            | Read blend: "<LOCAL_WORKSPACE>\research_pilots\simulation\working.blend"
+<LOCAL_WORKSPACE>\research_pilots\scripts\blender_pilot.py:84: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  bsdf = [node for node in material.node_tree.nodes if node.type == "BSDF_PRINCIPLED"] if material.use_nodes else []
+00:04.750  reports          | Fluid: Bake Data complete (0.75s)
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+00:04.938  reports          | Fluid: Bake Mesh complete (0.17s)
+00:05.407  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\scale-3-f01-f24-r32.png'
+00:05.547  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\reference-f8.png'
+00:05.688  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\reference-f16.png'
+00:05.829  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\light-intensity.png'
+00:05.954  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\light-direction.png'
+00:06.094  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\camera-focal.png'
+00:06.110  reports          | Fluid: Free Mesh complete (0.01s)
+00:06.172  reports          | Fluid: Free Data complete (0.01s)
+00:06.469  reports          | Fluid: Bake Data complete (0.25s)
+00:06.672  reports          | Fluid: Bake Mesh complete (0.15s)
+00:06.891  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\scale-2-f01-f24-r32.png'
+00:06.907  reports          | Fluid: Free Mesh complete (0.01s)
+00:06.954  reports          | Fluid: Free Data complete (0.01s)
+00:07.782  reports          | Fluid: Bake Data complete (0.75s)
+00:07.985  reports          | Fluid: Bake Mesh complete (0.17s)
+00:08.188  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\scale-4-f01-f24-r32.png'
+00:08.204  reports          | Fluid: Free Mesh complete (0.01s)
+00:08.250  reports          | Fluid: Free Data complete (0.01s)
+
+Blender quit

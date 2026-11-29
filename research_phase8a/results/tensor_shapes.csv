@@ -1,0 +1,37 @@
+arm,input_px,stage,shape
+B04,128,feature stage 1,1x32x64x64
+B04,128,feature stage 2,1x48x32x32
+B04,128,feature stage 3,1x64x16x16
+B04,128,feature stage 4,1x64x8x8
+B04,128,tokens,1x64x64
+B04,128,logits,1x3
+H01/H02/H03/B02/B06,128,conv1,1x64x64x64
+H01/H02/H03/B02/B06,128,maxpool,1x64x32x32
+H01/H02/H03/B02/B06,128,layer1,1x64x32x32
+H01/H02/H03/B02/B06,128,layer2,1x128x16x16
+H01/H02/H03/B02/B06,128,layer3,1x256x8x8
+H01/H02/H03/B02/B06,128,layer4,1x512x4x4
+H01/H03/B02/B06,128,GAP,1x512
+H02,128,projected spatial tokens,1x16x128
+H02,128,logits,1x3
+B04,224,feature stage 1,1x32x112x112
+B04,224,feature stage 2,1x48x56x56
+B04,224,feature stage 3,1x64x28x28
+B04,224,feature stage 4,1x64x14x14
+B04,224,tokens,1x196x64
+H01/H02/H03/B02/B06,224,conv1,1x64x112x112
+H01/H02/H03/B02/B06,224,maxpool,1x64x56x56
+H01/H02/H03/B02/B06,224,layer1,1x64x56x56
+H01/H02/H03/B02/B06,224,layer2,1x128x28x28
+H01/H02/H03/B02/B06,224,layer3,1x256x14x14
+H01/H02/H03/B02/B06,224,layer4,1x512x7x7
+H01/H03/B02/B06,224,GAP,1x512
+H02,224,projected spatial tokens,1x49x128
+B04,224,full-head forward rejects grid,The size of tensor a (196) must match the size of tensor b (64) at non-singleton dimension 1
+H02,224,full-head forward rejects grid,The size of tensor a (49) must match the size of tensor b (16) at non-singleton dimension 1
+B03 DINOv2,126,patch embeddings,1x81x384
+B03 DINOv2,126,positioned tokens including CLS,1x82x384
+B03 DINOv2,126,CLS representation,1x384
+B03 DINOv2,224,patch embeddings,1x256x384
+B03 DINOv2,224,positioned tokens including CLS,1x257x384
+B03 DINOv2,224,CLS representation,1x384

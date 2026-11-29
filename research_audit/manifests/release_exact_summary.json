@@ -1,0 +1,19 @@
+{
+  "groups": 232,
+  "member_images": 473,
+  "split_spanning_groups": 42,
+  "split_spanning_members": 88,
+  "decoded_matches_equal_byte_matches": true,
+  "conflicting_label_groups": 0,
+  "cross_strata": {
+    "augmented_synth_line": 42
+  },
+  "cross_class_group_counts": {
+    "over": 2,
+    "under": 40
+  },
+  "cross_individual_images_by_split": {
+    "test": 44,
+    "train": 44
+  }
+}

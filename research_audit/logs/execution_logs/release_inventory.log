@@ -1,0 +1,31 @@
+Decoded 51,200 images
+Decoded 102,400 images
+Decoded 153,600 images
+Decoded 204,800 images
+Decoded 256,000 images
+Decoded 307,200 images
+Decoded 358,400 images
+Decoded 409,600 images
+Decoded 460,800 images
+Decoded 512,000 images
+Decoded 563,200 images
+{
+  "scope": "release",
+  "images": 610696,
+  "unreadable": 0,
+  "other_files": {
+    "": 1
+  },
+  "dimensions": {
+    "224x224x3": 610696
+  },
+  "groups": {
+    "sha256": 232,
+    "decoded_sha256": 232
+  },
+  "cross_split_groups": {
+    "sha256": 42,
+    "decoded_sha256": 42
+  },
+  "skipped_hot_bucket_queries": 0
+}

@@ -1,0 +1,15 @@
+# Provenance recovery
+
+All 610,696 processed images use numeric stems. The release has 24 class/split leaves and no accompanying per-image provenance table. The prior audit found no embedded EXIF, XMP or related metadata. Numeric stems repeat across leaves and are output counters in the inspected scripts. The source file hashes and G-code scan are recorded in the manifests.
+
+| Source | Verified behavior | Recoverability |
+|---|---|---|
+| data_gather.bat and headless.py | Batch renames each generated run directory. Raw synthetic files are written by class and frame. | Run and frame are useful if the original intermediate folders survive. They cannot be recovered from the release path alone. |
+| image_restructure.py | The active example reads synthetic runs 81–100 for test. Frames ≤315 or ≥758 go to line, with the intervening interval assigned to infill. It increments counters by class and renames files. | Suggests intended run grouping for that example. Actual run membership needs the input directory inventory, iteration order and a retained mapping. |
+| image_augmentation.py | Creates two randomized hue/flip/rotation variants per source in the example and crops/resizes all variants. The crop-only save shares the index of the next source's first variant because the counter is left unchanged. | Source IDs or seeds were not emitted. Filename arithmetic cannot establish parents or exact crop-only counts. |
+| frame_extractor.py and real README | Reads the example acquisition video sequentially and writes frame numbers. README describes manual zone labeling using visibly identified altered extrusion. | The initial counter would help if the raw video and edited label map were available. Published files have no link to those artifacts. |
+| Big Data Gather.gcode | Contains 66 M221 override commands using eight percentages from 25 to 200. The most common value is 95 (31 commands). | Sequence positions identify programmed changes in this file only. A video-to-toolpath synchronization table and acquisition/run IDs are missing. |
+
+The journal lists a supplementary document and three demonstration movies. The direct publisher attempts from the audit returned HTTP 403. The Phase 2 search revisited the journal/PDF listing, bioRxiv supplement endpoint, university listing, aiPRINT main repository and Publication tag. No accessible raw acquisition archive or image linkage was verified, and the bioRxiv supplementary endpoint was unavailable. Demo movies, if obtained, would require evidence connecting them to the training acquisition. [Journal supplements](https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.202424553#support-information-section) · [Preprint](https://www.biorxiv.org/content/10.1101/2024.12.07.627315v1) · [Author tag](https://github.com/psykodan/aiPRINT/tree/Publication) · [Data record](https://zenodo.org/records/13939763)
+
+The missing items are original run/video/bake IDs, frame-to-release links, augmentation parents, exact outer split creation records, RAW video/source images, timestamps or program sync, and per-image settings. The author email is a draft and remains unsent.

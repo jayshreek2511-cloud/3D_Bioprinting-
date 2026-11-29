@@ -1,0 +1,92 @@
+{
+  "M01": {
+    "parameters": 2783555,
+    "head_parameters": 771,
+    "mixer_parameters": 0,
+    "grid": 0,
+    "feature_tensor": [
+      64,
+      256,
+      14,
+      14
+    ],
+    "head_macs": 768,
+    "peak_gpu_mib": 800.61474609375,
+    "smoke_seconds_per_step": 0.08749798750022819
+  },
+  "M02": {
+    "parameters": 2950595,
+    "head_parameters": 167811,
+    "mixer_parameters": 66048,
+    "grid": 4,
+    "feature_tensor": [
+      64,
+      256,
+      14,
+      14
+    ],
+    "head_macs": 2687360,
+    "peak_gpu_mib": 809.2763671875,
+    "smoke_seconds_per_step": 0.027104362500267598
+  },
+  "M03": {
+    "parameters": 2973635,
+    "head_parameters": 190851,
+    "mixer_parameters": 66048,
+    "grid": 14,
+    "feature_tensor": [
+      64,
+      256,
+      14,
+      14
+    ],
+    "head_macs": 41947520,
+    "peak_gpu_mib": 871.2109375,
+    "smoke_seconds_per_step": 0.027430800000274758
+  },
+  "M04": {
+    "parameters": 2950723,
+    "head_parameters": 167939,
+    "mixer_parameters": 66176,
+    "grid": 4,
+    "feature_tensor": [
+      64,
+      256,
+      14,
+      14
+    ],
+    "head_macs": 2638208,
+    "peak_gpu_mib": 812.912109375,
+    "smoke_seconds_per_step": 0.02292177499975878
+  },
+  "M05": {
+    "parameters": 2973661,
+    "head_parameters": 190877,
+    "mixer_parameters": 66074,
+    "grid": 14,
+    "feature_tensor": [
+      64,
+      256,
+      14,
+      14
+    ],
+    "head_macs": 32514432,
+    "peak_gpu_mib": 875.18310546875,
+    "smoke_seconds_per_step": 0.025831824999841047
+  },
+  "R18": {
+    "parameters": 11178051,
+    "head_parameters": 1539,
+    "mixer_parameters": 0,
+    "grid": 0,
+    "feature_tensor": [
+      64,
+      256,
+      14,
+      14
+    ],
+    "head_macs": 1536,
+    "peak_gpu_mib": 947.0068359375,
+    "smoke_seconds_per_step": 0.026377099999990605
+  }
+}

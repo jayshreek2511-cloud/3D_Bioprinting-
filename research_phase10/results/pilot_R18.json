@@ -1,0 +1,7 @@
+{
+  "model": "R18",
+  "steps": 180,
+  "total_seconds": 6.866184099999373,
+  "seconds_per_step": 0.03814546722221874,
+  "estimated_hours_if_all_as_slow": 0.4775812496221786
+}

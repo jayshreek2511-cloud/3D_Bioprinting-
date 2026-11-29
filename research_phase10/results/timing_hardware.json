@@ -1,0 +1,36 @@
+{
+  "gpu": "NVIDIA RTX PRO 4500 Blackwell",
+  "bf16": true,
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "os": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.10",
+  "cpu": "Intel64 Family 6 Model 173 Stepping 1, GenuineIntel",
+  "batch": 1,
+  "repeats": 3,
+  "n_per_panel": 120,
+  "warmup": 20,
+  "model_parameters": {
+    "10000": {
+      "R18": 11178051,
+      "Mobile": 4205875,
+      "Swin": 27521661
+    },
+    "50000": {
+      "R18": 11178051,
+      "Mobile": 4205875,
+      "Swin": 27521661
+    },
+    "100000": {
+      "R18": 11178051,
+      "Mobile": 4205875,
+      "Swin": 27521661
+    },
+    "full": {
+      "R18": 11178051,
+      "Mobile": 4205875,
+      "Swin": 27521661
+    }
+  },
+  "warm_resident_model_peak_mib": 193.3076171875
+}

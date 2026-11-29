@@ -1,0 +1,13 @@
+{
+  "fit_cohort": "Phase 3 archived official train fit, 6000 rows, mixed real and official synthetic",
+  "reference_seeds": [42, 43, 44],
+  "temperature_for_energy": 1,
+  "feature_layer": "post-fine-tuning ResNet18 global average pool, 512 channels",
+  "nearest_neighbors": 5,
+  "real_transforms": {"brightness_factors": [0.95,1.05], "contrast_factors": [0.95,1.05], "noise_sigma_uint8":2, "seed":71537},
+  "coverage_targets": [0.5,0.7,0.8,0.9,0.95],
+  "hypothetical_costs": [1,2,5,10],
+  "calibration_cv": {"folds":5,"seed":711,"regularization_C":1},
+  "official_test_used": false,
+  "classifier_training_runs": 0
+}

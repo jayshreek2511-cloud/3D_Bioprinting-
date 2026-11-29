@@ -1,0 +1,5 @@
+00:02.359  blend            | Read blend: "<LOCAL_WORKSPACE>\research_phase5\simulation\working.blend"
+{"base": {"focal_length": 26.905590057373047, "diameter_x_grid_px": 15.050246715545654, "diameter_y_grid_px": 15.0502347946167, "bore_grid_px": 15.050240755079997, "front_ring_vertices": 32}, "zoom": {"focal_length": 30.941429138183594, "diameter_x_grid_px": 17.307779788970947, "diameter_y_grid_px": 17.307770252227783, "bore_grid_px": 17.307775020598708, "front_ring_vertices": 32}, "phase3_camera": {"focal_length": 29.596149444580078, "diameter_x_grid_px": 16.55526876449585, "diameter_y_grid_px": 16.555259227752686, "bore_grid_px": 16.555263996123582, "front_ring_vertices": 32}}
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit

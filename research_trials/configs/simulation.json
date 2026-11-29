@@ -1,0 +1,13 @@
+{
+  "scales": [1.5,2,2.5,3,3.5,4,5],
+  "configurations": {"A": 0.97, "B": 0.88, "C": 0.78},
+  "validation_configuration": "C",
+  "resolution_max": 50,
+  "bake_end": 405,
+  "line_frames": [56,72,96,128,172,220,270,306],
+  "infill_frames": [320,335,350,365,380,395,405],
+  "transition_frames": [48,160,334],
+  "transition_pairs": [[2,4],[4,2],[2,3],[3,4]],
+  "render_size": 128,
+  "ray_grid": 80
+}

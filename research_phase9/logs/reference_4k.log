@@ -1,0 +1,20 @@
+Mobile_scale_4000_51 360 0.8996 0.8458
+Mobile_scale_4000_51 720 0.8651 0.7986
+Mobile_scale_4000_51 1440 0.8993 0.8489
+complete Mobile_scale_4000_51 52.9
+Mobile_scale_4000_52 360 0.9167 0.8634
+Mobile_scale_4000_52 720 0.916 0.8653
+Mobile_scale_4000_52 1440 0.9283 0.8902
+complete Mobile_scale_4000_52 35.6
+R18_scale_4000_53 360 0.8901 0.8404
+R18_scale_4000_53 720 0.8998 0.8619
+R18_scale_4000_53 1440 0.8567 0.8226
+complete R18_scale_4000_53 24.1
+Mobile_scale_4000_53 360 0.8972 0.8397
+Mobile_scale_4000_53 720 0.9169 0.8702
+Mobile_scale_4000_53 1440 0.9219 0.8831
+complete Mobile_scale_4000_53 34.4
+Swin_scale_4000_53 360 0.9065 0.8557
+Swin_scale_4000_53 720 0.9303 0.8877
+Swin_scale_4000_53 1440 0.9235 0.8733
+complete Swin_scale_4000_53 125.4

@@ -1,0 +1,9 @@
+00:01.906  blend            | Read blend: "<LOCAL_WORKSPACE>\research_pilots\simulation\working.blend"
+00:11.609  reports          | Fluid: Bake Data complete (7.02s)
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+00:12.672  reports          | Fluid: Bake Mesh complete (1.01s)
+00:31.844  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\eevee_scale-3-f01-f96-r50.png'
+00:31.922  reports          | Fluid: Free Mesh complete (0.03s)
+00:32.031  reports          | Fluid: Free Data complete (0.06s)
+
+Blender quit

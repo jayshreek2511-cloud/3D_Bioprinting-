@@ -1,0 +1,6 @@
+Initial workspace volume C: free space before downloads: 829747646464 bytes.
+Archive expected size: 6512228340 bytes.
+Archive declared uncompressed payload: 6477654560 bytes plus filesystem allocation overhead.
+Official dataset transfer: resumable byte ranges; verified ordered concatenation against Zenodo MD5.
+Initial serial download was stopped after verified range assembly. Its partial file is unused.
+Parallel extraction reused CRC-verified files from the initial sequential extraction where possible.

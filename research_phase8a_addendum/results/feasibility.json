@@ -1,0 +1,17 @@
+{
+  "train_readable_rows": 488316,
+  "historical_rows": 10020,
+  "historical_distinct_dhash": 9616,
+  "train_exact_group_ids": 383,
+  "selected": 15200,
+  "near_duplicate_rejections": {
+    "evaluation-81800": 516,
+    "validation-81800": 175,
+    "calibration-81800": 187,
+    "fit-82001": 2543,
+    "fit-82002": 2855,
+    "fit-82003": 3255
+  },
+  "reserved_test_images_opened": 0,
+  "training_runs": 0
+}

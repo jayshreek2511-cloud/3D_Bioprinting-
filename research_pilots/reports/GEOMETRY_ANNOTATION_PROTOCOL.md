@@ -1,0 +1,9 @@
+# Geometry annotation feasibility
+
+The blinded packet contains 240 official images, 20 per domain × pattern × class stratum. A deterministic shuffle excludes every member of known exact groups and avoids selected within-packet dHash distances ≤3. That conservative filter favors visual diversity and does not certify independent sources. The 48-case double-review set contains four examples from each stratum. Samples have randomized blind IDs and the class key is stored separately. Reviewers can infer domain or pattern from visible cues.
+
+The primary template and independent A/B templates contain blank fields for visibility, center coordinates, inner/outer boundary availability, fresh-material separability, direction, width eligibility and endpoints, occlusion, infill merging, confidence, and failure reason. There are no genuine human annotations in Phase 2. Inter-rater repeatability and automated center error therefore remain unevaluated.
+
+Hough screening returned a candidate for 228/240 images. Using OpenCV's polar mapping with radius 90, 100 radial bins and 120 angles, median absolute grayscale changes from the midpoint representation were 7.17, 12.94, and 22.73 at controlled rightward offsets of 4, 8, and 16 px. Detected centers gave a median difference of 4.13 where available. These quantify transform sensitivity and measure neither accuracy nor benefit for recognition. The appropriate comparison needs the same images, valid reviewer centers and downstream grouped tests.
+
+For completed reviewer sheets, compute center distance and inter-rater coverage by stratum, agreement on visibility/eligibility flags, and difference in apparent width on jointly eligible sections. Compare midpoint and detected-center errors with paired intervals, stratify disagreements and generate reviewer-centered polar examples. Withhold widths when paths merge or edges fail to separate. See the annotation instructions for coordinate and confidence definitions.

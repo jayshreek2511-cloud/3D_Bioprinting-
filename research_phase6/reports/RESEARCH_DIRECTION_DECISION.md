@@ -1,0 +1,13 @@
+# Research direction decision
+
+| Hypothesis | Current evidence | Evidence needed for stronger conclusions |
+| --- | --- | --- |
+| Selective classification is measurable and useful to investigate | At an 80% calibration coverage target, the strong reference covers 81.2% of evaluation and makes 3.1% binary errors among acted images. Full-coverage argmax makes 9.0%. The strong reference's matched binary operating points are substantially better than the Phase 5 low-data model. | Locked independent runs, observed-deposition labels, and application-specific costs and referral workload. |
+| Line and infill have a reliability gap | Ensemble macro F1 is 0.980 line and 0.881 infill. Every strong seed agrees on the direction. | Paired run-level sampling, control of nuisance variables, and review of overlap, boundaries and ambiguities. |
+| Confidence can fail under shift | Seed 42 averaged 90.6% confidence on base renders with 35.5% nominal agreement. Some matched interventions change the selected class with little average confidence response. | Real shifts with synchronized acquisition. The simulation contrast does not identify the real failure mechanisms. |
+| Ambiguity relates to classifier error | A blinded, enriched 120-image packet is ready. Human outcomes are pending. | Independent scoring and adjudication, then test within pattern while accounting for enriched sampling. |
+| Geometry adds information beyond confidence | The combined simulation model loses to raw confidence on the eligible cohort. | Real validation is pending. Additional simulation tests would need other bakes and a stronger preregistered comparison. |
+
+T17 and T18 are completed as provisional calibration and ensemble comparisons. T19 has a descriptive confidence-based domain discrimination check. A domain-aware referral effect on unseen real domains remains pending. T20 and T21 await reviewer judgments and command provenance. T22 and T23 are completed as controlled stress and pattern calibration screens. T24 is complete for the limited simulation subset, with real testing pending.
+
+A defensible paper could ask how much nominal and observed-deposition error a conventional classifier avoids when it refers uncertain cases, and whether that gain transfers across patterns and independent runs. The Phase 5 paired and shuffled-target results make a substantive comparative section. The controlled width-to-bore measurement and matched render counterfactuals offer distinct simulation evidence. Temperature scaling and ensembling are established baselines. Prior work already includes uncertainty-aware bioprinting control. Methodology selection and novelty claims remain open. [Targeted literature review](TARGETED_LITERATURE_REVIEW.md)

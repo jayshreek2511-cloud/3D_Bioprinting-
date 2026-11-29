@@ -1,0 +1,18 @@
+B02 42 1 0.8098
+B02 42 2 0.834
+B02 42 3 0.8465
+B02 42 4 0.8514
+B02 42 5 0.8451
+B02 42 6 0.8106
+<LOCAL_WORKSPACE>\research_trials\checkpoints\dinov2_source\dinov2\layers\swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+<LOCAL_WORKSPACE>\research_trials\checkpoints\dinov2_source\dinov2\layers\attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+<LOCAL_WORKSPACE>\research_trials\checkpoints\dinov2_source\dinov2\layers\block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+B03 42 1 0.661
+B03 42 2 0.7033
+B03 42 3 0.7354
+B03 42 4 0.7606
+B03 42 5 0.7661
+B03 42 6 0.7643

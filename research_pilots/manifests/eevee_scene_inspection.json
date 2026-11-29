@@ -1,0 +1,362 @@
+{
+  "blender": "5.2.3 LTS",
+  "source_sha256": "c4131871aae2df733cd3947dff59a306caa2cd781303363a0df291378c3e7daa",
+  "engine": "BLENDER_EEVEE",
+  "image_format": "JPEG",
+  "resolution": [
+    700,
+    700
+  ],
+  "scene_frames": [
+    1,
+    1000
+  ],
+  "objects": {
+    "Spiral": {
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        145.5050048828125,
+        142.00999450683594,
+        0.0
+      ],
+      "constraints": [],
+      "materials": []
+    },
+    "NurbsPath": {
+      "location": [
+        -59.87818908691406,
+        -60.1629524230957,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        121.06407928466797,
+        120.41495513916016,
+        0.0
+      ],
+      "constraints": [],
+      "materials": []
+    },
+    "Cylinder": {
+      "location": [
+        0.0,
+        0.0,
+        4.942312717437744
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        7.074108123779297,
+        7.074108123779297,
+        7.0741071701049805
+      ],
+      "dimensions": [
+        64.26907348632812,
+        64.26907348632812,
+        267.8894958496094
+      ],
+      "constraints": [
+        {
+          "type": "FOLLOW_PATH",
+          "name": "Follow Path",
+          "target": "NurbsPath"
+        }
+      ],
+      "materials": [
+        "Material.002",
+        "Material.003",
+        "Material.004"
+      ]
+    },
+    "Cylinder.001": {
+      "location": [
+        0.00783911906182766,
+        0.001748066395521164,
+        -9.407754898071289
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        3.0,
+        3.0,
+        0.9330000281333923
+      ],
+      "dimensions": [
+        6.0,
+        6.0,
+        1.8660000562667847
+      ],
+      "constraints": [
+        {
+          "type": "COPY_LOCATION",
+          "name": "Copy Location",
+          "target": "Cylinder"
+        }
+      ],
+      "materials": []
+    },
+    "Liquid Domain": {
+      "location": [
+        0.24998795986175537,
+        -0.041246891021728516,
+        -3.990295171737671
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        83.32764434814453,
+        81.0466079711914,
+        3.1612298488616943
+      ],
+      "dimensions": [
+        166.65528869628906,
+        162.0932159423828,
+        6.322459697723389
+      ],
+      "constraints": [],
+      "materials": [
+        "Material.001"
+      ]
+    },
+    "Polygon": {
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        2.6098062992095947,
+        2.6098062992095947,
+        2.6098062992095947
+      ],
+      "dimensions": [
+        129.46189880371094,
+        149.48971557617188,
+        0.0
+      ],
+      "constraints": [],
+      "materials": []
+    },
+    "Plane": {
+      "location": [
+        0.0,
+        0.0,
+        24.899673461914062
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        145.52345275878906,
+        146.33352661132812,
+        234.31089782714844
+      ],
+      "dimensions": [
+        291.0469055175781,
+        292.66705322265625,
+        0.0
+      ],
+      "constraints": [],
+      "materials": []
+    },
+    "Sun": {
+      "location": [
+        0.0,
+        0.0,
+        -524.6890258789062
+      ],
+      "rotation": [
+        3.1201725006103516,
+        0.029458606615662575,
+        3.022144317626953
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "constraints": [],
+      "materials": []
+    },
+    "Camera": {
+      "location": [
+        0.013439478352665901,
+        0.019599348306655884,
+        -41.406837463378906
+      ],
+      "rotation": [
+        3.1415927410125732,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "constraints": [
+        {
+          "type": "COPY_LOCATION",
+          "name": "Copy Location",
+          "target": "Cylinder"
+        }
+      ],
+      "materials": []
+    },
+    "Spiral.002": {
+      "location": [
+        -8.25,
+        10.869999885559082,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.6021385788917542
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        170.70001220703125,
+        135.7754669189453,
+        0.0
+      ],
+      "constraints": [],
+      "materials": []
+    }
+  },
+  "materials": {
+    "Dots Stroke": [
+      {
+        "Base Color": [
+          0.800000011920929,
+          0.800000011920929,
+          0.800000011920929,
+          1.0
+        ],
+        "Roughness": 0.5,
+        "Metallic": 0.0
+      }
+    ],
+    "Material.001": [
+      {
+        "Base Color": [
+          0.46260547637939453,
+          0.0,
+          0.013527734205126762,
+          1.0
+        ],
+        "Roughness": 0.0,
+        "Metallic": 0.0
+      }
+    ],
+    "Material.002": [
+      {
+        "Base Color": [
+          0.25854551792144775,
+          0.010598739609122276,
+          0.1034349724650383,
+          1.0
+        ],
+        "Roughness": 0.7455318570137024,
+        "Metallic": 0.0
+      }
+    ],
+    "Material.003": [
+      {
+        "Base Color": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Roughness": 1.0,
+        "Metallic": 0.0
+      }
+    ],
+    "Material.004": [
+      {
+        "Base Color": [
+          1.0,
+          0.18370167911052704,
+          0.007834280841052532,
+          1.0
+        ],
+        "Roughness": 0.5,
+        "Metallic": 0.0
+      }
+    ]
+  },
+  "camera": {
+    "lens": 26.905590057373047,
+    "sensor_width": 36.0,
+    "type": "PERSP"
+  },
+  "sun": {
+    "type": "SUN",
+    "energy": 5.0
+  },
+  "fluid": {
+    "cache_directory": "//..\\..\\..\\..\\var\\folders\\wy\\z34jmyfx2gjcs_3v4jqbjr040000gn\\T\\blender_hZUt3q\\cache_fluid_a9b5de04",
+    "cache_type": "ALL",
+    "use_mesh": true,
+    "domain_type": "LIQUID",
+    "resolution_max": 50,
+    "simulation_method": "FLIP"
+  },
+  "flow": {
+    "flow_source": "MESH"
+  }
+}

@@ -1,0 +1,23 @@
+{
+ "models":["M01","M02","M03","M04","M05","R18"],
+ "primary_seed":[51,52,53],
+ "primary_subset":82001,
+ "primary_budget":2000,
+ "efficiency_subsets":[82001,82002,82003],
+ "efficiency_seeds":[51,52],
+ "efficiency_budgets":[500,1000,2000,4000],
+ "updates":360,
+ "batch_size":64,
+ "learning_rate":0.0003,
+ "validation_updates":[120,240,360],
+ "checkpoint":"fixed final update",
+ "input_px":224,
+ "width":128,
+ "fine_grid":14,
+ "coarse_grid":4,
+ "dropout":0.1,
+ "practical_infill_gain":0.01,
+ "line_harm_margin":0.01,
+ "defective_accept_harm_margin":0.01,
+ "official_test_used":false
+}

@@ -1,0 +1,199 @@
+# Statistical comparison
+
+On the released benchmark, Swin-Tiny seed 51 achieved accuracy 95.375% with 95% interval [95.258%, 95.496%] and macro F1 95.240% with 95% interval [95.118%, 95.369%].
+
+The 2,000 paired resamples preserve domain, pattern and true class. Multinomial draws from the joint prediction cells exactly represent resampling images within each stratum for confusion-derived metrics. Use a two-sided 97.5% interval per comparison for the two confirmatory macro F1 contrasts, with a positive lower bound required for superiority. Accuracy differences and subgroup and leakage analyses are descriptive. Intervals describe sampled-image variation conditional on the release and fixed checkpoint. Seed 52 supplies a separate optimizer replicate.
+
+| Model and seed | Released N | Accuracy | Macro F1 | Exact-filtered N | Accuracy | Macro F1 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Swin-Tiny (51) | 122,380 | 95.375% | 95.240% | 122,290 | 95.372% | 95.235% |
+| ResNet18 (51) | 122,380 | 94.605% | 94.463% | 122,290 | 94.601% | 94.457% |
+| MobileNetV3-Large (51) | 122,380 | 95.049% | 94.932% | 122,290 | 95.045% | 94.927% |
+| Swin-Tiny (52) | 122,380 | 94.818% | 94.732% | 122,290 | 94.814% | 94.727% |
+| ResNet18 (52) | 122,380 | 94.332% | 94.162% | 122,290 | 94.328% | 94.156% |
+| MobileNetV3-Large (52) | 122,380 | 95.552% | 95.425% | 122,290 | 95.548% | 95.421% |
+
+| Benchmark | Subgroup | N | Comparator | Swin minus comparator | Difference pp | 95% interval pp | 97.5% interval pp |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| released | all | 122,380 | ResNet18 (51) | macro_f1 | +0.777 | [+0.672, +0.890] | [+0.660, +0.905] |
+| released | all | 122,380 | ResNet18 (51) | accuracy | +0.770 | [+0.671, +0.874] | [+0.651, +0.894] |
+| released | all | 122,380 | MobileNetV3-Large (51) | macro_f1 | +0.308 | [+0.202, +0.414] | [+0.187, +0.429] |
+| released | all | 122,380 | MobileNetV3-Large (51) | accuracy | +0.326 | [+0.225, +0.427] | [+0.208, +0.442] |
+| released | real | 82,374 | ResNet18 (51) | macro_f1 | +0.686 | [+0.575, +0.794] | [+0.552, +0.810] |
+| released | real | 82,374 | ResNet18 (51) | accuracy | +0.671 | [+0.566, +0.770] | [+0.550, +0.790] |
+| released | real | 82,374 | MobileNetV3-Large (51) | macro_f1 | +0.448 | [+0.334, +0.562] | [+0.320, +0.576] |
+| released | real | 82,374 | MobileNetV3-Large (51) | accuracy | +0.446 | [+0.341, +0.550] | [+0.325, +0.566] |
+| released | synthetic | 40,006 | ResNet18 (51) | macro_f1 | +1.419 | [+1.097, +1.766] | [+1.054, +1.815] |
+| released | synthetic | 40,006 | ResNet18 (51) | accuracy | +0.972 | [+0.745, +1.212] | [+0.722, +1.247] |
+| released | synthetic | 40,006 | MobileNetV3-Large (51) | macro_f1 | +0.129 | [-0.206, +0.451] | [-0.265, +0.492] |
+| released | synthetic | 40,006 | MobileNetV3-Large (51) | accuracy | +0.080 | [-0.155, +0.307] | [-0.190, +0.340] |
+| released | line | 37,782 | ResNet18 (51) | macro_f1 | +0.163 | [-0.047, +0.367] | [-0.084, +0.396] |
+| released | line | 37,782 | ResNet18 (51) | accuracy | +0.175 | [-0.021, +0.363] | [-0.050, +0.389] |
+| released | line | 37,782 | MobileNetV3-Large (51) | macro_f1 | -0.737 | [-0.935, -0.530] | [-0.964, -0.504] |
+| released | line | 37,782 | MobileNetV3-Large (51) | accuracy | -0.603 | [-0.783, -0.429] | [-0.805, -0.394] |
+| released | infill | 84,598 | ResNet18 (51) | macro_f1 | +1.047 | [+0.915, +1.168] | [+0.901, +1.190] |
+| released | infill | 84,598 | ResNet18 (51) | accuracy | +1.035 | [+0.911, +1.153] | [+0.897, +1.173] |
+| released | infill | 84,598 | MobileNetV3-Large (51) | macro_f1 | +0.737 | [+0.606, +0.857] | [+0.582, +0.869] |
+| released | infill | 84,598 | MobileNetV3-Large (51) | accuracy | +0.741 | [+0.617, +0.855] | [+0.595, +0.872] |
+| released | real_line | 15,459 | ResNet18 (51) | macro_f1 | +0.187 | [-0.043, +0.419] | [-0.072, +0.452] |
+| released | real_line | 15,459 | ResNet18 (51) | accuracy | +0.162 | [-0.052, +0.375] | [-0.078, +0.408] |
+| released | real_line | 15,459 | MobileNetV3-Large (51) | macro_f1 | -0.319 | [-0.543, -0.097] | [-0.593, -0.060] |
+| released | real_line | 15,459 | MobileNetV3-Large (51) | accuracy | -0.291 | [-0.498, -0.084] | [-0.550, -0.052] |
+| released | real_infill | 66,915 | ResNet18 (51) | macro_f1 | +0.799 | [+0.672, +0.925] | [+0.653, +0.941] |
+| released | real_infill | 66,915 | ResNet18 (51) | accuracy | +0.789 | [+0.671, +0.907] | [+0.653, +0.925] |
+| released | real_infill | 66,915 | MobileNetV3-Large (51) | macro_f1 | +0.623 | [+0.491, +0.754] | [+0.476, +0.771] |
+| released | real_infill | 66,915 | MobileNetV3-Large (51) | accuracy | +0.616 | [+0.493, +0.737] | [+0.480, +0.758] |
+| released | synthetic_line | 22,323 | ResNet18 (51) | macro_f1 | +0.076 | [-0.342, +0.518] | [-0.433, +0.589] |
+| released | synthetic_line | 22,323 | ResNet18 (51) | accuracy | +0.184 | [-0.099, +0.479] | [-0.134, +0.520] |
+| released | synthetic_line | 22,323 | MobileNetV3-Large (51) | macro_f1 | -1.377 | [-1.804, -0.962] | [-1.840, -0.912] |
+| released | synthetic_line | 22,323 | MobileNetV3-Large (51) | accuracy | -0.820 | [-1.089, -0.547] | [-1.120, -0.506] |
+| released | synthetic_infill | 17,683 | ResNet18 (51) | macro_f1 | +2.980 | [+2.444, +3.505] | [+2.370, +3.587] |
+| released | synthetic_infill | 17,683 | ResNet18 (51) | accuracy | +1.968 | [+1.589, +2.347] | [+1.544, +2.415] |
+| released | synthetic_infill | 17,683 | MobileNetV3-Large (51) | macro_f1 | +1.867 | [+1.336, +2.374] | [+1.281, +2.459] |
+| released | synthetic_infill | 17,683 | MobileNetV3-Large (51) | accuracy | +1.216 | [+0.837, +1.578] | [+0.792, +1.646] |
+| exact_filtered | all | 122,290 | ResNet18 (51) | macro_f1 | +0.778 | [+0.673, +0.888] | [+0.663, +0.900] |
+| exact_filtered | all | 122,290 | ResNet18 (51) | accuracy | +0.770 | [+0.667, +0.877] | [+0.653, +0.890] |
+| exact_filtered | all | 122,290 | MobileNetV3-Large (51) | macro_f1 | +0.308 | [+0.205, +0.415] | [+0.188, +0.426] |
+| exact_filtered | all | 122,290 | MobileNetV3-Large (51) | accuracy | +0.326 | [+0.227, +0.428] | [+0.212, +0.441] |
+| exact_filtered | real | 82,348 | ResNet18 (51) | macro_f1 | +0.687 | [+0.575, +0.801] | [+0.557, +0.810] |
+| exact_filtered | real | 82,348 | ResNet18 (51) | accuracy | +0.672 | [+0.566, +0.778] | [+0.550, +0.789] |
+| exact_filtered | real | 82,348 | MobileNetV3-Large (51) | macro_f1 | +0.448 | [+0.341, +0.569] | [+0.323, +0.585] |
+| exact_filtered | real | 82,348 | MobileNetV3-Large (51) | accuracy | +0.446 | [+0.345, +0.559] | [+0.329, +0.573] |
+| exact_filtered | synthetic | 39,942 | ResNet18 (51) | macro_f1 | +1.423 | [+1.078, +1.760] | [+1.048, +1.798] |
+| exact_filtered | synthetic | 39,942 | ResNet18 (51) | accuracy | +0.974 | [+0.744, +1.202] | [+0.711, +1.234] |
+| exact_filtered | synthetic | 39,942 | MobileNetV3-Large (51) | macro_f1 | +0.129 | [-0.198, +0.453] | [-0.249, +0.488] |
+| exact_filtered | synthetic | 39,942 | MobileNetV3-Large (51) | accuracy | +0.080 | [-0.155, +0.296] | [-0.175, +0.333] |
+| exact_filtered | line | 37,716 | ResNet18 (51) | macro_f1 | +0.164 | [-0.035, +0.384] | [-0.063, +0.424] |
+| exact_filtered | line | 37,716 | ResNet18 (51) | accuracy | +0.175 | [-0.008, +0.379] | [-0.032, +0.411] |
+| exact_filtered | line | 37,716 | MobileNetV3-Large (51) | macro_f1 | -0.739 | [-0.945, -0.532] | [-0.978, -0.503] |
+| exact_filtered | line | 37,716 | MobileNetV3-Large (51) | accuracy | -0.605 | [-0.793, -0.414] | [-0.819, -0.395] |
+| exact_filtered | infill | 84,574 | ResNet18 (51) | macro_f1 | +1.047 | [+0.916, +1.177] | [+0.900, +1.193] |
+| exact_filtered | infill | 84,574 | ResNet18 (51) | accuracy | +1.036 | [+0.913, +1.161] | [+0.894, +1.174] |
+| exact_filtered | infill | 84,574 | MobileNetV3-Large (51) | macro_f1 | +0.737 | [+0.612, +0.860] | [+0.593, +0.881] |
+| exact_filtered | infill | 84,574 | MobileNetV3-Large (51) | accuracy | +0.741 | [+0.620, +0.860] | [+0.603, +0.881] |
+| exact_filtered | real_line | 15,453 | ResNet18 (51) | macro_f1 | +0.187 | [-0.057, +0.425] | [-0.091, +0.464] |
+| exact_filtered | real_line | 15,453 | ResNet18 (51) | accuracy | +0.162 | [-0.065, +0.382] | [-0.097, +0.414] |
+| exact_filtered | real_line | 15,453 | MobileNetV3-Large (51) | macro_f1 | -0.319 | [-0.549, -0.079] | [-0.591, -0.051] |
+| exact_filtered | real_line | 15,453 | MobileNetV3-Large (51) | accuracy | -0.291 | [-0.505, -0.065] | [-0.544, -0.039] |
+| exact_filtered | real_infill | 66,895 | ResNet18 (51) | macro_f1 | +0.799 | [+0.667, +0.926] | [+0.651, +0.941] |
+| exact_filtered | real_infill | 66,895 | ResNet18 (51) | accuracy | +0.789 | [+0.662, +0.906] | [+0.650, +0.922] |
+| exact_filtered | real_infill | 66,895 | MobileNetV3-Large (51) | macro_f1 | +0.623 | [+0.491, +0.754] | [+0.473, +0.773] |
+| exact_filtered | real_infill | 66,895 | MobileNetV3-Large (51) | accuracy | +0.616 | [+0.490, +0.735] | [+0.475, +0.753] |
+| exact_filtered | synthetic_line | 22,263 | ResNet18 (51) | macro_f1 | +0.078 | [-0.375, +0.508] | [-0.442, +0.560] |
+| exact_filtered | synthetic_line | 22,263 | ResNet18 (51) | accuracy | +0.184 | [-0.112, +0.467] | [-0.162, +0.508] |
+| exact_filtered | synthetic_line | 22,263 | MobileNetV3-Large (51) | macro_f1 | -1.381 | [-1.791, -0.965] | [-1.846, -0.900] |
+| exact_filtered | synthetic_line | 22,263 | MobileNetV3-Large (51) | accuracy | -0.822 | [-1.083, -0.552] | [-1.127, -0.494] |
+| exact_filtered | synthetic_infill | 17,679 | ResNet18 (51) | macro_f1 | +2.980 | [+2.444, +3.495] | [+2.381, +3.572] |
+| exact_filtered | synthetic_infill | 17,679 | ResNet18 (51) | accuracy | +1.968 | [+1.578, +2.325] | [+1.538, +2.381] |
+| exact_filtered | synthetic_infill | 17,679 | MobileNetV3-Large (51) | macro_f1 | +1.867 | [+1.358, +2.365] | [+1.278, +2.431] |
+| exact_filtered | synthetic_infill | 17,679 | MobileNetV3-Large (51) | accuracy | +1.216 | [+0.843, +1.584] | [+0.792, +1.629] |
+| dhash_gt_3 | all | 36,944 | ResNet18 (51) | macro_f1 | +1.268 | [+1.060, +1.479] | [+1.033, +1.502] |
+| dhash_gt_3 | all | 36,944 | ResNet18 (51) | accuracy | +1.280 | [+1.072, +1.489] | [+1.047, +1.516] |
+| dhash_gt_3 | all | 36,944 | MobileNetV3-Large (51) | macro_f1 | +0.155 | [-0.045, +0.364] | [-0.071, +0.389] |
+| dhash_gt_3 | all | 36,944 | MobileNetV3-Large (51) | accuracy | +0.149 | [-0.046, +0.360] | [-0.078, +0.379] |
+| dhash_gt_3 | real | 26,388 | ResNet18 (51) | macro_f1 | +1.398 | [+1.170, +1.616] | [+1.146, +1.646] |
+| dhash_gt_3 | real | 26,388 | ResNet18 (51) | accuracy | +1.319 | [+1.103, +1.531] | [+1.076, +1.561] |
+| dhash_gt_3 | real | 26,388 | MobileNetV3-Large (51) | macro_f1 | +0.501 | [+0.293, +0.699] | [+0.272, +0.742] |
+| dhash_gt_3 | real | 26,388 | MobileNetV3-Large (51) | accuracy | +0.531 | [+0.322, +0.735] | [+0.303, +0.773] |
+| dhash_gt_3 | synthetic | 10,556 | ResNet18 (51) | macro_f1 | +2.423 | [+1.529, +3.299] | [+1.357, +3.463] |
+| dhash_gt_3 | synthetic | 10,556 | ResNet18 (51) | accuracy | +1.184 | [+0.663, +1.696] | [+0.606, +1.772] |
+| dhash_gt_3 | synthetic | 10,556 | MobileNetV3-Large (51) | macro_f1 | -0.826 | [-1.679, +0.044] | [-1.828, +0.156] |
+| dhash_gt_3 | synthetic | 10,556 | MobileNetV3-Large (51) | accuracy | -0.805 | [-1.298, -0.303] | [-1.364, -0.227] |
+| dhash_gt_3 | line | 8,866 | ResNet18 (51) | macro_f1 | +0.699 | [+0.141, +1.261] | [+0.029, +1.357] |
+| dhash_gt_3 | line | 8,866 | ResNet18 (51) | accuracy | +0.699 | [+0.226, +1.139] | [+0.158, +1.218] |
+| dhash_gt_3 | line | 8,866 | MobileNetV3-Large (51) | macro_f1 | -1.743 | [-2.272, -1.212] | [-2.334, -1.123] |
+| dhash_gt_3 | line | 8,866 | MobileNetV3-Large (51) | accuracy | -1.308 | [-1.748, -0.880] | [-1.805, -0.812] |
+| dhash_gt_3 | infill | 28,078 | ResNet18 (51) | macro_f1 | +1.458 | [+1.229, +1.689] | [+1.181, +1.719] |
+| dhash_gt_3 | infill | 28,078 | ResNet18 (51) | accuracy | +1.464 | [+1.229, +1.699] | [+1.186, +1.724] |
+| dhash_gt_3 | infill | 28,078 | MobileNetV3-Large (51) | macro_f1 | +0.579 | [+0.356, +0.805] | [+0.329, +0.839] |
+| dhash_gt_3 | infill | 28,078 | MobileNetV3-Large (51) | accuracy | +0.609 | [+0.381, +0.841] | [+0.353, +0.876] |
+| dhash_gt_3 | real_line | 3,874 | ResNet18 (51) | macro_f1 | +0.468 | [-0.034, +0.965] | [-0.099, +1.039] |
+| dhash_gt_3 | real_line | 3,874 | ResNet18 (51) | accuracy | +0.542 | [+0.026, +1.033] | [-0.052, +1.136] |
+| dhash_gt_3 | real_line | 3,874 | MobileNetV3-Large (51) | macro_f1 | -0.567 | [-1.049, -0.100] | [-1.108, -0.031] |
+| dhash_gt_3 | real_line | 3,874 | MobileNetV3-Large (51) | accuracy | -0.490 | [-0.981, +0.000] | [-1.058, +0.052] |
+| dhash_gt_3 | real_infill | 22,514 | ResNet18 (51) | macro_f1 | +1.594 | [+1.347, +1.838] | [+1.309, +1.866] |
+| dhash_gt_3 | real_infill | 22,514 | ResNet18 (51) | accuracy | +1.452 | [+1.217, +1.679] | [+1.186, +1.714] |
+| dhash_gt_3 | real_infill | 22,514 | MobileNetV3-Large (51) | macro_f1 | +0.662 | [+0.425, +0.889] | [+0.399, +0.922] |
+| dhash_gt_3 | real_infill | 22,514 | MobileNetV3-Large (51) | accuracy | +0.706 | [+0.480, +0.928] | [+0.444, +0.955] |
+| dhash_gt_3 | synthetic_line | 4,992 | ResNet18 (51) | macro_f1 | +1.312 | [-0.205, +2.807] | [-0.453, +3.101] |
+| dhash_gt_3 | synthetic_line | 4,992 | ResNet18 (51) | accuracy | +0.821 | [+0.100, +1.523] | [-0.020, +1.623] |
+| dhash_gt_3 | synthetic_line | 4,992 | MobileNetV3-Large (51) | macro_f1 | -4.159 | [-5.687, -2.670] | [-5.898, -2.433] |
+| dhash_gt_3 | synthetic_line | 4,992 | MobileNetV3-Large (51) | accuracy | -1.943 | [-2.644, -1.262] | [-2.744, -1.202] |
+| dhash_gt_3 | synthetic_infill | 5,564 | ResNet18 (51) | macro_f1 | +3.067 | [+1.984, +4.276] | [+1.845, +4.394] |
+| dhash_gt_3 | synthetic_infill | 5,564 | ResNet18 (51) | accuracy | +1.510 | [+0.827, +2.247] | [+0.737, +2.354] |
+| dhash_gt_3 | synthetic_infill | 5,564 | MobileNetV3-Large (51) | macro_f1 | +1.298 | [+0.184, +2.377] | [-0.008, +2.563] |
+| dhash_gt_3 | synthetic_infill | 5,564 | MobileNetV3-Large (51) | accuracy | +0.216 | [-0.503, +0.899] | [-0.629, +0.971] |
+| dhash_gt_4 | all | 22,686 | ResNet18 (51) | macro_f1 | +1.572 | [+1.275, +1.866] | [+1.245, +1.901] |
+| dhash_gt_4 | all | 22,686 | ResNet18 (51) | accuracy | +1.574 | [+1.278, +1.869] | [+1.243, +1.904] |
+| dhash_gt_4 | all | 22,686 | MobileNetV3-Large (51) | macro_f1 | +0.129 | [-0.152, +0.410] | [-0.180, +0.442] |
+| dhash_gt_4 | all | 22,686 | MobileNetV3-Large (51) | accuracy | +0.119 | [-0.159, +0.397] | [-0.185, +0.436] |
+| dhash_gt_4 | real | 15,647 | ResNet18 (51) | macro_f1 | +1.833 | [+1.512, +2.137] | [+1.488, +2.175] |
+| dhash_gt_4 | real | 15,647 | ResNet18 (51) | accuracy | +1.687 | [+1.387, +1.962] | [+1.361, +2.007] |
+| dhash_gt_4 | real | 15,647 | MobileNetV3-Large (51) | macro_f1 | +0.591 | [+0.310, +0.871] | [+0.283, +0.925] |
+| dhash_gt_4 | real | 15,647 | MobileNetV3-Large (51) | accuracy | +0.594 | [+0.320, +0.869] | [+0.288, +0.914] |
+| dhash_gt_4 | synthetic | 7,039 | ResNet18 (51) | macro_f1 | +2.750 | [+1.666, +3.829] | [+1.494, +4.014] |
+| dhash_gt_4 | synthetic | 7,039 | ResNet18 (51) | accuracy | +1.321 | [+0.682, +1.918] | [+0.611, +2.018] |
+| dhash_gt_4 | synthetic | 7,039 | MobileNetV3-Large (51) | macro_f1 | -0.971 | [-2.060, +0.098] | [-2.178, +0.299] |
+| dhash_gt_4 | synthetic | 7,039 | MobileNetV3-Large (51) | accuracy | -0.938 | [-1.549, -0.327] | [-1.634, -0.256] |
+| dhash_gt_4 | line | 5,155 | ResNet18 (51) | macro_f1 | +1.116 | [+0.272, +1.956] | [+0.162, +2.113] |
+| dhash_gt_4 | line | 5,155 | ResNet18 (51) | accuracy | +1.048 | [+0.407, +1.688] | [+0.349, +1.804] |
+| dhash_gt_4 | line | 5,155 | MobileNetV3-Large (51) | macro_f1 | -2.381 | [-3.207, -1.579] | [-3.327, -1.428] |
+| dhash_gt_4 | line | 5,155 | MobileNetV3-Large (51) | accuracy | -1.649 | [-2.270, -1.067] | [-2.367, -0.989] |
+| dhash_gt_4 | infill | 17,531 | ResNet18 (51) | macro_f1 | +1.740 | [+1.432, +2.044] | [+1.394, +2.079] |
+| dhash_gt_4 | infill | 17,531 | ResNet18 (51) | accuracy | +1.728 | [+1.420, +2.036] | [+1.380, +2.071] |
+| dhash_gt_4 | infill | 17,531 | MobileNetV3-Large (51) | macro_f1 | +0.620 | [+0.318, +0.922] | [+0.284, +0.965] |
+| dhash_gt_4 | infill | 17,531 | MobileNetV3-Large (51) | accuracy | +0.639 | [+0.342, +0.941] | [+0.302, +0.981] |
+| dhash_gt_4 | real_line | 1,780 | ResNet18 (51) | macro_f1 | +1.006 | [+0.204, +1.801] | [+0.096, +1.921] |
+| dhash_gt_4 | real_line | 1,780 | ResNet18 (51) | accuracy | +1.124 | [+0.281, +1.910] | [+0.225, +2.079] |
+| dhash_gt_4 | real_line | 1,780 | MobileNetV3-Large (51) | macro_f1 | -0.650 | [-1.383, +0.063] | [-1.463, +0.146] |
+| dhash_gt_4 | real_line | 1,780 | MobileNetV3-Large (51) | accuracy | -0.449 | [-1.180, +0.281] | [-1.292, +0.393] |
+| dhash_gt_4 | real_infill | 13,867 | ResNet18 (51) | macro_f1 | +1.996 | [+1.672, +2.339] | [+1.615, +2.391] |
+| dhash_gt_4 | real_infill | 13,867 | ResNet18 (51) | accuracy | +1.760 | [+1.464, +2.077] | [+1.428, +2.113] |
+| dhash_gt_4 | real_infill | 13,867 | MobileNetV3-Large (51) | macro_f1 | +0.725 | [+0.415, +1.044] | [+0.386, +1.076] |
+| dhash_gt_4 | real_infill | 13,867 | MobileNetV3-Large (51) | accuracy | +0.728 | [+0.440, +1.031] | [+0.411, +1.067] |
+| dhash_gt_4 | synthetic_line | 3,375 | ResNet18 (51) | macro_f1 | +1.628 | [-0.106, +3.413] | [-0.309, +3.677] |
+| dhash_gt_4 | synthetic_line | 3,375 | ResNet18 (51) | accuracy | +1.007 | [+0.148, +1.896] | [+0.030, +2.015] |
+| dhash_gt_4 | synthetic_line | 3,375 | MobileNetV3-Large (51) | macro_f1 | -4.790 | [-6.595, -2.957] | [-6.904, -2.713] |
+| dhash_gt_4 | synthetic_line | 3,375 | MobileNetV3-Large (51) | accuracy | -2.281 | [-3.111, -1.422] | [-3.230, -1.274] |
+| dhash_gt_4 | synthetic_infill | 3,664 | ResNet18 (51) | macro_f1 | +3.384 | [+1.926, +4.837] | [+1.724, +5.009] |
+| dhash_gt_4 | synthetic_infill | 3,664 | ResNet18 (51) | accuracy | +1.610 | [+0.709, +2.484] | [+0.573, +2.620] |
+| dhash_gt_4 | synthetic_infill | 3,664 | MobileNetV3-Large (51) | macro_f1 | +1.567 | [+0.159, +3.002] | [-0.040, +3.202] |
+| dhash_gt_4 | synthetic_infill | 3,664 | MobileNetV3-Large (51) | accuracy | +0.300 | [-0.600, +1.201] | [-0.710, +1.310] |
+| dhash_gt_6 | all | 6,839 | ResNet18 (51) | macro_f1 | +1.901 | [+1.375, +2.473] | [+1.316, +2.551] |
+| dhash_gt_6 | all | 6,839 | ResNet18 (51) | accuracy | +1.872 | [+1.345, +2.442] | [+1.287, +2.515] |
+| dhash_gt_6 | all | 6,839 | MobileNetV3-Large (51) | macro_f1 | +0.224 | [-0.285, +0.757] | [-0.334, +0.844] |
+| dhash_gt_6 | all | 6,839 | MobileNetV3-Large (51) | accuracy | +0.190 | [-0.307, +0.716] | [-0.351, +0.790] |
+| dhash_gt_6 | real | 4,548 | ResNet18 (51) | macro_f1 | +2.344 | [+1.717, +2.969] | [+1.639, +3.053] |
+| dhash_gt_6 | real | 4,548 | ResNet18 (51) | accuracy | +2.023 | [+1.429, +2.595] | [+1.385, +2.682] |
+| dhash_gt_6 | real | 4,548 | MobileNetV3-Large (51) | macro_f1 | +0.522 | [-0.045, +1.071] | [-0.142, +1.161] |
+| dhash_gt_6 | real | 4,548 | MobileNetV3-Large (51) | accuracy | +0.528 | [-0.022, +1.055] | [-0.110, +1.143] |
+| dhash_gt_6 | synthetic | 2,291 | ResNet18 (51) | macro_f1 | +2.962 | [+0.763, +4.946] | [+0.394, +5.237] |
+| dhash_gt_6 | synthetic | 2,291 | ResNet18 (51) | accuracy | +1.571 | [+0.436, +2.619] | [+0.218, +2.750] |
+| dhash_gt_6 | synthetic | 2,291 | MobileNetV3-Large (51) | macro_f1 | -0.222 | [-2.190, +1.847] | [-2.389, +2.030] |
+| dhash_gt_6 | synthetic | 2,291 | MobileNetV3-Large (51) | accuracy | -0.480 | [-1.528, +0.567] | [-1.659, +0.655] |
+| dhash_gt_6 | line | 1,355 | ResNet18 (51) | macro_f1 | +0.597 | [-1.440, +2.612] | [-1.651, +2.805] |
+| dhash_gt_6 | line | 1,355 | ResNet18 (51) | accuracy | +0.590 | [-0.664, +1.771] | [-0.812, +1.993] |
+| dhash_gt_6 | line | 1,355 | MobileNetV3-Large (51) | macro_f1 | -4.261 | [-6.603, -2.105] | [-6.828, -1.848] |
+| dhash_gt_6 | line | 1,355 | MobileNetV3-Large (51) | accuracy | -2.435 | [-3.838, -1.107] | [-3.986, -0.886] |
+| dhash_gt_6 | infill | 5,484 | ResNet18 (51) | macro_f1 | +2.233 | [+1.637, +2.844] | [+1.546, +2.902] |
+| dhash_gt_6 | infill | 5,484 | ResNet18 (51) | accuracy | +2.188 | [+1.586, +2.790] | [+1.513, +2.863] |
+| dhash_gt_6 | infill | 5,484 | MobileNetV3-Large (51) | macro_f1 | +0.837 | [+0.316, +1.384] | [+0.242, +1.455] |
+| dhash_gt_6 | infill | 5,484 | MobileNetV3-Large (51) | accuracy | +0.839 | [+0.328, +1.386] | [+0.255, +1.477] |
+| dhash_gt_6 | real_line | 206 | ResNet18 (51) | macro_f1 | +1.110 | [-1.652, +3.754] | [-2.032, +4.229] |
+| dhash_gt_6 | real_line | 206 | ResNet18 (51) | accuracy | +1.456 | [-0.971, +3.883] | [-1.456, +4.369] |
+| dhash_gt_6 | real_line | 206 | MobileNetV3-Large (51) | macro_f1 | -2.027 | [-5.602, +1.549] | [-6.314, +1.946] |
+| dhash_gt_6 | real_line | 206 | MobileNetV3-Large (51) | accuracy | -1.456 | [-4.369, +1.456] | [-4.854, +1.456] |
+| dhash_gt_6 | real_infill | 4,342 | ResNet18 (51) | macro_f1 | +2.431 | [+1.756, +3.096] | [+1.650, +3.184] |
+| dhash_gt_6 | real_infill | 4,342 | ResNet18 (51) | accuracy | +2.050 | [+1.451, +2.649] | [+1.405, +2.718] |
+| dhash_gt_6 | real_infill | 4,342 | MobileNetV3-Large (51) | macro_f1 | +0.621 | [+0.017, +1.194] | [-0.044, +1.272] |
+| dhash_gt_6 | real_infill | 4,342 | MobileNetV3-Large (51) | accuracy | +0.622 | [+0.046, +1.175] | [-0.023, +1.244] |
+| dhash_gt_6 | synthetic_line | 1,149 | ResNet18 (51) | macro_f1 | +0.693 | [-2.193, +3.764] | [-2.677, +4.148] |
+| dhash_gt_6 | synthetic_line | 1,149 | ResNet18 (51) | accuracy | +0.435 | [-0.870, +1.915] | [-1.218, +2.089] |
+| dhash_gt_6 | synthetic_line | 1,149 | MobileNetV3-Large (51) | macro_f1 | -5.608 | [-8.708, -2.593] | [-9.232, -2.430] |
+| dhash_gt_6 | synthetic_line | 1,149 | MobileNetV3-Large (51) | accuracy | -2.611 | [-4.091, -1.218] | [-4.265, -1.044] |
+| dhash_gt_6 | synthetic_infill | 1,142 | ResNet18 (51) | macro_f1 | +4.554 | [+1.715, +7.483] | [+1.439, +7.813] |
+| dhash_gt_6 | synthetic_infill | 1,142 | ResNet18 (51) | accuracy | +2.715 | [+1.051, +4.466] | [+0.875, +4.641] |
+| dhash_gt_6 | synthetic_infill | 1,142 | MobileNetV3-Large (51) | macro_f1 | +3.835 | [+0.992, +6.528] | [+0.570, +6.906] |
+| dhash_gt_6 | synthetic_infill | 1,142 | MobileNetV3-Large (51) | accuracy | +1.664 | [+0.000, +3.240] | [-0.175, +3.415] |
+
+[Paired results and primary precision intervals](results/statistics.json)

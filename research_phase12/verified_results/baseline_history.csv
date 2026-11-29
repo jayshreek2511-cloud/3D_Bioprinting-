@@ -1,0 +1,2 @@
+Model,Fit N,Test N,Accuracy %,Macro F1 %,Line F1,Infill F1,Context
+Original CNN,1536,480,73.33,73.48,—,—,Historical public subset. No per-image predictions or checkpoint linkage.

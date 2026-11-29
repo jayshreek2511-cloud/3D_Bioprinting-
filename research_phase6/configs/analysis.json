@@ -1,0 +1,14 @@
+{
+  "reference":"Phase 4 B06 pretrained ResNet18, 6000 official train fit images across real and official synthetic",
+  "reference_seed":42,
+  "ensemble_seeds":[42,43,44],
+  "evaluation":"Phase 5 frozen provisional 300 calibration and 600 evaluation, stratified by nominal class and pattern",
+  "selective_targets":[0.5,0.7,0.8,0.9,0.95],
+  "ece_bins":10,
+  "cost_ratio_defect_accept_to_good_flag":5,
+  "packet_seed":61139,
+  "geometry_shuffle_seed":4839,
+  "geometry_shuffle_replicates":100,
+  "official_test_used":false,
+  "training_runs":0
+}

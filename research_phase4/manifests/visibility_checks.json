@@ -1,0 +1,194 @@
+[
+  {
+    "image_id": "arc-fixed-2-f125-base",
+    "partition": "held_trajectory",
+    "trajectory": "arc",
+    "iou_vs_projected": 0.9520348837209303,
+    "visible_pixels": 1342,
+    "accepted": true
+  },
+  {
+    "image_id": "arc-fixed-3-f125-base",
+    "partition": "held_trajectory",
+    "trajectory": "arc",
+    "iou_vs_projected": 0.9581120943952802,
+    "visible_pixels": 1652,
+    "accepted": true
+  },
+  {
+    "image_id": "arc-fixed-4-f125-base",
+    "partition": "held_trajectory",
+    "trajectory": "arc",
+    "iou_vs_projected": 0.969327731092437,
+    "visible_pixels": 2344,
+    "accepted": true
+  },
+  {
+    "image_id": "arc-step-2-4-f095-base",
+    "partition": "held_trajectory",
+    "trajectory": "arc",
+    "iou_vs_projected": 0.9710685954269715,
+    "visible_pixels": 2098,
+    "accepted": true
+  },
+  {
+    "image_id": "arc-step-4-2-f095-base",
+    "partition": "held_trajectory",
+    "trajectory": "arc",
+    "iou_vs_projected": 0.9485238455715367,
+    "visible_pixels": 1278,
+    "accepted": true
+  },
+  {
+    "image_id": "parallel_tight-step-3-4-f158-base",
+    "partition": "held_appearance",
+    "trajectory": "parallel_tight",
+    "iou_vs_projected": 0.9824229313142239,
+    "visible_pixels": 3683,
+    "accepted": true
+  },
+  {
+    "image_id": "parallel_tight-fixed-2-f233-base",
+    "partition": "train",
+    "trajectory": "parallel_tight",
+    "iou_vs_projected": 0.9889705882352942,
+    "visible_pixels": 5401,
+    "accepted": true
+  },
+  {
+    "image_id": "parallel_tight-fixed-3-f233-base",
+    "partition": "train",
+    "trajectory": "parallel_tight",
+    "iou_vs_projected": 0.9872110181997049,
+    "visible_pixels": 6034,
+    "accepted": true
+  },
+  {
+    "image_id": "parallel_tight-fixed-4-f233-base",
+    "partition": "train",
+    "trajectory": "parallel_tight",
+    "iou_vs_projected": 0.980814408770556,
+    "visible_pixels": 7631,
+    "accepted": true
+  },
+  {
+    "image_id": "parallel_tight-step-2-4-f158-base",
+    "partition": "train",
+    "trajectory": "parallel_tight",
+    "iou_vs_projected": 0.989961617950989,
+    "visible_pixels": 3369,
+    "accepted": true
+  },
+  {
+    "image_id": "parallel_tight-step-4-2-f158-base",
+    "partition": "train",
+    "trajectory": "parallel_tight",
+    "iou_vs_projected": 0.9848108257387462,
+    "visible_pixels": 3603,
+    "accepted": true
+  },
+  {
+    "image_id": "parallel_tight-step-3-2-f158-base",
+    "partition": "held_appearance",
+    "trajectory": "parallel_tight",
+    "iou_vs_projected": 0.9928909952606635,
+    "visible_pixels": 2943,
+    "accepted": true
+  },
+  {
+    "image_id": "parallel_wide-fixed-2-f250-base",
+    "partition": "held_trajectory",
+    "trajectory": "parallel_wide",
+    "iou_vs_projected": 0.9649074329925393,
+    "visible_pixels": 3562,
+    "accepted": true
+  },
+  {
+    "image_id": "parallel_wide-fixed-3-f250-base",
+    "partition": "held_trajectory",
+    "trajectory": "parallel_wide",
+    "iou_vs_projected": 0.966745283018868,
+    "visible_pixels": 4110,
+    "accepted": true
+  },
+  {
+    "image_id": "parallel_wide-fixed-4-f250-base",
+    "partition": "held_trajectory",
+    "trajectory": "parallel_wide",
+    "iou_vs_projected": 0.9619576393172938,
+    "visible_pixels": 4830,
+    "accepted": true
+  },
+  {
+    "image_id": "parallel_wide-step-2-4-f168-base",
+    "partition": "held_trajectory",
+    "trajectory": "parallel_wide",
+    "iou_vs_projected": 0.9543656829936112,
+    "visible_pixels": 3214,
+    "accepted": true
+  },
+  {
+    "image_id": "parallel_wide-step-4-2-f168-base",
+    "partition": "held_trajectory",
+    "trajectory": "parallel_wide",
+    "iou_vs_projected": 0.9799635701275046,
+    "visible_pixels": 3245,
+    "accepted": true
+  },
+  {
+    "image_id": "straight-step-3-4-f087-base",
+    "partition": "held_appearance",
+    "trajectory": "straight",
+    "iou_vs_projected": 0.9700837654567211,
+    "visible_pixels": 2462,
+    "accepted": true
+  },
+  {
+    "image_id": "straight-fixed-2-f110-base",
+    "partition": "train",
+    "trajectory": "straight",
+    "iou_vs_projected": 0.950199203187251,
+    "visible_pixels": 1462,
+    "accepted": true
+  },
+  {
+    "image_id": "straight-fixed-3-f110-base",
+    "partition": "train",
+    "trajectory": "straight",
+    "iou_vs_projected": 0.9618037135278514,
+    "visible_pixels": 1840,
+    "accepted": true
+  },
+  {
+    "image_id": "straight-fixed-4-f110-base",
+    "partition": "train",
+    "trajectory": "straight",
+    "iou_vs_projected": 0.9740361919748229,
+    "visible_pixels": 2504,
+    "accepted": true
+  },
+  {
+    "image_id": "straight-step-2-4-f087-base",
+    "partition": "train",
+    "trajectory": "straight",
+    "iou_vs_projected": 0.9719438877755511,
+    "visible_pixels": 2451,
+    "accepted": true
+  },
+  {
+    "image_id": "straight-step-4-2-f087-base",
+    "partition": "train",
+    "trajectory": "straight",
+    "iou_vs_projected": 0.9590261282660333,
+    "visible_pixels": 1648,
+    "accepted": true
+  },
+  {
+    "image_id": "straight-step-3-2-f087-base",
+    "partition": "held_appearance",
+    "trajectory": "straight",
+    "iou_vs_projected": 0.9536507936507936,
+    "visible_pixels": 1530,
+    "accepted": true
+  }
+]

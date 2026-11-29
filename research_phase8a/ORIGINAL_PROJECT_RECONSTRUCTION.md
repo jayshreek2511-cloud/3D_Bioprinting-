@@ -1,0 +1,16 @@
+# Original project reconstruction
+
+The original objective was to classify an extrusion image as Good, Under or Over. The professor's suggestion to investigate Transformers comes from the project context supplied for Phase 8A. The pinned public project revision was cabce488df98933a730fd7e6f6dff35abace65a5. The available checkout contains the CNN script, README, images and saved result plots and predictions. The README describes a notebook, checkpoint directory and requirements file that are absent from this revision. The initial slide deck, original project notebook, raw epoch log, saved weights and training environment were unavailable in the local archives. The separate public aiPRINT attribution notebook illustrates CNN saliency methods. It does not document the original project training execution. [Pinned original project](https://github.com/I-DK-10/3D-BIOPRINTING--CNN/tree/cabce488df98933a730fd7e6f6dff35abace65a5)
+
+| Verified component | Archived implementation |
+| --- | --- |
+| Data | 2,400 images, 200 per domain × pattern × nominal class. Real and synthetic, line and infill, three classes. Archived sample hashes matched the official release. The sampling seed is unavailable. |
+| Inputs | RGB resized to 128 × 128 and divided by 255. |
+| Architecture | Three same-padded 3 × 3 Conv–ReLU blocks with 32, 64 and 128 channels, each followed by 2 × 2 max pooling. The final 128 × 16 × 16 map is flattened and passed through Dense128, dropout 0.5 and a three-way softmax. 4,288,067 parameters. |
+| Split | 1,920 outer train with a class-stratified 80:20 image-level subdivision into 1,536 fit and 384 validation. Outer test 480. No online augmentation in the checked script. |
+| Optimization | Adam 0.001, sparse categorical cross-entropy, batch 32, maximum 20 epochs and seed 42. Early stopping on validation loss with patience five and best weight restoration. LR halves after two plateau epochs to 1e-6. The checkpoint callback also uses validation loss. |
+| Available outcomes | Saved CSV has 352/480 correct, accuracy 73.33% and macro F1 0.7348. The figure shows 15 displayed epochs. Exact checkpoint epoch, optimizer state and image-to-prediction provenance remain unavailable. |
+
+The archived confusion matrix in Good, Under, Over order has rows [100, 10, 50], [25, 117, 18] and [25, 0, 135]. Good→Over occurred in 50/160 Good images. Defective→Good occurred in 50/320 defective images. Class recalls were 62.5%, 73.1% and 84.4%. The previously mentioned 70.44% has no corroborating execution artifact in this revision. These statements use saved records. Phase 8A did not rescore the original test images. [Archived script](https://github.com/I-DK-10/3D-BIOPRINTING--CNN/blob/cabce488df98933a730fd7e6f6dff35abace65a5/BASELINE%20CNN%28EXTRACTED%29.py)
+
+Phase 3 reimplemented the baseline shape in PyTorch under a separate balanced 6,000/1,200 official-train manifest and common development criteria. Phase 4 tested longer pretrained ResNet18 training and controlled heads. Phases 5–7 addressed the geometry specificity and reliability tradeoffs using additional frozen analytic cohorts. These differ in data, optimization and evaluation. The original mixed test score and Phase 4 or Phase 6 provisional real scores do not quantify a like-for-like performance gain.

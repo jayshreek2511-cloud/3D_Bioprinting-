@@ -1,0 +1,13 @@
+{
+  "catalogue": "84ece99bbd5b6169c5c51f1b9a0c652acbea837c5bf34c538ed2c11e6b999a10",
+  "nested": "f37c86de487ec2d3413205263a083c8f6377ae47cfa8ad9a2eb862b66f9a3db6",
+  "source_design": "8bfdb4ec4a9a9f15acfd025588f8644990d8290f0e553c17a135241148e37a67",
+  "roster": "c48507922edb5390fb58b65a85c76870b0fa94d3ba563227ab94edfdea0c3228",
+  "protocol": "94e319048894741630729b3c5069554f847a7b75258caf7907f9844e0413f110",
+  "phase8c_recipes": {
+    "R18": "b",
+    "Mobile": "b",
+    "Swin": "a"
+  },
+  "official_test_used": false
+}

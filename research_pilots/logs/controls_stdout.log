@@ -1,0 +1,30 @@
+00:01.922  blend            | Read blend: "<LOCAL_WORKSPACE>\research_pilots\simulation\working.blend"
+00:11.078  reports          | Fluid: Bake Data complete (6.65s)
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+00:12.016  reports          | Fluid: Bake Mesh complete (0.88s)
+00:13.437  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\controls_scale-2-f01-f96-r50.png'
+00:14.516  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\controls_scale-2-f40.png'
+00:15.609  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\controls_scale-2-f47.png'
+00:16.672  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\controls_scale-2-f48.png'
+00:17.734  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\controls_scale-2-f49.png'
+00:18.797  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\controls_scale-2-f52.png'
+00:19.891  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\controls_scale-2-f56.png'
+00:20.969  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\controls_scale-2-f64.png'
+00:22.078  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\controls_scale-2-f80.png'
+00:22.125  reports          | Fluid: Free Mesh complete (0.03s)
+00:22.234  reports          | Fluid: Free Data complete (0.06s)
+00:29.703  reports          | Fluid: Bake Data complete (7.38s)
+00:30.937  reports          | Fluid: Bake Mesh complete (1.17s)
+00:32.062  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\controls_scale-4-f01-f96-r50.png'
+00:33.062  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\controls_scale-4-f40.png'
+00:34.000  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\controls_scale-4-f47.png'
+00:34.953  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\controls_scale-4-f48.png'
+00:35.859  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\controls_scale-4-f49.png'
+00:36.750  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\controls_scale-4-f52.png'
+00:37.703  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\controls_scale-4-f56.png'
+00:38.547  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\controls_scale-4-f64.png'
+00:39.469  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\controls_scale-4-f80.png'
+00:39.516  reports          | Fluid: Free Mesh complete (0.03s)
+00:39.594  reports          | Fluid: Free Data complete (0.05s)
+
+Blender quit

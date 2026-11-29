@@ -1,0 +1,124 @@
+[
+  {
+    "image_id": "eevee_scale-3-f01-f96-r50",
+    "scene_id": "c4131871aae2df73",
+    "bake_id": "eevee_scale-3-f01-f96-r50",
+    "frame_id": 96,
+    "seed": 13939763,
+    "emitter_scale": 3.0,
+    "nominal_class": "good",
+    "output_image_path": "figures/renders/eevee_scale-3-f01-f96-r50.png",
+    "intervention": "geometry_scale",
+    "appearance_id": "original",
+    "camera_id": "original",
+    "camera_matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -7.302928447723389
+      ],
+      [
+        0.0,
+        -1.0,
+        8.742277657347586e-08,
+        -60.14335250854492
+      ],
+      [
+        0.0,
+        -8.742277657347586e-08,
+        -1.0,
+        -36.46452331542969
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "focal_length": 26.905590057373047,
+    "light_energy": 5.0,
+    "light_rotation": [
+      3.1201725006103516,
+      0.029458606615662575,
+      3.022144317626953
+    ],
+    "trajectory": "source scene constraints and animation",
+    "material_parameters": {
+      "Dots Stroke": [
+        {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Roughness": 0.5,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.001": [
+        {
+          "Base Color": [
+            0.46260547637939453,
+            0.0,
+            0.013527734205126762,
+            1.0
+          ],
+          "Roughness": 0.0,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.002": [
+        {
+          "Base Color": [
+            0.25854551792144775,
+            0.010598739609122276,
+            0.1034349724650383,
+            1.0
+          ],
+          "Roughness": 0.7455318570137024,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.003": [
+        {
+          "Base Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Roughness": 1.0,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.004": [
+        {
+          "Base Color": [
+            1.0,
+            0.18370167911052704,
+            0.007834280841052532,
+            1.0
+          ],
+          "Roughness": 0.5,
+          "Metallic": 0.0
+        }
+      ]
+    },
+    "seconds": 19.13306569999986,
+    "depth_available": true,
+    "mask_available": true,
+    "validation_status": "render saved; evaluated world mesh fingerprint recorded",
+    "geometry_sha256": "13d5d8abdac8f2d4226d07ec527b210af830f7b8b0ed1606463ec7079d7e6ad1",
+    "vertices": 496,
+    "faces": 988,
+    "geometry_id": "13d5d8abdac8f2d4",
+    "mask_path": "figures/buffers/eevee_scale-3-f01-f96-r50-mask.pgm",
+    "depth_path": "figures/buffers/eevee_scale-3-f01-f96-r50-depth.npy",
+    "mask_sha256": "adcf7255ee1135fe414f5156b954d554f5812b777ef17794cde0ffa2a11d6205",
+    "depth_sha256": "2f9391ffafd223753c14ad55aaa81dc8816b5c54a39db79550bc95ba709c3d2c",
+    "projected_material_pixels": 1047
+  }
+]

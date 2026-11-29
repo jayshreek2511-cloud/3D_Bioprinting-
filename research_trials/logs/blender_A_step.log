@@ -1,0 +1,196 @@
+00:02.187  blend            | Read blend: "<LOCAL_WORKSPACE>\research_trials\simulation\working.blend"
+00:09.734  reports          | Fluid: Bake Data complete (7.12s)
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+00:10.703  reports          | Fluid: Bake Mesh complete (0.90s)
+00:11.172  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-48-f044-base.png'
+00:11.328  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-48-f044-color.png'
+00:11.453  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-48-f044-light.png'
+00:11.641  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-48-f049-base.png'
+00:11.797  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-48-f049-color.png'
+00:11.937  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-48-f049-light.png'
+00:12.109  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-48-f056-base.png'
+00:12.250  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-48-f056-color.png'
+00:12.484  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-48-f056-light.png'
+00:12.672  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-48-f072-base.png'
+00:12.812  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-48-f072-color.png'
+00:12.969  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-48-f072-light.png'
+00:13.000  reports          | Fluid: Free Mesh complete (0.03s)
+00:13.125  reports          | Fluid: Free Data complete (0.06s)
+00:19.953  reports          | Fluid: Bake Data complete (6.71s)
+00:20.937  reports          | Fluid: Bake Mesh complete (0.92s)
+00:21.203  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-48-f044-base.png'
+00:21.344  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-48-f044-color.png'
+00:21.484  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-48-f044-light.png'
+00:21.656  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-48-f049-base.png'
+00:21.797  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-48-f049-color.png'
+00:21.922  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-48-f049-light.png'
+00:22.078  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-48-f056-base.png'
+00:22.219  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-48-f056-color.png'
+00:22.344  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-48-f056-light.png'
+00:22.500  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-48-f072-base.png'
+00:22.641  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-48-f072-color.png'
+00:22.781  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-48-f072-light.png'
+00:22.812  reports          | Fluid: Free Mesh complete (0.03s)
+00:22.922  reports          | Fluid: Free Data complete (0.05s)
+00:28.141  reports          | Fluid: Bake Data complete (5.12s)
+00:28.953  reports          | Fluid: Bake Mesh complete (0.74s)
+00:29.156  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-48-f044-base.png'
+00:29.266  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-48-f044-color.png'
+00:29.375  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-48-f044-light.png'
+00:29.531  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-48-f049-base.png'
+00:29.641  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-48-f049-color.png'
+00:29.766  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-48-f049-light.png'
+00:29.906  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-48-f056-base.png'
+00:30.000  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-48-f056-color.png'
+00:30.125  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-48-f056-light.png'
+00:30.281  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-48-f072-base.png'
+00:30.437  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-48-f072-color.png'
+00:30.578  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-48-f072-light.png'
+00:30.672  reports          | Fluid: Free Mesh complete (0.10s)
+00:31.016  reports          | Fluid: Free Data complete (0.28s)
+00:37.516  reports          | Fluid: Bake Data complete (6.36s)
+00:38.906  reports          | Fluid: Bake Mesh complete (1.31s)
+00:39.203  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-48-f044-base.png'
+00:39.406  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-48-f044-color.png'
+00:39.594  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-48-f044-light.png'
+00:39.844  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-48-f049-base.png'
+00:40.047  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-48-f049-color.png'
+00:40.219  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-48-f049-light.png'
+00:40.453  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-48-f056-base.png'
+00:40.672  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-48-f056-color.png'
+00:40.906  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-48-f056-light.png'
+00:41.156  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-48-f072-base.png'
+00:41.312  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-48-f072-color.png'
+00:41.453  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-48-f072-light.png'
+00:41.484  reports          | Fluid: Free Mesh complete (0.03s)
+00:41.594  reports          | Fluid: Free Data complete (0.04s)
+01:03.016  reports          | Fluid: Bake Data complete (21.32s)
+01:08.547  reports          | Fluid: Bake Mesh complete (5.46s)
+01:09.000  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-160-f156-base.png'
+01:09.266  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-160-f156-color.png'
+01:09.484  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-160-f156-light.png'
+01:09.766  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-160-f161-base.png'
+01:10.016  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-160-f161-color.png'
+01:10.187  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-160-f161-light.png'
+01:10.453  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-160-f168-base.png'
+01:10.703  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-160-f168-color.png'
+01:10.937  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-160-f168-light.png'
+01:11.219  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-160-f184-base.png'
+01:11.406  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-160-f184-color.png'
+01:11.625  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-160-f184-light.png'
+01:11.703  reports          | Fluid: Free Mesh complete (0.07s)
+01:11.891  reports          | Fluid: Free Data complete (0.11s)
+01:36.031  reports          | Fluid: Bake Data complete (24.00s)
+01:40.047  reports          | Fluid: Bake Mesh complete (3.94s)
+01:40.406  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-160-f156-base.png'
+01:40.578  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-160-f156-color.png'
+01:40.750  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-160-f156-light.png'
+01:40.984  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-160-f161-base.png'
+01:41.141  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-160-f161-color.png'
+01:41.312  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-160-f161-light.png'
+01:41.500  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-160-f168-base.png'
+01:41.656  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-160-f168-color.png'
+01:41.828  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-160-f168-light.png'
+01:42.047  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-160-f184-base.png'
+01:42.203  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-160-f184-color.png'
+01:42.375  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-160-f184-light.png'
+01:42.453  reports          | Fluid: Free Mesh complete (0.06s)
+01:42.672  reports          | Fluid: Free Data complete (0.14s)
+02:02.672  reports          | Fluid: Bake Data complete (19.83s)
+02:06.422  reports          | Fluid: Bake Mesh complete (3.68s)
+02:06.781  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-160-f156-base.png'
+02:06.953  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-160-f156-color.png'
+02:07.203  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-160-f156-light.png'
+02:07.437  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-160-f161-base.png'
+02:07.609  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-160-f161-color.png'
+02:07.828  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-160-f161-light.png'
+02:08.078  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-160-f168-base.png'
+02:08.312  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-160-f168-color.png'
+02:08.547  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-160-f168-light.png'
+02:08.750  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-160-f184-base.png'
+02:08.953  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-160-f184-color.png'
+02:09.141  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-160-f184-light.png'
+02:09.203  reports          | Fluid: Free Mesh complete (0.06s)
+02:09.391  reports          | Fluid: Free Data complete (0.11s)
+02:29.219  reports          | Fluid: Bake Data complete (19.70s)
+02:33.500  reports          | Fluid: Bake Mesh complete (4.21s)
+02:33.875  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-160-f156-base.png'
+02:34.047  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-160-f156-color.png'
+02:34.234  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-160-f156-light.png'
+02:34.469  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-160-f161-base.png'
+02:34.641  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-160-f161-color.png'
+02:34.828  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-160-f161-light.png'
+02:35.062  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-160-f168-base.png'
+02:35.234  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-160-f168-color.png'
+02:35.469  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-160-f168-light.png'
+02:35.703  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-160-f184-base.png'
+02:35.891  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-160-f184-color.png'
+02:36.062  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-160-f184-light.png'
+02:36.141  reports          | Fluid: Free Mesh complete (0.07s)
+02:36.344  reports          | Fluid: Free Data complete (0.13s)
+03:09.906  reports          | Fluid: Bake Data complete (33.43s)
+03:18.391  reports          | Fluid: Bake Mesh complete (8.41s)
+03:18.844  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-334-f330-base.png'
+03:19.047  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-334-f330-color.png'
+03:19.281  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-334-f330-light.png'
+03:19.594  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-334-f335-base.png'
+03:19.781  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-334-f335-color.png'
+03:20.000  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-334-f335-light.png'
+03:20.297  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-334-f342-base.png'
+03:20.531  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-334-f342-color.png'
+03:20.750  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-334-f342-light.png'
+03:21.000  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-334-f358-base.png'
+03:21.203  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-334-f358-color.png'
+03:21.406  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-4-at-334-f358-light.png'
+03:21.531  reports          | Fluid: Free Mesh complete (0.11s)
+03:21.812  reports          | Fluid: Free Data complete (0.21s)
+04:07.453  reports          | Fluid: Bake Data complete (45.48s)
+04:20.562  reports          | Fluid: Bake Mesh complete (13.02s)
+04:21.172  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-334-f330-base.png'
+04:21.406  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-334-f330-color.png'
+04:21.687  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-334-f330-light.png'
+04:22.094  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-334-f335-base.png'
+04:22.312  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-334-f335-color.png'
+04:22.641  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-334-f335-light.png'
+04:23.031  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-334-f342-base.png'
+04:23.359  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-334-f342-color.png'
+04:23.734  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-334-f342-light.png'
+04:24.156  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-334-f358-base.png'
+04:24.453  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-334-f358-color.png'
+04:24.687  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-4-2-at-334-f358-light.png'
+04:24.828  reports          | Fluid: Free Mesh complete (0.12s)
+04:25.141  reports          | Fluid: Free Data complete (0.24s)
+05:08.016  reports          | Fluid: Bake Data complete (42.72s)
+05:14.984  reports          | Fluid: Bake Mesh complete (6.89s)
+05:15.500  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-334-f330-base.png'
+05:15.719  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-334-f330-color.png'
+05:15.906  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-334-f330-light.png'
+05:16.187  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-334-f335-base.png'
+05:16.391  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-334-f335-color.png'
+05:16.594  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-334-f335-light.png'
+05:16.828  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-334-f342-base.png'
+05:17.047  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-334-f342-color.png'
+05:17.219  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-334-f342-light.png'
+05:17.469  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-334-f358-base.png'
+05:17.656  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-334-f358-color.png'
+05:17.844  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-2-3-at-334-f358-light.png'
+05:17.984  reports          | Fluid: Free Mesh complete (0.12s)
+05:18.312  reports          | Fluid: Free Data complete (0.24s)
+05:55.500  reports          | Fluid: Bake Data complete (37.02s)
+06:06.609  reports          | Fluid: Bake Mesh complete (11.02s)
+06:07.109  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-334-f330-base.png'
+06:07.312  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-334-f330-color.png'
+06:07.609  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-334-f330-light.png'
+06:08.062  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-334-f335-base.png'
+06:08.375  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-334-f335-color.png'
+06:08.672  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-334-f335-light.png'
+06:09.078  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-334-f342-base.png'
+06:09.422  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-334-f342-color.png'
+06:09.656  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-334-f342-light.png'
+06:10.031  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-334-f358-base.png'
+06:10.344  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-334-f358-color.png'
+06:10.578  render           | Saved: '<LOCAL_WORKSPACE>\research_trials\simulation\synthetic\A-step-3-4-at-334-f358-light.png'
+06:10.719  reports          | Fluid: Free Mesh complete (0.11s)
+06:11.016  reports          | Fluid: Free Data complete (0.23s)
+
+Blender quit

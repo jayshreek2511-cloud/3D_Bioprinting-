@@ -1,0 +1,29 @@
+Extracted or verified 25,600 files
+Extracted or verified 51,200 files
+Extracted or verified 76,800 files
+Extracted or verified 102,400 files
+Extracted or verified 128,000 files
+Extracted or verified 153,600 files
+Extracted or verified 179,200 files
+Extracted or verified 204,800 files
+Extracted or verified 230,400 files
+Extracted or verified 256,000 files
+Extracted or verified 281,600 files
+Extracted or verified 307,200 files
+Extracted or verified 332,800 files
+Extracted or verified 358,400 files
+Extracted or verified 384,000 files
+Extracted or verified 409,600 files
+Extracted or verified 435,200 files
+Extracted or verified 460,800 files
+Extracted or verified 486,400 files
+Extracted or verified 512,000 files
+Extracted or verified 537,600 files
+Extracted or verified 563,200 files
+Extracted or verified 588,800 files
+{
+  "explicit_directories": 38,
+  "reused": 106475,
+  "written": 504222,
+  "total_files": 610697
+}

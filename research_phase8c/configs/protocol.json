@@ -1,0 +1,15 @@
+{
+ "models":["R18","M02","Mobile","DeiT","Swin"],
+ "seeds":[51,52,53],
+ "subset":82001,
+ "budgets":[500,1000,2000,4000],
+ "eff_subsets":[82001,82002,82003],
+ "eff_seeds":[51,52],
+ "trial_seed":51,
+ "schedules":{"a":{"lr":0.0001,"wd":0.01},"b":{"lr":0.0003,"wd":0.03}},
+ "batch":64,
+ "horizons":[360,720,1440],
+ "extended_gate":{"minimum_gain":0.01,"positive_seeds":2,"max_steps":2880,"patience_checks":2},
+ "evaluation_is_previously_exposed":true,
+ "official_test":false
+}

@@ -1,0 +1,11 @@
+# Provisional evaluation protocol
+
+The official test folder is reserved. The experiment selected only previously verified, readable entries from the official train folder. All members of the 232 exact file/pixel groups were excluded from eligibility (473 release images across both folders). The frozen 7,200-image manifest uses seed 13939763 and has 500 fit and 100 development examples in each of the 12 domain × pattern × class strata. SHA-256 file and decoded-pixel hashes are unique across the selected images. These partitions are image-level provisional development because no real printing-run IDs are available.
+
+An indexed four-band, Hamming radius ≤3 dHash screen marks 313 of 1,200 development images that have a near training candidate. Every official-domain result includes a fixed-checkpoint analysis with those 313 removed. The remaining 887 images are a sensitivity subset with changed class and domain composition. The unfiltered metric was used for development checkpoint selection. The sensitivity calculation reports candidate removal, with no inference of provenance or independent testing.
+
+The synthetic split keeps all frames and styles from a bake together. Configurations A/B train and C is held development. Blender uses the same authored CAD path in all three, with different numerical FLIP settings. Exact decoded RGB and liquid mesh hashes across partitions are checked before learning. Held appearance is a separate palette available only on C. This evaluates an appearance change jointly with a held numerical configuration. The within-C appearance-pair distance controls the latter for paired representation comparison.
+
+Synthetic-only methods use the official real development subgroup (600 images) for a strictly descriptive transfer check, with checkpoint selection on C base renders. Repeated model comparisons may still inform future design. No real-domain result should be interpreted as independent-run generalization.
+
+The prior author-request draft was reviewed and copied locally. It remains unsent. Request verified printing-run and crop-parent mappings and collect a separately locked real cohort if those remain missing. The human annotation packet is unchanged. Genuine independent reviews are required for center/width/visibility error and inter-reviewer repeatability.

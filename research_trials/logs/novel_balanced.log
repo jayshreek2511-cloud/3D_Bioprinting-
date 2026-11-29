@@ -1,0 +1,26 @@
+base_balanced 42 0.432 0.28
+ordinary_aug_balanced 42 0.441 0.285
+controlled_balanced 42 0.315 0.294
+pair_consistency_balanced 42 0.364 0.176
+base_balanced 43 0.531 0.275
+ordinary_aug_balanced 43 0.503 0.259
+controlled_balanced 43 0.491 0.276
+pair_consistency_balanced 43 0.353 0.267
+base_balanced 44 0.486 0.352
+ordinary_aug_balanced 44 0.48 0.297
+controlled_balanced 44 0.431 0.292
+pair_consistency_balanced 44 0.449 0.164
+base 0.355 0.232 0.275 0.340 0.294 1.220 0.048 7.760
+base_balanced 0.483 0.154 0.303 0.436 0.330 1.045 0.043 9.051
+conditioned 0.469 0.142 0.297 0.364 0.294 1.048 0.048 6.935
+controlled 0.206 0.206 0.167 0.000 0.000 2.683 0.120 8.289
+controlled_balanced 0.412 0.179 0.288 0.206 0.210 1.585 0.063 7.685
+mask 0.442 0.145 0.292 0.237 0.291 0.985 0.044 10.293
+ordinal 0.426 0.142 0.282 0.138 0.058 1.171 0.049 5.906
+ordinary_aug 0.396 0.142 0.270 0.485 0.321 1.202 0.053 6.985
+ordinary_aug_balanced 0.475 0.142 0.280 0.442 0.410 1.071 0.052 8.307
+pair_consistency 0.206 0.206 0.167 0.000 0.000 2.687 0.121 7.107
+pair_consistency_balanced 0.389 0.252 0.202 0.000 0.094 2.152 0.088 5.818
+pattern_geometry 0.321 0.142 0.274 0.252 0.102 1.146 0.052 6.853
+specialists 0.402 0.209 0.329 0.448 0.199 0.693 0.045 6.744
+width 0.399 0.142 0.276 0.417 0.155 0.916 0.044 6.569

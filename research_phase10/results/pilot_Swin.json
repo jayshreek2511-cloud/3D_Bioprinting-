@@ -1,0 +1,7 @@
+{
+  "model": "Swin",
+  "steps": 180,
+  "total_seconds": 15.634461300000112,
+  "seconds_per_step": 0.08685811833333396,
+  "estimated_hours_if_all_as_slow": 1.0874636415333412
+}

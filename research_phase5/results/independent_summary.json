@@ -1,0 +1,19 @@
+{
+  "images": 321,
+  "geometry": 107,
+  "bakes": 19,
+  "path_families": [
+    "arc",
+    "parallel_tight",
+    "parallel_wide",
+    "straight"
+  ],
+  "styles": {
+    "base": 107,
+    "held_palette": 107,
+    "zoom": 107
+  },
+  "bake_seconds": 350.14909669998815,
+  "visibility_checked": 19,
+  "visibility_accepted": 19
+}

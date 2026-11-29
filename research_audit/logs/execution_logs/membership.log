@@ -1,0 +1,8 @@
+{
+  "baseline_images": 2400,
+  "identical_paths": 2400,
+  "identical_path_and_bytes": 2400,
+  "identical_path_and_pixels": 2400,
+  "baseline_files_found_by_hash": 2400,
+  "baseline_hashes_in_both_release_folders": 0
+}

@@ -1,0 +1,6 @@
+Study,Data and task,Architecture,Evaluation,Relevance and limits
+Kelly et al.,Released real/rendered imagery and live extrusion,CNNs including Xception,Outer image holdout and live feedback,Source dataset and physical-control precedent. This paper evaluates released labels.
+Zhang et al.,Cross-material extrusion monitoring,Transformer,Cross-material setting described in the abstract,Transformer precedent. Detailed methods are outside verified access.
+Bu et al.,Hydrogel extrusion video and correction,Multitask PRISMNet,Closed-loop correction described in the abstract,Uncertainty-aware physical correction. Different endpoint.
+Ratul et al.,Tiny ImageNet and CIFAR-100 edge classification,CNN and Swin cascade,Accuracy and latency benchmarks,Direct adaptive architecture precedent. Workloads differ.
+Prioglio et al.,Extrusion thermal imaging,Thermal monitoring,In-line sensing described in the abstract,Recent monitoring modality. Different sensor and task.

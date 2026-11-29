@@ -1,0 +1,11 @@
+frame_id,emitter_scale,nominal_class,projected_material_pixels,width_median_mask_px,width_sd_mask_px,components,largest_component_share
+40,2.0,under,382,,,1,1.0
+46,2.0,under,502,,,1,1.0
+47,2.0,under,514,,,1,1.0
+48,4.0,over,743,,,1,1.0
+49,4.0,over,764,,,1,1.0
+52,4.0,over,879,13.0,2.1581465130713635,1,1.0
+56,4.0,over,988,13.0,0.7352841097951202,1,1.0
+64,4.0,over,1181,16.0,2.551547956716732,1,1.0
+80,4.0,over,1408,23.0,0.0,1,1.0
+96,4.0,over,1426,23.0,0.0,1,1.0

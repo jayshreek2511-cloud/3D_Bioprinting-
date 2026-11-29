@@ -1,0 +1,4 @@
+<LOCAL_WORKSPACE>\research_pilots\scripts\blender_pilot.py:132: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  bsdf = [node for node in material.node_tree.nodes if node.type == "BSDF_PRINCIPLED"] if material.use_nodes else []
+<LOCAL_WORKSPACE>\research_pilots\scripts\blender_pilot.py:243: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if gel and gel.use_nodes:

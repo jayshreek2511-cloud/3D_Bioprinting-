@@ -1,0 +1,10 @@
+{"bake": "p5-parallel_tight-fixed-2", "seconds": 25.33929939999871, "results": [["FINISHED"], ["FINISHED"]], "path_length": 194.0, "end": 256, "points": [[-29, -10, 0], [29, -10, 0], [29, 0, 0], [-29, 0, 0], [-29, 10, 0], [29, 10, 0]]}
+{"bake": "p5-parallel_tight-fixed-2", "frame": 240, "status": "cryptomatte", "path": "simulation/buffers/p5-parallel_tight-fixed-2-f240.exr", "image_id": "p5-parallel_tight-fixed-2-f240-base"}
+{"bake": "p5-parallel_tight-fixed-3", "seconds": 26.131145399998786, "results": [["FINISHED"], ["FINISHED"]], "path_length": 194.0, "end": 256, "points": [[-29, -10, 0], [29, -10, 0], [29, 0, 0], [-29, 0, 0], [-29, 10, 0], [29, 10, 0]]}
+{"bake": "p5-parallel_tight-fixed-3", "frame": 240, "status": "cryptomatte", "path": "simulation/buffers/p5-parallel_tight-fixed-3-f240.exr", "image_id": "p5-parallel_tight-fixed-3-f240-base"}
+{"bake": "p5-parallel_tight-fixed-4", "seconds": 24.64726420000079, "results": [["FINISHED"], ["FINISHED"]], "path_length": 194.0, "end": 256, "points": [[-29, -10, 0], [29, -10, 0], [29, 0, 0], [-29, 0, 0], [-29, 10, 0], [29, 10, 0]]}
+{"bake": "p5-parallel_tight-fixed-4", "frame": 240, "status": "cryptomatte", "path": "simulation/buffers/p5-parallel_tight-fixed-4-f240.exr", "image_id": "p5-parallel_tight-fixed-4-f240-base"}
+{"bake": "p5-parallel_tight-step-2-4", "seconds": 21.729739999998856, "results": [["FINISHED"], ["FINISHED"]], "path_length": 194.0, "end": 256, "points": [[-29, -10, 0], [29, -10, 0], [29, 0, 0], [-29, 0, 0], [-29, 10, 0], [29, 10, 0]]}
+{"bake": "p5-parallel_tight-step-2-4", "frame": 163, "status": "cryptomatte", "path": "simulation/buffers/p5-parallel_tight-step-2-4-f163.exr", "image_id": "p5-parallel_tight-step-2-4-f163-base"}
+{"bake": "p5-parallel_tight-step-4-2", "seconds": 23.627832899997884, "results": [["FINISHED"], ["FINISHED"]], "path_length": 194.0, "end": 256, "points": [[-29, -10, 0], [29, -10, 0], [29, 0, 0], [-29, 0, 0], [-29, 10, 0], [29, 10, 0]]}
+{"bake": "p5-parallel_tight-step-4-2", "frame": 163, "status": "cryptomatte", "path": "simulation/buffers/p5-parallel_tight-step-4-2-f163.exr", "image_id": "p5-parallel_tight-step-4-2-f163-base"}

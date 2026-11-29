@@ -1,0 +1,44 @@
+{
+  "images": 340,
+  "bakes": 24,
+  "states": 132,
+  "geometry": 130,
+  "render_counts": {
+    "held_trajectory": 168,
+    "held_appearance": 60,
+    "train": 112
+  },
+  "unique_states": {
+    "held_trajectory": 56,
+    "held_appearance": 20,
+    "train": 56
+  },
+  "trajectory_states": {
+    "arc": 28,
+    "parallel_tight": 38,
+    "parallel_wide": 28,
+    "straight": 38
+  },
+  "held_class_counts": {
+    "held_trajectory/under": 22,
+    "held_trajectory/good": 12,
+    "held_trajectory/over": 22,
+    "held_appearance/good": 4,
+    "held_appearance/over": 8,
+    "train/under": 22,
+    "train/good": 12,
+    "train/over": 22,
+    "held_appearance/under": 8
+  },
+  "exclusions": {},
+  "overlap_excluded_states": 0,
+  "blast_seconds": 557.1673813999969,
+  "failure_counts": {},
+  "visible_targets": {
+    "held_trajectory": 10,
+    "held_appearance": 4,
+    "train": 10
+  },
+  "bbox_umax": 0.00024259090423583984,
+  "bbox_vmax": 0.00035369396209716797
+}

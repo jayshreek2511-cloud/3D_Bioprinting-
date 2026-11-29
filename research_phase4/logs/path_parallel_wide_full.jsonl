@@ -1,0 +1,10 @@
+{"bake": "parallel_wide-fixed-2", "seconds": 27.80812379999952, "results": [["FINISHED"], ["FINISHED"]], "path_length": 202.0, "end": 266, "points": [[14, -29, 0], [14, 29, 0], [0, 29, 0], [0, -29, 0], [-14, -29, 0], [-14, 29, 0]]}
+{"bake": "parallel_wide-fixed-2", "frame": 250, "status": "cryptomatte", "path": "simulation/buffers/parallel_wide-fixed-2-f250.exr", "image_id": "parallel_wide-fixed-2-f250-base"}
+{"bake": "parallel_wide-fixed-3", "seconds": 28.971923400000378, "results": [["FINISHED"], ["FINISHED"]], "path_length": 202.0, "end": 266, "points": [[14, -29, 0], [14, 29, 0], [0, 29, 0], [0, -29, 0], [-14, -29, 0], [-14, 29, 0]]}
+{"bake": "parallel_wide-fixed-3", "frame": 250, "status": "cryptomatte", "path": "simulation/buffers/parallel_wide-fixed-3-f250.exr", "image_id": "parallel_wide-fixed-3-f250-base"}
+{"bake": "parallel_wide-fixed-4", "seconds": 28.56151780000073, "results": [["FINISHED"], ["FINISHED"]], "path_length": 202.0, "end": 266, "points": [[14, -29, 0], [14, 29, 0], [0, 29, 0], [0, -29, 0], [-14, -29, 0], [-14, 29, 0]]}
+{"bake": "parallel_wide-fixed-4", "frame": 250, "status": "cryptomatte", "path": "simulation/buffers/parallel_wide-fixed-4-f250.exr", "image_id": "parallel_wide-fixed-4-f250-base"}
+{"bake": "parallel_wide-step-2-4", "seconds": 24.93866060000073, "results": [["FINISHED"], ["FINISHED"]], "path_length": 202.0, "end": 266, "points": [[14, -29, 0], [14, 29, 0], [0, 29, 0], [0, -29, 0], [-14, -29, 0], [-14, 29, 0]]}
+{"bake": "parallel_wide-step-2-4", "frame": 168, "status": "cryptomatte", "path": "simulation/buffers/parallel_wide-step-2-4-f168.exr", "image_id": "parallel_wide-step-2-4-f168-base"}
+{"bake": "parallel_wide-step-4-2", "seconds": 29.87250700000004, "results": [["FINISHED"], ["FINISHED"]], "path_length": 202.0, "end": 266, "points": [[14, -29, 0], [14, 29, 0], [0, 29, 0], [0, -29, 0], [-14, -29, 0], [-14, 29, 0]]}
+{"bake": "parallel_wide-step-4-2", "frame": 168, "status": "cryptomatte", "path": "simulation/buffers/parallel_wide-step-4-2-f168.exr", "image_id": "parallel_wide-step-4-2-f168-base"}

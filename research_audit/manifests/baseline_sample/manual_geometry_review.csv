@@ -1,0 +1,15 @@
+image_id_prefix,domain,pattern,class,visual_center_visible,algorithm_center_agreement,apparent_boundary,notes
+38adb0d317,real,infill,good,yes,no,no candidate,Dark aperture visible despite infill color and overlap.
+378e661366,real,infill,over,yes,no,no candidate,Horizontal material edge partly masks the outer ring.
+993f2e21db,real,infill,under,yes,yes,inner-like,Color boundary passes through nozzle and surround.
+a7841d5314,real,line,good,yes,yes,ring-like,Selected ring excludes part of the blurred surrounding nozzle.
+9bbacb6a75,real,line,over,yes,yes,ring-like,Gloss and colored filament complicate the physical edge.
+e9310c9a13,real,line,under,yes,yes,outer-like,Mask also captures the colored ring and not just deposited material.
+af922973ff,synthetic,infill,good,yes,yes,outer-like,Outline near the outer visible ring.
+fd184a612b,synthetic,infill,over,yes,yes,outer-like,Outline near the outer visible ring.
+9611454ea4,synthetic,infill,under,yes,yes,outer-like,Center aligns even though material crosses the ring.
+bdedd61407,synthetic,line,good,yes,yes,inner-like,Selected the inner dark boundary.
+b16e7def08,synthetic,line,over,yes,yes,outer-like,Outline near the outer visible ring.
+1a59b18eab,synthetic,line,under,yes,yes,outer-like,Outline near the outer visible ring.
+
+

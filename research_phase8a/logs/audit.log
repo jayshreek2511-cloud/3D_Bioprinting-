@@ -1,0 +1,7 @@
+<LOCAL_WORKSPACE>\research_trials\checkpoints\dinov2_source\dinov2\layers\swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+<LOCAL_WORKSPACE>\research_trials\checkpoints\dinov2_source\dinov2\layers\attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+<LOCAL_WORKSPACE>\research_trials\checkpoints\dinov2_source\dinov2\layers\block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+DINO encoder 22,056,576, CNN hybrid 113,715. Shape checks and compatible inference complete.

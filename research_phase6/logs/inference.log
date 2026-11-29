@@ -1,0 +1,4 @@
+Seed 42, checkpoint epoch 12, 1221 new logits, archive parity 1200/1200
+Seed 43, checkpoint epoch 2, 1221 new logits, archive parity 1200/1200
+Seed 44, checkpoint epoch 14, 1221 new logits, archive parity 1200/1200
+Inference only, cuda, 1.53 seconds

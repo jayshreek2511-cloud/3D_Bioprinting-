@@ -1,0 +1,61 @@
+{
+  "weights": {
+    "R18": {
+      "status": "verified",
+      "sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+      "path": "research_trials/checkpoints/resnet18-f37072fd.pth",
+      "parameters": 11178051,
+      "url": "https://download.pytorch.org/models/resnet18-f37072fd.pth"
+    },
+    "M02": {
+      "status": "verified",
+      "sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+      "path": "research_trials/checkpoints/resnet18-f37072fd.pth",
+      "parameters": 2950595,
+      "url": "https://download.pytorch.org/models/resnet18-f37072fd.pth"
+    },
+    "Mobile": {
+      "status": "verified",
+      "sha256": "8738ca797c879b547d18bbd15da5736ff2557b2036a9af72225393ca61759a04",
+      "path": "research_phase8c/weights/mobile.pth",
+      "parameters": 4205875,
+      "url": "https://download.pytorch.org/models/mobilenet_v3_large-8738ca79.pth"
+    },
+    "DeiT": {
+      "status": "verified",
+      "sha256": "a1311bcf4f24e3c95adaa75535db67bc4412d95535b98f7c1dfd1164dda41c97",
+      "path": "research_phase8c/weights/deit.pth",
+      "parameters": 5524995,
+      "url": "https://dl.fbaipublicfiles.com/deit/deit_tiny_patch16_224-a1311bcf.pth"
+    },
+    "Swin": {
+      "status": "verified",
+      "sha256": "704ceda373461b0a224fcdddd75cd2a5e9f8064512ed47adbddef7f343fd147b",
+      "path": "research_phase8c/weights/swin.pth",
+      "parameters": 27521661,
+      "url": "https://download.pytorch.org/models/swin_t-704ceda3.pth"
+    }
+  },
+  "roster": "c48507922edb5390fb58b65a85c76870b0fa94d3ba563227ab94edfdea0c3228",
+  "phase8b_reports": {
+    "ATTENTION_SPECIFICITY_RESULTS.md": "7effc675d58ae40725a70f1b8a954a49dfdbebcf4fba8a76ee9a50377893b195",
+    "COMPUTATIONAL_COST.md": "173bdac60d1aec9c4351bd2a12eda066aa638950219e9f719cd123b24add907d",
+    "DATA_EFFICIENCY_RESULTS.md": "caddee59e45f85a344421cabc63844b71cb35dbfb693a2cdab7cb141cd740830",
+    "EXECUTIVE_SUMMARY_FOR_CHATGPT.md": "e9963e6ab7374ff079501835f1deb161a07c1cfbc923bb2037b878922f9e0480",
+    "FROZEN_EXPERIMENT_PROTOCOL.md": "869d041d1050b47bc0547883b5d7bb9b311ca6466b92554cde8859181dcd6ce8",
+    "LEAKAGE_SENSITIVITY.md": "a989f723701a73a5c7d86dd341355851f4248b500f8eb040bd8a8f4c0d71e82d",
+    "MASTER_PHASE8B_REPORT.md": "d01a0101c35da13cdd37dcfb3e09b2323f4f9f4ac7ee06cc23a00d498b9df134",
+    "METHODOLOGY_DECISION.md": "25068d2dab903e75d6ab6a9777b96bc614346ec6629faf560d614b2fe8ac7e54",
+    "MODEL_IMPLEMENTATION_AUDIT.md": "9d4d17e36dd37640d8e154df8d08a108f1be858cf68f9a14a975f9891a3f1ead",
+    "MULTISCALE_DECISION.md": "b90b5ac1061428c1a455dcabe489f6b6176b3777ccd48f3879a319ec6a78a0f6",
+    "PATTERN_SPECIFIC_RESULTS.md": "3dc6844262285d9c0c7f58500170fb3425d713350875f9972a70a7025ce88ffc",
+    "PHASE8B_PROGRESS.md": "8dd1fc7ef492a0232cefd544ee2a4804590f8f2ae74b69ee9d9e57c505e83e8f",
+    "RELIABILITY_RESULTS.md": "08139f4278fe04a26071764e3ab9732fa1e59a9f5b77bcf2ede77d30a3b2e8e7",
+    "RESEARCH_SIGNIFICANCE.md": "565ac3a5ad93894855331ef61129fbd0b8e71f3b4e3e406af8e51eb7883d2d1c",
+    "SIMULATION_ROBUSTNESS.md": "cd7caae25f9a3013b5941e5bae4492efc14482ce758bc1c24c6f1e05748e2188",
+    "SPATIAL_RESOLUTION_RESULTS.md": "4031aa4bf7460e84e452637f804e47747d22eef8a7d4bcba55102b07819ea0a7"
+  },
+  "protocol": "b810e0e8e25795bab9614cf4fa088dd9fdc98c83ea120c6ee72d47f2f6ced18b",
+  "config": "46582cb84b4c69dda939d3003b51656ea2254e360b2634c6582559ebc280bfeb",
+  "official_test": false
+}

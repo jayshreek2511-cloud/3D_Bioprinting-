@@ -1,0 +1,9 @@
+# Independent real acquisition protocol
+
+Both 48-image reviewer files remain blank at the last check. Prepare two blinded reviewer copies using the existing packet, with labels, model output and reviewer identity concealed. Record independent visibility, center, permitted width stations and confidence. Report paired center error and disagreement by source and pattern before comparing algorithmic and manual points.
+
+The author request is ready for review and remains unsent. It requests run/video/frame/augmentation mapping, calibration, synchronized toolpath commands and original grouped partition assignments. No facility access or staffing confirmation is available. The proposed institutional collection uses the transparent plate and synchronized macro-camera arrangement described in the released hardware work. Log access, approvals and equipment availability before scheduling collection.
+
+Assign a stable run identifier before acquisition. Retain raw frames, timestamps, print pattern, camera configuration, toolpath, nozzle and acquisition session. Keep the original acquisition separate from derived crops and augmentations. Record scale calibration in the observed plane if physical widths are required. Use expected command and observed material geometry as separate labels and record ambiguous or occluded states. Process at least two acquisition sessions in a variability pilot, then set the number of independent runs based on between-run variation and a predefined precision target.
+
+Reserve whole runs and sessions for fit, development, calibration and locked evaluation. Keep every crop and adjacent frame with its parent. Verify that evaluation supports both patterns and all categories at the run level. Use paired run-level intervals and name real operating criteria before opening the test cohort. The official test folder remains reserved as a separate benchmark.

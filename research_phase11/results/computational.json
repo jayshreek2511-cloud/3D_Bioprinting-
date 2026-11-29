@@ -1,0 +1,129 @@
+{
+  "models": {
+    "Mobile_51": {
+      "balanced": {
+        "n": 360,
+        "mean": 7.718188055453841,
+        "median": 7.546449996880256,
+        "p95": 8.579100001952611,
+        "p99": 10.238597997376937
+      },
+      "natural_proxy": {
+        "n": 360,
+        "mean": 7.719536944245596,
+        "median": 7.602599998790538,
+        "p95": 8.48241000494454,
+        "p99": 9.053675998366089
+      },
+      "parameters": 4205875,
+      "macs": 215313600,
+      "resident_mib": 25.33984375,
+      "peak_allocated_mib": 28.7861328125,
+      "analytic_conv_macs": 214080960,
+      "raw_profiler_flops": {
+        "aten::conv2d": 856323840,
+        "aten::mul": 4056,
+        "aten::addmm": 2465280
+      }
+    },
+    "R18_51": {
+      "balanced": {
+        "n": 360,
+        "mean": 3.321035000125347,
+        "median": 3.2366000014008023,
+        "p95": 3.7584500012599165,
+        "p99": 4.473760998953368
+      },
+      "natural_proxy": {
+        "n": 360,
+        "mean": 3.277798610886546,
+        "median": 3.233949999412289,
+        "p95": 3.6727950027852785,
+        "p99": 4.025167998479447
+      },
+      "parameters": 11178051,
+      "macs": 1813562880,
+      "resident_mib": 51.81787109375,
+      "peak_allocated_mib": 60.80322265625,
+      "analytic_conv_macs": 1813561344,
+      "raw_profiler_flops": {
+        "aten::conv2d": 7254245376,
+        "aten::addmm": 3072
+      }
+    },
+    "Swin_51": {
+      "balanced": {
+        "n": 360,
+        "mean": 12.20722500030307,
+        "median": 12.074499998561805,
+        "p95": 13.287634996959241,
+        "p99": 14.242007001521417
+      },
+      "natural_proxy": {
+        "n": 360,
+        "mean": 12.222670555375872,
+        "median": 12.087200000678422,
+        "p95": 13.474009994752123,
+        "p99": 14.811169995009552
+      },
+      "parameters": 27521661,
+      "macs": 4489800960,
+      "resident_mib": 105.529296875,
+      "peak_allocated_mib": 127.82275390625,
+      "analytic_conv_macs": 14450688,
+      "raw_profiler_flops": {
+        "aten::conv2d": 57802752,
+        "aten::addmm": 8323600896,
+        "aten::mul": 1430016,
+        "aten::bmm": 280283136,
+        "aten::add": 6086976,
+        "aten::mm": 346816512
+      }
+    }
+  },
+  "timing_source": "research_phase10/results/timing_trials.csv",
+  "timing_source_sha256": "90cf9d2c02bf67685204ee1ddd30839523c8b311689193fa0d108cbc38f2b978",
+  "timing_hardware": {
+    "gpu": "NVIDIA RTX PRO 4500 Blackwell",
+    "bf16": true,
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "os": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.10",
+    "cpu": "Intel64 Family 6 Model 173 Stepping 1, GenuineIntel",
+    "batch": 1,
+    "repeats": 3,
+    "n_per_panel": 120,
+    "warmup": 20,
+    "model_parameters": {
+      "10000": {
+        "R18": 11178051,
+        "Mobile": 4205875,
+        "Swin": 27521661
+      },
+      "50000": {
+        "R18": 11178051,
+        "Mobile": 4205875,
+        "Swin": 27521661
+      },
+      "100000": {
+        "R18": 11178051,
+        "Mobile": 4205875,
+        "Swin": 27521661
+      },
+      "full": {
+        "R18": 11178051,
+        "Mobile": 4205875,
+        "Swin": 27521661
+      }
+    },
+    "warm_resident_model_peak_mib": 193.3076171875
+  },
+  "supplement": {
+    "gpu": "NVIDIA RTX PRO 4500 Blackwell",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "cuda": "12.8",
+    "os": "Windows-11-10.0.26200-SP0"
+  }
+}

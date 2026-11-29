@@ -1,0 +1,11 @@
+# Reproduce or resume Phase 9
+
+Use the original project checkout, frozen Phase 8C assets, CUDA PyTorch and torchvision, Pillow, NumPy 2.x, SciPy and matplotlib. The analysis itself runs from exported results and does not require the weights or JPEGs.
+
+- Prepare and verify the manifests once with python research_phase9/scripts/prepare.py. Avoid restaging frozen manifests while disk caches or checkpoints depend on their digests. Run adaptive.py, latency.py, budget.py and control.py estimate in order before training.
+- Resume the primary and source study with pwsh -NoProfile -File research_phase9/scripts/resume.ps1. The runner skips verified completed records and restores interrupted fit state from the last durable snapshot, including optimizer and RNG state. The scale and source commands use the same pairing and validation rules on resume.
+- After the initial balanced and source runs, finalize.ps1 records the original validation-effect gates and applies the documented resource-based scope amendment for 50K and 100K. It seals selected checkpoints before scoring. The analysis, reports, figures and ZIP are regenerated from the sealed results.
+- For a separately scoped balanced extension after a closed gate, use python research_phase9/scripts/train9.py scale 50000 100000 only after documenting the new scientific basis. For the full natural-mixture comparison, use python research_phase9/scripts/train9.py scale full. It verifies and uses the full local catalogue and writes an approximately 67.4 GiB disk-backed pixel cache. Expect random disk batches to run slower than the resident GPU pilot. Check actual throughput and remaining budget before continuing. This separate arm uses 1,440, 2,880 and 7,512 updates with the fixed seeds at the recorded full count. No reserved test data are required. Run control.py seal and predict for the extended locked scope, then analysis.py, reports.py and package.py.
+- The share contains every balanced nesting, source and evaluation roster, plus a compact ordered full-catalogue ID file. Rebuild the full relative-path-and-hash catalogue from the original archive manifest using prepare.py in a fresh working copy. The full-file catalogue, checkpoints, decoded caches and images are excluded from the ZIP.
+
+The original official test folder is outside all stages.

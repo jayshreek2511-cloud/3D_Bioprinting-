@@ -1,0 +1,1222 @@
+[
+  {
+    "image_id": "transition_step-2-to-4-f01-f96-r50",
+    "scene_id": "c4131871aae2df73",
+    "bake_id": "transition_step-2-to-4-f01-f96-r50",
+    "frame_id": 96,
+    "seed": 13939763,
+    "emitter_scale": 4.0,
+    "nominal_class": "over",
+    "output_image_path": "figures/renders/transition_step-2-to-4-f01-f96-r50.png",
+    "intervention": "geometry_scale",
+    "appearance_id": "original",
+    "camera_id": "original",
+    "camera_matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -7.302928447723389
+      ],
+      [
+        0.0,
+        -1.0,
+        8.742277657347586e-08,
+        -60.14335250854492
+      ],
+      [
+        0.0,
+        -8.742277657347586e-08,
+        -1.0,
+        -36.46452331542969
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "focal_length": 26.905590057373047,
+    "light_energy": 5.0,
+    "light_rotation": [
+      3.1201725006103516,
+      0.029458606615662575,
+      3.022144317626953
+    ],
+    "trajectory": "source scene constraints and animation",
+    "material_parameters": {
+      "Dots Stroke": [
+        {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Roughness": 0.5,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.001": [
+        {
+          "Base Color": [
+            0.46260547637939453,
+            0.0,
+            0.013527734205126762,
+            1.0
+          ],
+          "Roughness": 0.0,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.002": [
+        {
+          "Base Color": [
+            0.25854551792144775,
+            0.010598739609122276,
+            0.1034349724650383,
+            1.0
+          ],
+          "Roughness": 0.7455318570137024,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.003": [
+        {
+          "Base Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Roughness": 1.0,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.004": [
+        {
+          "Base Color": [
+            1.0,
+            0.18370167911052704,
+            0.007834280841052532,
+            1.0
+          ],
+          "Roughness": 0.5,
+          "Metallic": 0.0
+        }
+      ]
+    },
+    "seconds": 1.4066952000002857,
+    "depth_available": true,
+    "mask_available": true,
+    "validation_status": "render saved; evaluated world mesh fingerprint recorded",
+    "geometry_sha256": "591504952dd778a19d08e09ece152b496ff2a136ace9150d4fdff53d47810179",
+    "vertices": 550,
+    "faces": 1096,
+    "geometry_id": "591504952dd778a1",
+    "mask_path": "figures/buffers/transition_step-2-to-4-f01-f96-r50-mask.pgm",
+    "depth_path": "figures/buffers/transition_step-2-to-4-f01-f96-r50-depth.npy",
+    "mask_sha256": "dd0eaca58aa18d170bf2580561c62aa05680dc3eb0298a9c71955e42731ee304",
+    "depth_sha256": "387961b1358821ef81253b1abe2dd4fd1e09c40a6f007e843217569701210aa5",
+    "projected_material_pixels": 1426
+  },
+  {
+    "image_id": "transition_f40",
+    "scene_id": "c4131871aae2df73",
+    "bake_id": "transition_step-2-to-4-f01-f96-r50",
+    "frame_id": 40,
+    "seed": 13939763,
+    "emitter_scale": 2.0,
+    "nominal_class": "under",
+    "output_image_path": "figures/renders/transition_f40.png",
+    "intervention": "emitter_step",
+    "appearance_id": "original",
+    "camera_id": "original",
+    "camera_matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -50.37546157836914
+      ],
+      [
+        0.0,
+        -1.0,
+        8.742277657347586e-08,
+        -60.14335250854492
+      ],
+      [
+        0.0,
+        -8.742277657347586e-08,
+        -1.0,
+        -36.46452331542969
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "focal_length": 26.905590057373047,
+    "light_energy": 5.0,
+    "light_rotation": [
+      3.1201725006103516,
+      0.029458606615662575,
+      3.022144317626953
+    ],
+    "trajectory": "source scene constraints and animation",
+    "material_parameters": {
+      "Dots Stroke": [
+        {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Roughness": 0.5,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.001": [
+        {
+          "Base Color": [
+            0.46260547637939453,
+            0.0,
+            0.013527734205126762,
+            1.0
+          ],
+          "Roughness": 0.0,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.002": [
+        {
+          "Base Color": [
+            0.25854551792144775,
+            0.010598739609122276,
+            0.1034349724650383,
+            1.0
+          ],
+          "Roughness": 0.7455318570137024,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.003": [
+        {
+          "Base Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Roughness": 1.0,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.004": [
+        {
+          "Base Color": [
+            1.0,
+            0.18370167911052704,
+            0.007834280841052532,
+            1.0
+          ],
+          "Roughness": 0.5,
+          "Metallic": 0.0
+        }
+      ]
+    },
+    "seconds": 1.104465700000219,
+    "depth_available": true,
+    "mask_available": true,
+    "validation_status": "render saved; evaluated world mesh fingerprint recorded",
+    "geometry_sha256": "ba427dc3a8e366289269630eaf1d1602b6e658e7fd0e7605a0c8cd9bf4e85413",
+    "vertices": 90,
+    "faces": 176,
+    "geometry_id": "ba427dc3a8e36628",
+    "mask_path": "figures/buffers/transition_f40-mask.pgm",
+    "depth_path": "figures/buffers/transition_f40-depth.npy",
+    "mask_sha256": "999e000eb6c9794ffa198236afb51ae47a8c10da6661b779ccc1af73e76fad24",
+    "depth_sha256": "0389310ca820cc2e86a1edd80d9bc937e6499ad7fe12ab054a90c3de7096c7f2",
+    "projected_material_pixels": 382
+  },
+  {
+    "image_id": "transition_f46",
+    "scene_id": "c4131871aae2df73",
+    "bake_id": "transition_step-2-to-4-f01-f96-r50",
+    "frame_id": 46,
+    "seed": 13939763,
+    "emitter_scale": 2.0,
+    "nominal_class": "under",
+    "output_image_path": "figures/renders/transition_f46.png",
+    "intervention": "emitter_step",
+    "appearance_id": "original",
+    "camera_id": "original",
+    "camera_matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -47.366737365722656
+      ],
+      [
+        0.0,
+        -1.0,
+        8.742277657347586e-08,
+        -60.14335250854492
+      ],
+      [
+        0.0,
+        -8.742277657347586e-08,
+        -1.0,
+        -36.46452331542969
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "focal_length": 26.905590057373047,
+    "light_energy": 5.0,
+    "light_rotation": [
+      3.1201725006103516,
+      0.029458606615662575,
+      3.022144317626953
+    ],
+    "trajectory": "source scene constraints and animation",
+    "material_parameters": {
+      "Dots Stroke": [
+        {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Roughness": 0.5,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.001": [
+        {
+          "Base Color": [
+            0.46260547637939453,
+            0.0,
+            0.013527734205126762,
+            1.0
+          ],
+          "Roughness": 0.0,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.002": [
+        {
+          "Base Color": [
+            0.25854551792144775,
+            0.010598739609122276,
+            0.1034349724650383,
+            1.0
+          ],
+          "Roughness": 0.7455318570137024,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.003": [
+        {
+          "Base Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Roughness": 1.0,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.004": [
+        {
+          "Base Color": [
+            1.0,
+            0.18370167911052704,
+            0.007834280841052532,
+            1.0
+          ],
+          "Roughness": 0.5,
+          "Metallic": 0.0
+        }
+      ]
+    },
+    "seconds": 1.0659207999997307,
+    "depth_available": true,
+    "mask_available": true,
+    "validation_status": "render saved; evaluated world mesh fingerprint recorded",
+    "geometry_sha256": "ec595fe05feb32590053d6a43aa1c964ba0df986622e159ef573323355a9d7c3",
+    "vertices": 114,
+    "faces": 224,
+    "geometry_id": "ec595fe05feb3259",
+    "mask_path": "figures/buffers/transition_f46-mask.pgm",
+    "depth_path": "figures/buffers/transition_f46-depth.npy",
+    "mask_sha256": "8bcb8c6e391dcc1271194a37d8fd1cb47cfae392bf3cd67888b198b4ed388ef6",
+    "depth_sha256": "f23c29cc8dab99e3baf3fc34b8c061dc014873ee9eec316c10e8f9b6cfaed622",
+    "projected_material_pixels": 502
+  },
+  {
+    "image_id": "transition_f47",
+    "scene_id": "c4131871aae2df73",
+    "bake_id": "transition_step-2-to-4-f01-f96-r50",
+    "frame_id": 47,
+    "seed": 13939763,
+    "emitter_scale": 2.0,
+    "nominal_class": "under",
+    "output_image_path": "figures/renders/transition_f47.png",
+    "intervention": "emitter_step",
+    "appearance_id": "original",
+    "camera_id": "original",
+    "camera_matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -46.826412200927734
+      ],
+      [
+        0.0,
+        -1.0,
+        8.742277657347586e-08,
+        -60.14335250854492
+      ],
+      [
+        0.0,
+        -8.742277657347586e-08,
+        -1.0,
+        -36.46452331542969
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "focal_length": 26.905590057373047,
+    "light_energy": 5.0,
+    "light_rotation": [
+      3.1201725006103516,
+      0.029458606615662575,
+      3.022144317626953
+    ],
+    "trajectory": "source scene constraints and animation",
+    "material_parameters": {
+      "Dots Stroke": [
+        {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Roughness": 0.5,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.001": [
+        {
+          "Base Color": [
+            0.46260547637939453,
+            0.0,
+            0.013527734205126762,
+            1.0
+          ],
+          "Roughness": 0.0,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.002": [
+        {
+          "Base Color": [
+            0.25854551792144775,
+            0.010598739609122276,
+            0.1034349724650383,
+            1.0
+          ],
+          "Roughness": 0.7455318570137024,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.003": [
+        {
+          "Base Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Roughness": 1.0,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.004": [
+        {
+          "Base Color": [
+            1.0,
+            0.18370167911052704,
+            0.007834280841052532,
+            1.0
+          ],
+          "Roughness": 0.5,
+          "Metallic": 0.0
+        }
+      ]
+    },
+    "seconds": 1.0406053999995493,
+    "depth_available": true,
+    "mask_available": true,
+    "validation_status": "render saved; evaluated world mesh fingerprint recorded",
+    "geometry_sha256": "0d4c8dd34239d7de246be0bd936f853815900b29fa9ae95c38380e1273961cd0",
+    "vertices": 116,
+    "faces": 228,
+    "geometry_id": "0d4c8dd34239d7de",
+    "mask_path": "figures/buffers/transition_f47-mask.pgm",
+    "depth_path": "figures/buffers/transition_f47-depth.npy",
+    "mask_sha256": "9eaeea64a822aa027dbb9a29eef247f37121522df1bff0ef154e74ec64d546ea",
+    "depth_sha256": "eca9e71a6da9b772fa9cd144679597355209f458758622ae22c5645fe46ee905",
+    "projected_material_pixels": 514
+  },
+  {
+    "image_id": "transition_f48",
+    "scene_id": "c4131871aae2df73",
+    "bake_id": "transition_step-2-to-4-f01-f96-r50",
+    "frame_id": 48,
+    "seed": 13939763,
+    "emitter_scale": 4.0,
+    "nominal_class": "over",
+    "output_image_path": "figures/renders/transition_f48.png",
+    "intervention": "emitter_step",
+    "appearance_id": "original",
+    "camera_id": "original",
+    "camera_matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -46.275047302246094
+      ],
+      [
+        0.0,
+        -1.0,
+        8.742277657347586e-08,
+        -60.14335250854492
+      ],
+      [
+        0.0,
+        -8.742277657347586e-08,
+        -1.0,
+        -36.46452331542969
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "focal_length": 26.905590057373047,
+    "light_energy": 5.0,
+    "light_rotation": [
+      3.1201725006103516,
+      0.029458606615662575,
+      3.022144317626953
+    ],
+    "trajectory": "source scene constraints and animation",
+    "material_parameters": {
+      "Dots Stroke": [
+        {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Roughness": 0.5,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.001": [
+        {
+          "Base Color": [
+            0.46260547637939453,
+            0.0,
+            0.013527734205126762,
+            1.0
+          ],
+          "Roughness": 0.0,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.002": [
+        {
+          "Base Color": [
+            0.25854551792144775,
+            0.010598739609122276,
+            0.1034349724650383,
+            1.0
+          ],
+          "Roughness": 0.7455318570137024,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.003": [
+        {
+          "Base Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Roughness": 1.0,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.004": [
+        {
+          "Base Color": [
+            1.0,
+            0.18370167911052704,
+            0.007834280841052532,
+            1.0
+          ],
+          "Roughness": 0.5,
+          "Metallic": 0.0
+        }
+      ]
+    },
+    "seconds": 1.0662044000000606,
+    "depth_available": true,
+    "mask_available": true,
+    "validation_status": "render saved; evaluated world mesh fingerprint recorded",
+    "geometry_sha256": "d93ff4cb9a68178a7e67ec1c01a55e1c2bc2927b6b9a655e3e3e85ce16e6572d",
+    "vertices": 164,
+    "faces": 324,
+    "geometry_id": "d93ff4cb9a68178a",
+    "mask_path": "figures/buffers/transition_f48-mask.pgm",
+    "depth_path": "figures/buffers/transition_f48-depth.npy",
+    "mask_sha256": "2f82eb8c3a7fc507bf51300c6ac10f8210aaed3e7dd6eea15f90d894791ad43f",
+    "depth_sha256": "42e1ae9ef50f829a71cccfc290081176c3a4afddee5947c6631e79fa078a73e9",
+    "projected_material_pixels": 743
+  },
+  {
+    "image_id": "transition_f49",
+    "scene_id": "c4131871aae2df73",
+    "bake_id": "transition_step-2-to-4-f01-f96-r50",
+    "frame_id": 49,
+    "seed": 13939763,
+    "emitter_scale": 4.0,
+    "nominal_class": "over",
+    "output_image_path": "figures/renders/transition_f49.png",
+    "intervention": "emitter_step",
+    "appearance_id": "original",
+    "camera_id": "original",
+    "camera_matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -45.71266555786133
+      ],
+      [
+        0.0,
+        -1.0,
+        8.742277657347586e-08,
+        -60.14335250854492
+      ],
+      [
+        0.0,
+        -8.742277657347586e-08,
+        -1.0,
+        -36.46452331542969
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "focal_length": 26.905590057373047,
+    "light_energy": 5.0,
+    "light_rotation": [
+      3.1201725006103516,
+      0.029458606615662575,
+      3.022144317626953
+    ],
+    "trajectory": "source scene constraints and animation",
+    "material_parameters": {
+      "Dots Stroke": [
+        {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Roughness": 0.5,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.001": [
+        {
+          "Base Color": [
+            0.46260547637939453,
+            0.0,
+            0.013527734205126762,
+            1.0
+          ],
+          "Roughness": 0.0,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.002": [
+        {
+          "Base Color": [
+            0.25854551792144775,
+            0.010598739609122276,
+            0.1034349724650383,
+            1.0
+          ],
+          "Roughness": 0.7455318570137024,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.003": [
+        {
+          "Base Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Roughness": 1.0,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.004": [
+        {
+          "Base Color": [
+            1.0,
+            0.18370167911052704,
+            0.007834280841052532,
+            1.0
+          ],
+          "Roughness": 0.5,
+          "Metallic": 0.0
+        }
+      ]
+    },
+    "seconds": 0.9513628999993671,
+    "depth_available": true,
+    "mask_available": true,
+    "validation_status": "render saved; evaluated world mesh fingerprint recorded",
+    "geometry_sha256": "ac14ccabc83416a8f4e3fc79b01d8c07da0b58ae30d92929efdb8b5afcd22e65",
+    "vertices": 168,
+    "faces": 332,
+    "geometry_id": "ac14ccabc83416a8",
+    "mask_path": "figures/buffers/transition_f49-mask.pgm",
+    "depth_path": "figures/buffers/transition_f49-depth.npy",
+    "mask_sha256": "992433a5f5bc31d0180265963a62aca129dfaed6215002a4c0fef7c098a53d10",
+    "depth_sha256": "a52e49f5e0951cd5a64db328c9038de4584276b38f98ac1e716517ff0e289802",
+    "projected_material_pixels": 764
+  },
+  {
+    "image_id": "transition_f52",
+    "scene_id": "c4131871aae2df73",
+    "bake_id": "transition_step-2-to-4-f01-f96-r50",
+    "frame_id": 52,
+    "seed": 13939763,
+    "emitter_scale": 4.0,
+    "nominal_class": "over",
+    "output_image_path": "figures/renders/transition_f52.png",
+    "intervention": "emitter_step",
+    "appearance_id": "original",
+    "camera_id": "original",
+    "camera_matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -43.959659576416016
+      ],
+      [
+        0.0,
+        -1.0,
+        8.742277657347586e-08,
+        -60.14335250854492
+      ],
+      [
+        0.0,
+        -8.742277657347586e-08,
+        -1.0,
+        -36.46452331542969
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "focal_length": 26.905590057373047,
+    "light_energy": 5.0,
+    "light_rotation": [
+      3.1201725006103516,
+      0.029458606615662575,
+      3.022144317626953
+    ],
+    "trajectory": "source scene constraints and animation",
+    "material_parameters": {
+      "Dots Stroke": [
+        {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Roughness": 0.5,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.001": [
+        {
+          "Base Color": [
+            0.46260547637939453,
+            0.0,
+            0.013527734205126762,
+            1.0
+          ],
+          "Roughness": 0.0,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.002": [
+        {
+          "Base Color": [
+            0.25854551792144775,
+            0.010598739609122276,
+            0.1034349724650383,
+            1.0
+          ],
+          "Roughness": 0.7455318570137024,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.003": [
+        {
+          "Base Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Roughness": 1.0,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.004": [
+        {
+          "Base Color": [
+            1.0,
+            0.18370167911052704,
+            0.007834280841052532,
+            1.0
+          ],
+          "Roughness": 0.5,
+          "Metallic": 0.0
+        }
+      ]
+    },
+    "seconds": 0.9796510999995007,
+    "depth_available": true,
+    "mask_available": true,
+    "validation_status": "render saved; evaluated world mesh fingerprint recorded",
+    "geometry_sha256": "6144e4d6b9126b8868fcdd7087d163c12e39ad2f28d95184eb7538740b082669",
+    "vertices": 192,
+    "faces": 380,
+    "geometry_id": "6144e4d6b9126b88",
+    "mask_path": "figures/buffers/transition_f52-mask.pgm",
+    "depth_path": "figures/buffers/transition_f52-depth.npy",
+    "mask_sha256": "9bb96567f83fdee0f8943df3581262d0b8f26df3f7399c1f36f04da1538a2f86",
+    "depth_sha256": "d19a0e01ede50dd475b076c31bdf402704b883b6c4df42f62492ab4ca2b8b9f4",
+    "projected_material_pixels": 879
+  },
+  {
+    "image_id": "transition_f56",
+    "scene_id": "c4131871aae2df73",
+    "bake_id": "transition_step-2-to-4-f01-f96-r50",
+    "frame_id": 56,
+    "seed": 13939763,
+    "emitter_scale": 4.0,
+    "nominal_class": "over",
+    "output_image_path": "figures/renders/transition_f56.png",
+    "intervention": "emitter_step",
+    "appearance_id": "original",
+    "camera_id": "original",
+    "camera_matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -41.46957015991211
+      ],
+      [
+        0.0,
+        -1.0,
+        8.742277657347586e-08,
+        -60.14335250854492
+      ],
+      [
+        0.0,
+        -8.742277657347586e-08,
+        -1.0,
+        -36.46452331542969
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "focal_length": 26.905590057373047,
+    "light_energy": 5.0,
+    "light_rotation": [
+      3.1201725006103516,
+      0.029458606615662575,
+      3.022144317626953
+    ],
+    "trajectory": "source scene constraints and animation",
+    "material_parameters": {
+      "Dots Stroke": [
+        {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Roughness": 0.5,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.001": [
+        {
+          "Base Color": [
+            0.46260547637939453,
+            0.0,
+            0.013527734205126762,
+            1.0
+          ],
+          "Roughness": 0.0,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.002": [
+        {
+          "Base Color": [
+            0.25854551792144775,
+            0.010598739609122276,
+            0.1034349724650383,
+            1.0
+          ],
+          "Roughness": 0.7455318570137024,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.003": [
+        {
+          "Base Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Roughness": 1.0,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.004": [
+        {
+          "Base Color": [
+            1.0,
+            0.18370167911052704,
+            0.007834280841052532,
+            1.0
+          ],
+          "Roughness": 0.5,
+          "Metallic": 0.0
+        }
+      ]
+    },
+    "seconds": 0.9626339000005828,
+    "depth_available": true,
+    "mask_available": true,
+    "validation_status": "render saved; evaluated world mesh fingerprint recorded",
+    "geometry_sha256": "8db7c14fd1a8bae9470bd37cd4ed29d798e3eb750b4ad12cd20b6a5c93b34f90",
+    "vertices": 212,
+    "faces": 420,
+    "geometry_id": "8db7c14fd1a8bae9",
+    "mask_path": "figures/buffers/transition_f56-mask.pgm",
+    "depth_path": "figures/buffers/transition_f56-depth.npy",
+    "mask_sha256": "1bda5a955970aa1ef158d41130641a72b33ad066daf3b7acb107a9bc9ec00ca8",
+    "depth_sha256": "3abb58cb20c65cb6a05976fbba0103442e23063ae1369b7803d0a10c89c92fee",
+    "projected_material_pixels": 988
+  },
+  {
+    "image_id": "transition_f64",
+    "scene_id": "c4131871aae2df73",
+    "bake_id": "transition_step-2-to-4-f01-f96-r50",
+    "frame_id": 64,
+    "seed": 13939763,
+    "emitter_scale": 4.0,
+    "nominal_class": "over",
+    "output_image_path": "figures/renders/transition_f64.png",
+    "intervention": "emitter_step",
+    "appearance_id": "original",
+    "camera_id": "original",
+    "camera_matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -35.971500396728516
+      ],
+      [
+        0.0,
+        -1.0,
+        8.742277657347586e-08,
+        -60.14335250854492
+      ],
+      [
+        0.0,
+        -8.742277657347586e-08,
+        -1.0,
+        -36.46452331542969
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "focal_length": 26.905590057373047,
+    "light_energy": 5.0,
+    "light_rotation": [
+      3.1201725006103516,
+      0.029458606615662575,
+      3.022144317626953
+    ],
+    "trajectory": "source scene constraints and animation",
+    "material_parameters": {
+      "Dots Stroke": [
+        {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Roughness": 0.5,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.001": [
+        {
+          "Base Color": [
+            0.46260547637939453,
+            0.0,
+            0.013527734205126762,
+            1.0
+          ],
+          "Roughness": 0.0,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.002": [
+        {
+          "Base Color": [
+            0.25854551792144775,
+            0.010598739609122276,
+            0.1034349724650383,
+            1.0
+          ],
+          "Roughness": 0.7455318570137024,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.003": [
+        {
+          "Base Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Roughness": 1.0,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.004": [
+        {
+          "Base Color": [
+            1.0,
+            0.18370167911052704,
+            0.007834280841052532,
+            1.0
+          ],
+          "Roughness": 0.5,
+          "Metallic": 0.0
+        }
+      ]
+    },
+    "seconds": 0.9920708999998169,
+    "depth_available": true,
+    "mask_available": true,
+    "validation_status": "render saved; evaluated world mesh fingerprint recorded",
+    "geometry_sha256": "05dc9a5c266c5da9de77f1407b97d3a8ec7aac5078b34381de2ccdcf5dd43603",
+    "vertices": 266,
+    "faces": 528,
+    "geometry_id": "05dc9a5c266c5da9",
+    "mask_path": "figures/buffers/transition_f64-mask.pgm",
+    "depth_path": "figures/buffers/transition_f64-depth.npy",
+    "mask_sha256": "60668568de6f04e0c1585316e5e7598538f323aa6593ba6ce94d42003592bf63",
+    "depth_sha256": "97d4b247ab207e93eb861e8fad8968f749202109608ebf1fb757b3676af549e9",
+    "projected_material_pixels": 1181
+  },
+  {
+    "image_id": "transition_f80",
+    "scene_id": "c4131871aae2df73",
+    "bake_id": "transition_step-2-to-4-f01-f96-r50",
+    "frame_id": 80,
+    "seed": 13939763,
+    "emitter_scale": 4.0,
+    "nominal_class": "over",
+    "output_image_path": "figures/renders/transition_f80.png",
+    "intervention": "emitter_step",
+    "appearance_id": "original",
+    "camera_id": "original",
+    "camera_matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -22.947521209716797
+      ],
+      [
+        0.0,
+        -1.0,
+        8.742277657347586e-08,
+        -60.14335250854492
+      ],
+      [
+        0.0,
+        -8.742277657347586e-08,
+        -1.0,
+        -36.46452331542969
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "focal_length": 26.905590057373047,
+    "light_energy": 5.0,
+    "light_rotation": [
+      3.1201725006103516,
+      0.029458606615662575,
+      3.022144317626953
+    ],
+    "trajectory": "source scene constraints and animation",
+    "material_parameters": {
+      "Dots Stroke": [
+        {
+          "Base Color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "Roughness": 0.5,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.001": [
+        {
+          "Base Color": [
+            0.46260547637939453,
+            0.0,
+            0.013527734205126762,
+            1.0
+          ],
+          "Roughness": 0.0,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.002": [
+        {
+          "Base Color": [
+            0.25854551792144775,
+            0.010598739609122276,
+            0.1034349724650383,
+            1.0
+          ],
+          "Roughness": 0.7455318570137024,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.003": [
+        {
+          "Base Color": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "Roughness": 1.0,
+          "Metallic": 0.0
+        }
+      ],
+      "Material.004": [
+        {
+          "Base Color": [
+            1.0,
+            0.18370167911052704,
+            0.007834280841052532,
+            1.0
+          ],
+          "Roughness": 0.5,
+          "Metallic": 0.0
+        }
+      ]
+    },
+    "seconds": 1.0579999000001408,
+    "depth_available": true,
+    "mask_available": true,
+    "validation_status": "render saved; evaluated world mesh fingerprint recorded",
+    "geometry_sha256": "f9572f74388ecea52c1169bb8df04fa5b416bdfd7b031edb2d3703567257f7b7",
+    "vertices": 396,
+    "faces": 788,
+    "geometry_id": "f9572f74388ecea5",
+    "mask_path": "figures/buffers/transition_f80-mask.pgm",
+    "depth_path": "figures/buffers/transition_f80-depth.npy",
+    "mask_sha256": "40c2dd40b44adbb95ee8d95909ba3971985c37c133b1cd1684f3897791a9ec85",
+    "depth_sha256": "d70a508855c646b549179c353fa9fbdffe0381a96b561fbb9e0f37799dc6c118",
+    "projected_material_pixels": 1408
+  }
+]

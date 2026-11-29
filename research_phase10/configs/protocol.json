@@ -1,0 +1,12 @@
+{
+ "full_count":480725,"paired_seeds":[51,52],"full_updates":[1440,2880,7512],"batch":64,
+ "real_only_models":["Mobile","Swin"],"real_only_budgets":[50000,100000],
+ "real_only_updates":[720,1440,2160],"full_real_count":322543,"full_real_updates":[1440,2880,5040],
+ "development":"previously exposed 2000 real images",
+ "calibration_count":600,"real_validation_count":600,"routing_targets":[0.10,0.20,0.30,0.50],
+ "primary":{"budget":"full","seed":51,"cnn":"R18","router":"entropy","escalation_target":0.20,
+ "fusion":"replace","comparator":"strongest validation-first standalone by overall F1, tie infill, then R18/Mobile/Swin",
+ "f1_loss_margin":0.005,"infill_loss_margin":0.005,"false_accept_harm_margin":0.01,
+ "mean_latency_ratio":0.80,"p95_latency_ratio":1.10,"alpha":0.05},
+ "nominal_labels":true,"official_test_used":false,"soft_gpu_hours":24
+}

@@ -1,0 +1,57 @@
+cached full_eligible 16384 of 480725 seconds 19
+cached full_eligible 32768 of 480725 seconds 39
+cached full_eligible 49152 of 480725 seconds 59
+cached full_eligible 65536 of 480725 seconds 70
+cached full_eligible 81920 of 480725 seconds 83
+cached full_eligible 98304 of 480725 seconds 99
+cached full_eligible 114688 of 480725 seconds 118
+cached full_eligible 131072 of 480725 seconds 136
+cached full_eligible 147456 of 480725 seconds 146
+cached full_eligible 163840 of 480725 seconds 157
+cached full_eligible 180224 of 480725 seconds 172
+cached full_eligible 196608 of 480725 seconds 190
+cached full_eligible 212992 of 480725 seconds 205
+cached full_eligible 229376 of 480725 seconds 224
+cached full_eligible 245760 of 480725 seconds 245
+cached full_eligible 262144 of 480725 seconds 267
+cached full_eligible 278528 of 480725 seconds 289
+cached full_eligible 294912 of 480725 seconds 314
+cached full_eligible 311296 of 480725 seconds 339
+cached full_eligible 327680 of 480725 seconds 364
+cached full_eligible 344064 of 480725 seconds 389
+cached full_eligible 360448 of 480725 seconds 415
+cached full_eligible 376832 of 480725 seconds 441
+cached full_eligible 393216 of 480725 seconds 467
+cached full_eligible 409600 of 480725 seconds 493
+cached full_eligible 425984 of 480725 seconds 519
+cached full_eligible 442368 of 480725 seconds 541
+cached full_eligible 458752 of 480725 seconds 564
+cached full_eligible 475136 of 480725 seconds 587
+cached full_eligible 480725 of 480725 seconds 595
+measured streaming pilot R18 0.0381 s/update, six-run bound 0.48 h
+R18_full_51 1440 0.9391 0.9078
+R18_full_51 2880 0.9387 0.9073
+R18_full_51 7512 0.9668 0.9437
+complete R18_full_51 327.4
+measured streaming pilot Mobile 0.1228 s/update, six-run bound 1.54 h
+Mobile_full_51 1440 0.9402 0.9304
+Mobile_full_51 2880 0.9636 0.9339
+Mobile_full_51 7512 0.9734 0.9601
+complete Mobile_full_51 501.4
+measured streaming pilot Swin 0.0869 s/update, six-run bound 1.09 h
+Swin_full_51 1440 0.9505 0.9338
+Swin_full_51 2880 0.9588 0.9407
+Swin_full_51 7512 0.9784 0.9669
+complete Swin_full_51 697.0
+R18_full_52 1440 0.9472 0.9175
+R18_full_52 2880 0.95 0.9368
+R18_full_52 7512 0.962 0.9374
+complete R18_full_52 328.3
+Mobile_full_52 1440 0.9213 0.892
+Mobile_full_52 2880 0.9649 0.9433
+Mobile_full_52 7512 0.9834 0.9702
+complete Mobile_full_52 500.0
+Swin_full_52 1440 0.9405 0.9107
+Swin_full_52 2880 0.9569 0.9271
+Swin_full_52 7512 0.9735 0.9604
+complete Swin_full_52 695.0

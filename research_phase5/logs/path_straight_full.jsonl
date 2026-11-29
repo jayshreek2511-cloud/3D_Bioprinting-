@@ -1,0 +1,10 @@
+{"bake": "p5-straight-fixed-2", "seconds": 11.460036399999808, "results": [["FINISHED"], ["FINISHED"]], "path_length": 84.50443775329198, "end": 112, "points": [[-12, -40, 0], [18, 39, 0]]}
+{"bake": "p5-straight-fixed-2", "frame": 105, "status": "cryptomatte", "path": "simulation/buffers/p5-straight-fixed-2-f105.exr", "image_id": "p5-straight-fixed-2-f105-base"}
+{"bake": "p5-straight-fixed-3", "seconds": 10.576436999999714, "results": [["FINISHED"], ["FINISHED"]], "path_length": 84.50443775329198, "end": 112, "points": [[-12, -40, 0], [18, 39, 0]]}
+{"bake": "p5-straight-fixed-3", "frame": 105, "status": "cryptomatte", "path": "simulation/buffers/p5-straight-fixed-3-f105.exr", "image_id": "p5-straight-fixed-3-f105-base"}
+{"bake": "p5-straight-fixed-4", "seconds": 12.192695599998842, "results": [["FINISHED"], ["FINISHED"]], "path_length": 84.50443775329198, "end": 112, "points": [[-12, -40, 0], [18, 39, 0]]}
+{"bake": "p5-straight-fixed-4", "frame": 105, "status": "cryptomatte", "path": "simulation/buffers/p5-straight-fixed-4-f105.exr", "image_id": "p5-straight-fixed-4-f105-base"}
+{"bake": "p5-straight-step-2-4", "seconds": 11.271111899997777, "results": [["FINISHED"], ["FINISHED"]], "path_length": 84.50443775329198, "end": 112, "points": [[-12, -40, 0], [18, 39, 0]]}
+{"bake": "p5-straight-step-2-4", "frame": 84, "status": "cryptomatte", "path": "simulation/buffers/p5-straight-step-2-4-f084.exr", "image_id": "p5-straight-step-2-4-f084-base"}
+{"bake": "p5-straight-step-4-2", "seconds": 11.78387870000006, "results": [["FINISHED"], ["FINISHED"]], "path_length": 84.50443775329198, "end": 112, "points": [[-12, -40, 0], [18, 39, 0]]}
+{"bake": "p5-straight-step-4-2", "frame": 84, "status": "cryptomatte", "path": "simulation/buffers/p5-straight-step-4-2-f084.exr", "image_id": "p5-straight-step-4-2-f084-base"}

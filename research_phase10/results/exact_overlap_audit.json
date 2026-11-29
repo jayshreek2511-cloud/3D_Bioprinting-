@@ -1,0 +1,37 @@
+{
+  "10000": {
+    "fit_count": 10000,
+    "sha256_overlap": 0,
+    "decoded_sha256_overlap": 0
+  },
+  "50000": {
+    "fit_count": 50000,
+    "sha256_overlap": 0,
+    "decoded_sha256_overlap": 0
+  },
+  "100000": {
+    "fit_count": 100000,
+    "sha256_overlap": 0,
+    "decoded_sha256_overlap": 0
+  },
+  "full": {
+    "fit_count": 480725,
+    "sha256_overlap": 0,
+    "decoded_sha256_overlap": 0
+  },
+  "real_50000": {
+    "fit_count": 50000,
+    "sha256_overlap": 0,
+    "decoded_sha256_overlap": 0
+  },
+  "real_100000": {
+    "fit_count": 100000,
+    "sha256_overlap": 0,
+    "decoded_sha256_overlap": 0
+  },
+  "matchedmix_100000": {
+    "fit_count": 100000,
+    "sha256_overlap": 0,
+    "decoded_sha256_overlap": 0
+  }
+}

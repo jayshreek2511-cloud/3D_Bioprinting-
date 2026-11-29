@@ -1,0 +1,14 @@
+[
+  {
+    "bake_id": "infill_scale-3-f01-f405-r50",
+    "emitter_scale": 3.0,
+    "data": [
+      "FINISHED"
+    ],
+    "mesh": [
+      "FINISHED"
+    ],
+    "seconds": 42.2848982000005,
+    "bytes": 170488570
+  }
+]

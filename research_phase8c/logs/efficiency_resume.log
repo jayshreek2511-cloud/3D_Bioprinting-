@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "<LOCAL_WORKSPACE>\research_phase8c\scripts\run.py", line 227, in <module>
+    prepare() if stage=='prepare' else run(stage)
+                                       ^^^^^^^^^^
+  File "<LOCAL_WORKSPACE>\research_phase8c\scripts\run.py", line 220, in run
+    for name in selected:train(name,seed,pool,budget,chosen[name],fit,x,valid,xv)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LOCAL_WORKSPACE>\research_phase8c\scripts\run.py", line 63, in train
+    record=load(dest) if dest.exists() else None
+           ^^^^^^^^^^
+  File "<LOCAL_WORKSPACE>\research_phase8c\scripts\run.py", line 13, in load
+    def load(p):return json.loads(p.read_text(encoding='utf-8-sig'))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LOCAL_WORKSPACE>\AppData\Local\Programs\Python\Python312\Lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LOCAL_WORKSPACE>\AppData\Local\Programs\Python\Python312\Lib\json\decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LOCAL_WORKSPACE>\AppData\Local\Programs\Python\Python312\Lib\json\decoder.py", line 356, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)

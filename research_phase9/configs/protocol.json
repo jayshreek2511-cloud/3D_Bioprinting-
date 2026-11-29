@@ -1,0 +1,12 @@
+{
+ "models":{"R18":"M01","Mobile":"M02","Swin":"M03"},
+ "seeds":[51,52,53],
+ "budgets":[4000,10000,25000,50000,100000],
+ "stages":{"10000":[360,720,1440],"25000":[360,720,1440],"50000":[720,1440,2160],"100000":[720,1440,2160]},
+ "batch":64,"soft_gpu_hours":24,
+ "roster_seed":90251,"composition":"balanced domains, patterns and nominal classes",
+ "routing_targets":[0.10,0.20,0.30,0.50,0.75],
+ "official_test_used":false,
+ "evaluation_status":"previously exposed development",
+ "scale_gate":"Advance beyond 25K only after validation indicates a practical contrast or a changing rank worth testing. Protect source efficiency and diagnostics first."
+}

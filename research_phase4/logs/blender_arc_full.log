@@ -1,0 +1,113 @@
+00:02.171  blend            | Read blend: "<LOCAL_WORKSPACE>\research_phase4\simulation\working.blend"
+00:14.453  reports          | Fluid: Bake Data complete (11.84s)
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+00:15.968  reports          | Fluid: Bake Mesh complete (1.46s)
+00:16.312  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-2-f039-base.png'
+00:16.453  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-2-f039-color.png'
+00:16.593  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-2-f039-held_palette.png'
+00:16.750  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-2-f057-base.png'
+00:16.890  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-2-f057-color.png'
+00:17.031  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-2-f057-held_palette.png'
+00:17.203  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-2-f074-base.png'
+00:17.359  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-2-f074-color.png'
+00:17.500  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-2-f074-held_palette.png'
+00:17.671  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-2-f091-base.png'
+00:17.812  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-2-f091-color.png'
+00:17.953  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-2-f091-held_palette.png'
+00:18.125  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-2-f106-base.png'
+00:18.265  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-2-f106-color.png'
+00:18.406  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-2-f106-held_palette.png'
+00:18.578  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-2-f125-base.png'
+00:18.734  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-2-f125-color.png'
+00:18.875  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-2-f125-held_palette.png'
+00:19.046  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\buffers\arc-fixed-2-f125.exr'
+00:19.109  reports          | Fluid: Free Mesh complete (0.05s)
+00:19.250  reports          | Fluid: Free Data complete (0.08s)
+00:32.000  reports          | Fluid: Bake Data complete (12.63s)
+00:34.031  reports          | Fluid: Bake Mesh complete (1.97s)
+00:34.250  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-3-f039-base.png'
+00:34.406  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-3-f039-color.png'
+00:34.546  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-3-f039-held_palette.png'
+00:34.734  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-3-f057-base.png'
+00:34.875  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-3-f057-color.png'
+00:35.031  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-3-f057-held_palette.png'
+00:35.203  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-3-f074-base.png'
+00:35.359  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-3-f074-color.png'
+00:35.515  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-3-f074-held_palette.png'
+00:35.687  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-3-f091-base.png'
+00:35.843  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-3-f091-color.png'
+00:36.000  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-3-f091-held_palette.png'
+00:36.156  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-3-f106-base.png'
+00:36.390  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-3-f106-color.png'
+00:36.546  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-3-f106-held_palette.png'
+00:36.718  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-3-f125-base.png'
+00:36.875  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-3-f125-color.png'
+00:37.046  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-3-f125-held_palette.png'
+00:37.187  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\buffers\arc-fixed-3-f125.exr'
+00:37.234  reports          | Fluid: Free Mesh complete (0.04s)
+00:37.390  reports          | Fluid: Free Data complete (0.08s)
+00:50.265  reports          | Fluid: Bake Data complete (12.77s)
+00:52.703  reports          | Fluid: Bake Mesh complete (2.36s)
+00:53.031  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-4-f039-base.png'
+00:53.171  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-4-f039-color.png'
+00:53.328  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-4-f039-held_palette.png'
+00:53.500  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-4-f057-base.png'
+00:53.640  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-4-f057-color.png'
+00:53.796  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-4-f057-held_palette.png'
+00:54.031  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-4-f074-base.png'
+00:54.171  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-4-f074-color.png'
+00:54.343  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-4-f074-held_palette.png'
+00:54.531  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-4-f091-base.png'
+00:54.687  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-4-f091-color.png'
+00:54.828  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-4-f091-held_palette.png'
+00:55.031  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-4-f106-base.png'
+00:55.187  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-4-f106-color.png'
+00:55.343  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-4-f106-held_palette.png'
+00:55.531  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-4-f125-base.png'
+00:55.687  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-4-f125-color.png'
+00:55.859  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-fixed-4-f125-held_palette.png'
+00:56.000  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\buffers\arc-fixed-4-f125.exr'
+00:56.062  reports          | Fluid: Free Mesh complete (0.05s)
+00:56.218  reports          | Fluid: Free Data complete (0.10s)
+01:08.171  reports          | Fluid: Bake Data complete (11.84s)
+01:09.859  reports          | Fluid: Bake Mesh complete (1.61s)
+01:10.046  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-2-4-f056-base.png'
+01:10.187  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-2-4-f056-color.png'
+01:10.312  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-2-4-f056-held_palette.png'
+01:10.484  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-2-4-f067-base.png'
+01:10.609  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-2-4-f067-color.png'
+01:10.750  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-2-4-f067-held_palette.png'
+01:10.906  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-2-4-f074-base.png'
+01:11.046  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-2-4-f074-color.png'
+01:11.187  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-2-4-f074-held_palette.png'
+01:11.359  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-2-4-f084-base.png'
+01:11.484  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-2-4-f084-color.png'
+01:11.640  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-2-4-f084-held_palette.png'
+01:11.796  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-2-4-f095-base.png'
+01:11.937  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-2-4-f095-color.png'
+01:12.078  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-2-4-f095-held_palette.png'
+01:12.218  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\buffers\arc-step-2-4-f095.exr'
+01:12.281  reports          | Fluid: Free Mesh complete (0.05s)
+01:12.421  reports          | Fluid: Free Data complete (0.08s)
+01:23.578  reports          | Fluid: Bake Data complete (11.04s)
+01:25.578  reports          | Fluid: Bake Mesh complete (1.92s)
+01:25.796  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-4-2-f056-base.png'
+01:25.937  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-4-2-f056-color.png'
+01:26.078  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-4-2-f056-held_palette.png'
+01:26.250  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-4-2-f067-base.png'
+01:26.406  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-4-2-f067-color.png'
+01:26.562  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-4-2-f067-held_palette.png'
+01:26.734  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-4-2-f074-base.png'
+01:26.875  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-4-2-f074-color.png'
+01:27.031  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-4-2-f074-held_palette.png'
+01:27.187  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-4-2-f084-base.png'
+01:27.343  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-4-2-f084-color.png'
+01:27.484  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-4-2-f084-held_palette.png'
+01:27.640  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-4-2-f095-base.png'
+01:27.781  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-4-2-f095-color.png'
+01:27.953  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\arc-step-4-2-f095-held_palette.png'
+01:28.078  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\buffers\arc-step-4-2-f095.exr'
+01:28.140  reports          | Fluid: Free Mesh complete (0.04s)
+01:28.265  reports          | Fluid: Free Data complete (0.08s)
+
+Blender quit

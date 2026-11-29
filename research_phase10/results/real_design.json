@@ -1,0 +1,42 @@
+{
+  "real_50": {
+    "line/good": 8333,
+    "infill/under": 8333,
+    "line/under": 8333,
+    "infill/over": 8334,
+    "line/over": 8333,
+    "infill/good": 8334
+  },
+  "real_100": {
+    "line/good": 19138,
+    "infill/under": 19138,
+    "line/under": 11460,
+    "infill/over": 19139,
+    "line/over": 11986,
+    "infill/good": 19139
+  },
+  "synthetic_in_matched_mix": {
+    "line/good": 9569,
+    "infill/under": 9569,
+    "line/under": 5730,
+    "infill/over": 9569,
+    "line/over": 5993,
+    "infill/good": 9570
+  },
+  "balanced_100": {
+    "line/good": 16667,
+    "infill/under": 16667,
+    "line/under": 16666,
+    "infill/over": 16667,
+    "line/over": 16666,
+    "infill/good": 16667
+  },
+  "eligibility_limit": {
+    "line/over": 11986,
+    "line/good": 35162,
+    "line/under": 11460,
+    "infill/over": 56340,
+    "infill/good": 153252,
+    "infill/under": 54343
+  }
+}

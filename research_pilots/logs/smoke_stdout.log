@@ -1,0 +1,24 @@
+00:01.953  blend            | Read blend: "<LOCAL_WORKSPACE>\research_pilots\simulation\working.blend"
+00:05.937  reports          | Fluid: Bake Data complete (0.86s)
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+00:06.203  reports          | Fluid: Bake Mesh complete (0.21s)
+00:06.640  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\scale-3-f01-f24-r32.png'
+00:06.843  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\reference-f8.png'
+00:07.046  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\reference-f16.png'
+00:07.234  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\light-intensity.png'
+00:07.421  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\light-direction.png'
+00:07.625  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\camera-focal.png'
+00:07.640  reports          | Fluid: Free Mesh complete (0.01s)
+00:07.703  reports          | Fluid: Free Data complete (0.02s)
+00:08.125  reports          | Fluid: Bake Data complete (0.31s)
+00:08.375  reports          | Fluid: Bake Mesh complete (0.20s)
+00:08.703  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\scale-2-f01-f24-r32.png'
+00:08.718  reports          | Fluid: Free Mesh complete (0.01s)
+00:08.796  reports          | Fluid: Free Data complete (0.01s)
+00:09.750  reports          | Fluid: Bake Data complete (0.87s)
+00:10.000  reports          | Fluid: Bake Mesh complete (0.21s)
+00:10.234  render           | Saved: '<LOCAL_WORKSPACE>\research_pilots\figures\renders\scale-4-f01-f24-r32.png'
+00:10.265  reports          | Fluid: Free Mesh complete (0.01s)
+00:10.328  reports          | Fluid: Free Data complete (0.02s)
+
+Blender quit

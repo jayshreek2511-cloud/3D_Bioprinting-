@@ -1,0 +1,113 @@
+00:02.219  blend            | Read blend: "<LOCAL_WORKSPACE>\research_phase4\simulation\working.blend"
+00:26.828  reports          | Fluid: Bake Data complete (24.19s)
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+00:30.390  reports          | Fluid: Bake Mesh complete (3.48s)
+00:30.812  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-2-f125-base.png'
+00:30.953  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-2-f125-color.png'
+00:31.125  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-2-f125-held_palette.png'
+00:31.312  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-2-f143-base.png'
+00:31.469  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-2-f143-color.png'
+00:31.625  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-2-f143-held_palette.png'
+00:31.797  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-2-f164-base.png'
+00:31.969  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-2-f164-color.png'
+00:32.172  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-2-f164-held_palette.png'
+00:32.359  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-2-f210-base.png'
+00:32.515  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-2-f210-color.png'
+00:32.672  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-2-f210-held_palette.png'
+00:32.859  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-2-f231-base.png'
+00:33.015  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-2-f231-color.png'
+00:33.203  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-2-f231-held_palette.png'
+00:33.375  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-2-f250-base.png'
+00:33.515  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-2-f250-color.png'
+00:33.687  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-2-f250-held_palette.png'
+00:33.828  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\buffers\parallel_wide-fixed-2-f250.exr'
+00:33.922  reports          | Fluid: Free Mesh complete (0.09s)
+00:34.172  reports          | Fluid: Free Data complete (0.17s)
+00:58.828  reports          | Fluid: Bake Data complete (24.54s)
+01:03.219  reports          | Fluid: Bake Mesh complete (4.32s)
+01:03.437  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-3-f125-base.png'
+01:03.594  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-3-f125-color.png'
+01:03.734  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-3-f125-held_palette.png'
+01:03.906  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-3-f143-base.png'
+01:04.062  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-3-f143-color.png'
+01:04.219  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-3-f143-held_palette.png'
+01:04.390  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-3-f164-base.png'
+01:04.562  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-3-f164-color.png'
+01:04.719  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-3-f164-held_palette.png'
+01:04.906  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-3-f210-base.png'
+01:05.047  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-3-f210-color.png'
+01:05.219  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-3-f210-held_palette.png'
+01:05.406  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-3-f231-base.png'
+01:05.562  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-3-f231-color.png'
+01:05.734  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-3-f231-held_palette.png'
+01:05.922  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-3-f250-base.png'
+01:06.078  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-3-f250-color.png'
+01:06.234  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-3-f250-held_palette.png'
+01:06.375  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\buffers\parallel_wide-fixed-3-f250.exr'
+01:06.484  reports          | Fluid: Free Mesh complete (0.09s)
+01:06.750  reports          | Fluid: Free Data complete (0.18s)
+01:30.031  reports          | Fluid: Bake Data complete (23.18s)
+01:35.359  reports          | Fluid: Bake Mesh complete (5.25s)
+01:35.578  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-4-f125-base.png'
+01:35.719  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-4-f125-color.png'
+01:35.859  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-4-f125-held_palette.png'
+01:36.031  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-4-f143-base.png'
+01:36.172  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-4-f143-color.png'
+01:36.328  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-4-f143-held_palette.png'
+01:36.500  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-4-f164-base.png'
+01:36.656  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-4-f164-color.png'
+01:36.812  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-4-f164-held_palette.png'
+01:36.984  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-4-f210-base.png'
+01:37.156  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-4-f210-color.png'
+01:37.297  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-4-f210-held_palette.png'
+01:37.500  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-4-f231-base.png'
+01:37.656  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-4-f231-color.png'
+01:37.828  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-4-f231-held_palette.png'
+01:38.015  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-4-f250-base.png'
+01:38.172  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-4-f250-color.png'
+01:38.312  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-fixed-4-f250-held_palette.png'
+01:38.469  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\buffers\parallel_wide-fixed-4-f250.exr'
+01:38.562  reports          | Fluid: Free Mesh complete (0.08s)
+01:38.797  reports          | Fluid: Free Data complete (0.17s)
+01:59.844  reports          | Fluid: Bake Data complete (20.93s)
+02:03.781  reports          | Fluid: Bake Mesh complete (3.87s)
+02:04.000  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-2-4-f129-base.png'
+02:04.125  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-2-4-f129-color.png'
+02:04.281  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-2-4-f129-held_palette.png'
+02:04.437  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-2-4-f140-base.png'
+02:04.594  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-2-4-f140-color.png'
+02:04.765  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-2-4-f140-held_palette.png'
+02:04.937  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-2-4-f147-base.png'
+02:05.094  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-2-4-f147-color.png'
+02:05.250  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-2-4-f147-held_palette.png'
+02:05.437  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-2-4-f157-base.png'
+02:05.594  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-2-4-f157-color.png'
+02:05.750  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-2-4-f157-held_palette.png'
+02:05.906  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-2-4-f168-base.png'
+02:06.047  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-2-4-f168-color.png'
+02:06.187  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-2-4-f168-held_palette.png'
+02:06.359  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\buffers\parallel_wide-step-2-4-f168.exr'
+02:06.422  reports          | Fluid: Free Mesh complete (0.06s)
+02:06.640  reports          | Fluid: Free Data complete (0.16s)
+02:31.375  reports          | Fluid: Bake Data complete (24.61s)
+02:36.562  reports          | Fluid: Bake Mesh complete (5.14s)
+02:36.812  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-4-2-f129-base.png'
+02:36.953  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-4-2-f129-color.png'
+02:37.094  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-4-2-f129-held_palette.png'
+02:37.281  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-4-2-f140-base.png'
+02:37.437  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-4-2-f140-color.png'
+02:37.625  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-4-2-f140-held_palette.png'
+02:37.875  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-4-2-f147-base.png'
+02:38.062  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-4-2-f147-color.png'
+02:38.265  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-4-2-f147-held_palette.png'
+02:38.515  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-4-2-f157-base.png'
+02:38.703  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-4-2-f157-color.png'
+02:38.890  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-4-2-f157-held_palette.png'
+02:39.094  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-4-2-f168-base.png'
+02:39.297  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-4-2-f168-color.png'
+02:39.484  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\parallel_wide-step-4-2-f168-held_palette.png'
+02:39.625  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\buffers\parallel_wide-step-4-2-f168.exr'
+02:39.750  reports          | Fluid: Free Mesh complete (0.10s)
+02:40.047  reports          | Fluid: Free Data complete (0.23s)
+
+Blender quit

@@ -1,0 +1,32 @@
+{
+  "F01": {
+    "parameters": 2973635,
+    "head_parameters": 190851,
+    "mixer_parameters": 66048,
+    "grid": 14,
+    "feature_tensor": [
+      64,
+      256,
+      14,
+      14
+    ],
+    "head_macs": 44634496,
+    "peak_gpu_mib": 871.3544921875,
+    "smoke_seconds_per_step": 0.14480743750027614
+  },
+  "F02": {
+    "parameters": 2973661,
+    "head_parameters": 190877,
+    "mixer_parameters": 66074,
+    "grid": 14,
+    "feature_tensor": [
+      64,
+      256,
+      14,
+      14
+    ],
+    "head_macs": 35127680,
+    "peak_gpu_mib": 875.12060546875,
+    "smoke_seconds_per_step": 0.10908056249991205
+  }
+}

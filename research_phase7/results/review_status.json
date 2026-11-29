@@ -1,0 +1,26 @@
+[
+  {
+    "task": "classification error",
+    "reviewer": "A",
+    "n": 120,
+    "completed": 0
+  },
+  {
+    "task": "classification error",
+    "reviewer": "B",
+    "n": 120,
+    "completed": 0
+  },
+  {
+    "task": "geometry",
+    "reviewer": "A",
+    "n": 48,
+    "completed": 0
+  },
+  {
+    "task": "geometry",
+    "reviewer": "B",
+    "n": 48,
+    "completed": 0
+  }
+]

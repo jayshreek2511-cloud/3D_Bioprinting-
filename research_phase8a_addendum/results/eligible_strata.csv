@@ -1,0 +1,13 @@
+domain,pattern,extrusion_class,eligible_before_dhash
+real,infill,good,153285
+real,infill,over,56373
+real,infill,under,54379
+real,line,good,35200
+real,line,over,12024
+real,line,under,11498
+synthetic,infill,good,12319
+synthetic,infill,over,40897
+synthetic,infill,under,15207
+synthetic,line,good,15144
+synthetic,line,over,50956
+synthetic,line,under,20679

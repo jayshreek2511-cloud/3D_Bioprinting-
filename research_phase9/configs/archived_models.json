@@ -1,0 +1,44 @@
+{
+  "R18": {
+    "phase8c_tag": "R18_b_82001_2000_51_1800",
+    "state_sha256": "8e143f1dfbb36047555e3a38834fb3fb044f64cc955a82cdb71e37f02f543188",
+    "cohorts": {
+      "evaluation": {
+        "source": "archived logits",
+        "csv_sha256": "cdc1d9d7f82da682e81ddb4c4f6c3952fd96532451dcc50217feab17386078be"
+      },
+      "calibration": {
+        "source": "archived logits",
+        "csv_sha256": "49d874811957a5d7baaf92ca9a6b9ca311632888fb2244fb7de0c0a4f64998c4"
+      }
+    }
+  },
+  "Mobile": {
+    "phase8c_tag": "Mobile_b_82001_2000_51_720",
+    "state_sha256": "92afa72f70f281f74a2672767969608040ed43069d1f3b6baf1b31d0643ad97e",
+    "cohorts": {
+      "evaluation": {
+        "source": "archived logits",
+        "csv_sha256": "cedd233c8a65b5db479e332b9643c55b543dbe927d12b2c5c0f75e6cb8079fa8"
+      },
+      "calibration": {
+        "source": "recovered inference",
+        "csv_sha256": "80a0621a4cf0e58f9c60080602d1b84f23c01b330b1e6259fb534854f0543fda"
+      }
+    }
+  },
+  "Swin": {
+    "phase8c_tag": "Swin_a_82001_2000_51_720",
+    "state_sha256": "666adb14a5bc0600c2408689399739f3ee410e290a72fec2ec5bdcdb53ae8908",
+    "cohorts": {
+      "evaluation": {
+        "source": "archived logits",
+        "csv_sha256": "9c2123f59fb96b6d10b12c9445ddbc7f69f71a8f775c038368d0ca75cc259780"
+      },
+      "calibration": {
+        "source": "archived logits",
+        "csv_sha256": "725e4b4cd3e3e8401d3750ba2167546f70754dd304a9771114cbcc4ffca49ef4"
+      }
+    }
+  }
+}

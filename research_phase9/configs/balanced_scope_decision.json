@@ -1,0 +1,6 @@
+{
+  "forecast_balanced_extension_hours": 0.46211250600019416,
+  "note": "A validation-only scope amendment uses the available compute to estimate the balanced scaling trend despite the original 25K validation gap gate.",
+  "allowed": true,
+  "observed_pipeline_hours": 0.8093731879166662
+}

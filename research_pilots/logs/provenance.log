@@ -1,0 +1,3 @@
+{'os': 'Windows-11-10.0.26200-SP0', 'python': '3.12.10', 'cpu_count': 24, 'disk_free_bytes': 805555793920, 'total_ram_bytes': 67922145280, 'available_ram_bytes': 50279387136, 'gpu': 'NVIDIA RTX PRO 4500 Blackwell, 32623 MiB, 596.51', 'cpu_registry': 'HKEY_LOCAL_MACHINE\\HARDWARE\\DESCRIPTION\\System\\CentralProcessor\\0\n    ProcessorNameString    REG_SZ    Intel(R) Xeon(R) 636'}
+G-code extrusion override counts: {95.0: 31, 50.0: 8, 150.0: 8, 25.0: 8, 200.0: 8, 40.0: 1, 170.0: 1, 100.0: 1}
+Filename classes: Counter({'numeric_filenames': 610696, 'other_filenames': 0})

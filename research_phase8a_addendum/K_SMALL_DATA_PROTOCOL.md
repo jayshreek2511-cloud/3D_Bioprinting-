@@ -1,0 +1,15 @@
+# K. Small-data experiment protocol
+
+The primary fits use exactly **2,000 unique task-specific images per arm**, including 1,000 real and 1,000 official synthetic. Each source contains 500 line and 500 infill images. Within each source–pattern cell, nominal classes receive 166 or 167 images. This is a class-balanced mixed-source sample from the official train partition. ImageNet initialization is shared across arms. The training count excludes the 600 validation and 600 calibration labels, which must be disclosed separately. Prior research, external pretraining and evaluation labels are additional information sources.
+
+## Minimal architecture contrasts
+
+| Question | Reference and candidate | What is held fixed |
+| --- | --- | --- |
+| Does finer detail help? | Layer3 branch consuming its native 14 × 14 grid versus the same branch after fixed 2 × 2 pooling to 7 × 7. Both have the same nonlinear per-location processing before mean pooling. | 224 px input, CNN, Layer4 global residual, channel width, active capacity, position convention and schedule. Omit positional embeddings from both resolution-control branches or derive them from the same normalized coordinate encoding. |
+| Does attention help on the same grid? | Four-head self-attention on 14 × 14 versus a static cross-token mixer on the same 14 × 14 tensor, with a matching position table, channel FFN, normalization, residuals, dropout and pooling. | Common CNN, readout, logits head, train IDs, draws and optimizer seeds. Target active head parameters within 5%. Report operation and latency differences separately. |
+| Is a conventional classifier competitive? | Native 224 px ImageNet ResNet18 with GAP and linear classifier. | Same pretrained backbone source, data, exposure and evaluation protocol. Capacity differs and is reported. |
+
+Prepare matched draw manifests for every task-fit subset and optimizer seed. Primary budget is 360 updates at effective batch 64, Adam 0.0003, no online augmentation, and fixed final-update selection. Save validation curves for diagnostics. If validation is used for any tuning, predeclare an equal maximum per arm, log all attempts and freeze every choice before opening the evaluation labels to scoring. Use the separate calibration roster only if temperature scaling or confidence referral is included. Apply identical fitting methods and frozen thresholds on evaluation. Calibration has no role in the primary classification comparison.
+
+Report image-level nominal macro F1 overall and by pattern, per-class F1, Good→Over, defective→Good, and resource cost. Preregister real-infill macro F1 as the primary slice and the **difference of treatment effects in infill versus line** as the test of particular benefit. A gain in infill alone does not establish that interaction. Show the result for every paired seed. Uncertainty reporting keeps optimizer and subset variability separate from paired image-level resampling. Unknown printing-run clustering can invalidate an image-based interval as a population inference.

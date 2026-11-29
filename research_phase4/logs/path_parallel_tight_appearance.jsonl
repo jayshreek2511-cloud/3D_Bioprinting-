@@ -1,0 +1,2 @@
+{"bake": "parallel_tight-step-3-4", "seconds": 25.58733199999915, "results": [["FINISHED"], ["FINISHED"]], "path_length": 188.0, "end": 248, "points": [[-29, -7, 0], [29, -7, 0], [29, 0, 0], [-29, 0, 0], [-29, 7, 0], [29, 7, 0]]}
+{"bake": "parallel_tight-step-3-4", "frame": 158, "status": "cryptomatte", "path": "simulation/buffers/parallel_tight-step-3-4-f158.exr", "image_id": "parallel_tight-step-3-4-f158-base"}

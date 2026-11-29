@@ -1,0 +1,97 @@
+[
+  {
+    "image_id": "p5-arc-fixed-2-f123-base",
+    "iou": 0.9440267335004177,
+    "accepted": true
+  },
+  {
+    "image_id": "p5-arc-fixed-3-f123-base",
+    "iou": 0.9529972752043597,
+    "accepted": true
+  },
+  {
+    "image_id": "p5-arc-fixed-4-f123-base",
+    "iou": 0.9695982627578719,
+    "accepted": true
+  },
+  {
+    "image_id": "p5-arc-step-2-4-f094-base",
+    "iou": 0.9649052037111738,
+    "accepted": true
+  },
+  {
+    "image_id": "p5-arc-step-4-2-f094-base",
+    "iou": 0.9637850467289719,
+    "accepted": true
+  },
+  {
+    "image_id": "p5-parallel_tight-fixed-2-f240-base",
+    "iou": 0.9725016767270288,
+    "accepted": true
+  },
+  {
+    "image_id": "p5-parallel_tight-fixed-3-f240-base",
+    "iou": 0.9464017991004497,
+    "accepted": true
+  },
+  {
+    "image_id": "p5-parallel_tight-fixed-4-f240-base",
+    "iou": 0.9934946656258131,
+    "accepted": true
+  },
+  {
+    "image_id": "p5-parallel_tight-step-2-4-f163-base",
+    "iou": 0.9874291348286911,
+    "accepted": true
+  },
+  {
+    "image_id": "p5-parallel_tight-step-4-2-f163-base",
+    "iou": 0.9773882113821138,
+    "accepted": true
+  },
+  {
+    "image_id": "p5-parallel_wide-fixed-2-f257-base",
+    "iou": 0.9507936507936507,
+    "accepted": true
+  },
+  {
+    "image_id": "p5-parallel_wide-fixed-3-f257-base",
+    "iou": 0.9683794466403162,
+    "accepted": true
+  },
+  {
+    "image_id": "p5-parallel_wide-fixed-4-f257-base",
+    "iou": 0.9699579411175646,
+    "accepted": true
+  },
+  {
+    "image_id": "p5-parallel_wide-step-2-4-f172-base",
+    "iou": 0.9705963176696895,
+    "accepted": true
+  },
+  {
+    "image_id": "p5-straight-fixed-2-f105-base",
+    "iou": 0.9498767460969597,
+    "accepted": true
+  },
+  {
+    "image_id": "p5-straight-fixed-3-f105-base",
+    "iou": 0.9510905485789821,
+    "accepted": true
+  },
+  {
+    "image_id": "p5-straight-fixed-4-f105-base",
+    "iou": 0.9656340755082284,
+    "accepted": true
+  },
+  {
+    "image_id": "p5-straight-step-2-4-f084-base",
+    "iou": 0.9689092762487258,
+    "accepted": true
+  },
+  {
+    "image_id": "p5-straight-step-4-2-f084-base",
+    "iou": 0.9521056977704376,
+    "accepted": true
+  }
+]

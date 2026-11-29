@@ -1,0 +1,7 @@
+Calibrated decision thresholds for 65 model runs
+Independent optical checks complete: 9 models
+Traceback (most recent call last):
+  File "<LOCAL_WORKSPACE>\research_phase5\scripts\aggregate.py", line 40, in <module>
+    assert expected['scores']['real']==z[i]['scores']['real']
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

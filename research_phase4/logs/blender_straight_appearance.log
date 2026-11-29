@@ -1,0 +1,24 @@
+00:01.984  blend            | Read blend: "<LOCAL_WORKSPACE>\research_phase4\simulation\working.blend"
+00:12.406  reports          | Fluid: Bake Data complete (10.06s)
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+00:13.906  reports          | Fluid: Bake Mesh complete (1.46s)
+00:14.297  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\straight-step-3-4-f048-base.png'
+00:14.422  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\straight-step-3-4-f048-color.png'
+00:14.547  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\straight-step-3-4-f048-held_palette.png'
+00:14.688  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\straight-step-3-4-f059-base.png'
+00:14.813  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\straight-step-3-4-f059-color.png'
+00:14.938  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\straight-step-3-4-f059-held_palette.png'
+00:15.094  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\straight-step-3-4-f066-base.png'
+00:15.234  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\straight-step-3-4-f066-color.png'
+00:15.359  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\straight-step-3-4-f066-held_palette.png'
+00:15.516  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\straight-step-3-4-f076-base.png'
+00:15.656  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\straight-step-3-4-f076-color.png'
+00:15.781  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\straight-step-3-4-f076-held_palette.png'
+00:15.938  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\straight-step-3-4-f087-base.png'
+00:16.078  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\straight-step-3-4-f087-color.png'
+00:16.219  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\renders\straight-step-3-4-f087-held_palette.png'
+00:16.344  render           | Saved: '<LOCAL_WORKSPACE>\research_phase4\simulation\buffers\straight-step-3-4-f087.exr'
+00:16.391  reports          | Fluid: Free Mesh complete (0.04s)
+00:16.531  reports          | Fluid: Free Data complete (0.07s)
+
+Blender quit

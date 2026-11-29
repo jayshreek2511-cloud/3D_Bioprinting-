@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "<LOCAL_WORKSPACE>\research_phase9\scripts\budget.py", line 83, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "<LOCAL_WORKSPACE>\research_phase9\scripts\budget.py", line 64, in main
+    opt=torch.optim.AdamW(m.parameters(),**HP[REC[a]],fused=True)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: AdamW.__init__() got an unexpected keyword argument 'wd'

@@ -1,0 +1,4 @@
+Model,Defective → Good,True defective N,Good → defective,True Good N
+Swin_51,1586,66694,3359,55686
+R18_51,1801,66694,3919,55686
+Mobile_51,1513,66694,3867,55686

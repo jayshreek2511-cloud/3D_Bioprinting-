@@ -1,0 +1,12 @@
+{
+  "python": "3.12.10",
+  "os": "Windows-11-10.0.26200-SP0",
+  "torch": "2.11.0+cu128",
+  "torchvision": "0.26.0+cu128",
+  "cuda_runtime": "12.8",
+  "device": "NVIDIA RTX PRO 4500 Blackwell",
+  "device_memory_bytes": 34207236096,
+  "disk_free_bytes": 800493121536,
+  "cumulative_model_run_seconds": 126.06845270000122,
+  "note": "Summed measured pipeline wall time across model runs, not device utilization. Some runs overlapped."
+}

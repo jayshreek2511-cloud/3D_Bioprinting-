@@ -1,0 +1,14 @@
+{
+  "python": "3.12.10",
+  "os": "Windows-11-10.0.26200-SP0",
+  "torch": "2.11.0+cu128",
+  "torchvision": "0.26.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA RTX PRO 4500 Blackwell",
+  "gpu_memory": 34207236096,
+  "disk_free": 779316928512,
+  "official_manifest_sha256": "188c2505fa28f59a85fd152c9c809fae4a20f4f1c88bce52bf90adcfaf431883",
+  "summed_training_pipeline_seconds": 2048.0488273999963,
+  "max_gpu_hours": 24,
+  "official_test_used": false
+}

@@ -1,0 +1,1 @@
+{"bake_id": "A-visibility", "scales": [3.0], "anchor": null, "configuration": "A", "flip_ratio": 0.9700000286102295, "seconds": 71.27224050000041, "data": ["FINISHED"], "mesh": ["FINISHED"], "initial": {"flip_ratio": 0.8999999761581421, "resolution": 50, "engine": "BLENDER_EEVEE"}, "cache_bytes": 140101250}
