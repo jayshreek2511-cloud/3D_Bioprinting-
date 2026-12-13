@@ -51,7 +51,7 @@ The [editorial research paper](paper/FINAL_REVISED_RESEARCH_PAPER.pdf) is also a
 
 ## Model availability and inference
 
-The frozen official-test checkpoint is `Swin_full_51_s7512.pt`. Model download is pending confirmation of the upstream pretrained-weight redistribution terms. If you have an authorized local copy, follow the [checksum and inference instructions](docs/model.md) to classify a native 224 × 224 RGB image.
+The frozen official-test checkpoint is `Swin_full_51_s7512.pt`. Authorized collaborators can download it through Git LFS. Follow the [download, checksum, and inference instructions](docs/model.md) to classify a native 224 × 224 RGB image.
 
 ## Citation and provenance
 
