@@ -1,0 +1,353 @@
+[
+  {
+    "seed": 151,
+    "method": "mobilenet_standalone_frozen_features",
+    "group": "all",
+    "n": 2000,
+    "accuracy": 0.8605,
+    "macro_f1": 0.8571450503769439,
+    "balanced_accuracy": 0.8605209407308357,
+    "precision": [
+      0.8754646840148699,
+      0.8143036386449184,
+      0.9037593984962407
+    ],
+    "recall": [
+      0.7061469265367316,
+      0.9730134932533733,
+      0.9024024024024024
+    ],
+    "confusion": [
+      [
+        471,
+        136,
+        60
+      ],
+      [
+        14,
+        649,
+        4
+      ],
+      [
+        53,
+        12,
+        601
+      ]
+    ],
+    "trainable_parameters": 1233923,
+    "total_parameters": 4205875,
+    "updates": 100
+  },
+  {
+    "seed": 151,
+    "method": "mobilenet_standalone_frozen_features",
+    "group": "line",
+    "n": 1000,
+    "accuracy": 0.908,
+    "macro_f1": 0.9069176004850975,
+    "balanced_accuracy": 0.9081027134919349,
+    "precision": [
+      0.911864406779661,
+      0.8560411311053985,
+      0.9683544303797469
+    ],
+    "recall": [
+      0.8053892215568862,
+      1.0,
+      0.918918918918919
+    ],
+    "confusion": [
+      [
+        269,
+        55,
+        10
+      ],
+      [
+        0,
+        333,
+        0
+      ],
+      [
+        26,
+        1,
+        306
+      ]
+    ],
+    "trainable_parameters": 1233923,
+    "total_parameters": 4205875,
+    "updates": 100
+  },
+  {
+    "seed": 151,
+    "method": "mobilenet_standalone_frozen_features",
+    "group": "infill",
+    "n": 1000,
+    "accuracy": 0.813,
+    "macro_f1": 0.8060811832494729,
+    "balanced_accuracy": 0.8128667589745434,
+    "precision": [
+      0.831275720164609,
+      0.7745098039215687,
+      0.8452722063037249
+    ],
+    "recall": [
+      0.6066066066066066,
+      0.9461077844311377,
+      0.8858858858858859
+    ],
+    "confusion": [
+      [
+        202,
+        81,
+        50
+      ],
+      [
+        14,
+        316,
+        4
+      ],
+      [
+        27,
+        11,
+        295
+      ]
+    ],
+    "trainable_parameters": 1233923,
+    "total_parameters": 4205875,
+    "updates": 100
+  },
+  {
+    "seed": 152,
+    "method": "mobilenet_standalone_frozen_features",
+    "group": "all",
+    "n": 2000,
+    "accuracy": 0.8955,
+    "macro_f1": 0.8964700577200576,
+    "balanced_accuracy": 0.8954876915896407,
+    "precision": [
+      0.8144611186903138,
+      0.9402756508422665,
+      0.9446254071661238
+    ],
+    "recall": [
+      0.8950524737631185,
+      0.9205397301349325,
+      0.8708708708708709
+    ],
+    "confusion": [
+      [
+        597,
+        36,
+        34
+      ],
+      [
+        53,
+        614,
+        0
+      ],
+      [
+        83,
+        3,
+        580
+      ]
+    ],
+    "trainable_parameters": 1233923,
+    "total_parameters": 4205875,
+    "updates": 100
+  },
+  {
+    "seed": 152,
+    "method": "mobilenet_standalone_frozen_features",
+    "group": "line",
+    "n": 1000,
+    "accuracy": 0.944,
+    "macro_f1": 0.9442691138343312,
+    "balanced_accuracy": 0.9439948930966895,
+    "precision": [
+      0.8904494382022472,
+      0.972972972972973,
+      0.9742765273311897
+    ],
+    "recall": [
+      0.9491017964071856,
+      0.972972972972973,
+      0.9099099099099099
+    ],
+    "confusion": [
+      [
+        317,
+        9,
+        8
+      ],
+      [
+        9,
+        324,
+        0
+      ],
+      [
+        30,
+        0,
+        303
+      ]
+    ],
+    "trainable_parameters": 1233923,
+    "total_parameters": 4205875,
+    "updates": 100
+  },
+  {
+    "seed": 152,
+    "method": "mobilenet_standalone_frozen_features",
+    "group": "infill",
+    "n": 1000,
+    "accuracy": 0.847,
+    "macro_f1": 0.8488839098871109,
+    "balanced_accuracy": 0.8469787152421883,
+    "precision": [
+      0.7427055702917772,
+      0.90625,
+      0.9141914191419142
+    ],
+    "recall": [
+      0.8408408408408409,
+      0.8682634730538922,
+      0.8318318318318318
+    ],
+    "confusion": [
+      [
+        280,
+        27,
+        26
+      ],
+      [
+        44,
+        290,
+        0
+      ],
+      [
+        53,
+        3,
+        277
+      ]
+    ],
+    "trainable_parameters": 1233923,
+    "total_parameters": 4205875,
+    "updates": 100
+  },
+  {
+    "seed": 153,
+    "method": "mobilenet_standalone_frozen_features",
+    "group": "all",
+    "n": 2000,
+    "accuracy": 0.903,
+    "macro_f1": 0.9034073738161297,
+    "balanced_accuracy": 0.9029936983460222,
+    "precision": [
+      0.8461538461538461,
+      0.9322289156626506,
+      0.9353312302839116
+    ],
+    "recall": [
+      0.8905547226386806,
+      0.9280359820089955,
+      0.8903903903903904
+    ],
+    "confusion": [
+      [
+        594,
+        36,
+        37
+      ],
+      [
+        44,
+        619,
+        4
+      ],
+      [
+        64,
+        9,
+        593
+      ]
+    ],
+    "trainable_parameters": 1233923,
+    "total_parameters": 4205875,
+    "updates": 100
+  },
+  {
+    "seed": 153,
+    "method": "mobilenet_standalone_frozen_features",
+    "group": "line",
+    "n": 1000,
+    "accuracy": 0.948,
+    "macro_f1": 0.9481833732688423,
+    "balanced_accuracy": 0.9480048911186637,
+    "precision": [
+      0.9156976744186046,
+      0.9811912225705329,
+      0.9495548961424333
+    ],
+    "recall": [
+      0.9431137724550899,
+      0.93993993993994,
+      0.960960960960961
+    ],
+    "confusion": [
+      [
+        315,
+        6,
+        13
+      ],
+      [
+        16,
+        313,
+        4
+      ],
+      [
+        13,
+        0,
+        320
+      ]
+    ],
+    "trainable_parameters": 1233923,
+    "total_parameters": 4205875,
+    "updates": 100
+  },
+  {
+    "seed": 153,
+    "method": "mobilenet_standalone_frozen_features",
+    "group": "infill",
+    "n": 1000,
+    "accuracy": 0.858,
+    "macro_f1": 0.8585058236422611,
+    "balanced_accuracy": 0.8579417741094387,
+    "precision": [
+      0.7793296089385475,
+      0.8869565217391304,
+      0.9191919191919192
+    ],
+    "recall": [
+      0.8378378378378378,
+      0.9161676646706587,
+      0.8198198198198198
+    ],
+    "confusion": [
+      [
+        279,
+        30,
+        24
+      ],
+      [
+        28,
+        306,
+        0
+      ],
+      [
+        51,
+        9,
+        273
+      ]
+    ],
+    "trainable_parameters": 1233923,
+    "total_parameters": 4205875,
+    "updates": 100
+  }
+]

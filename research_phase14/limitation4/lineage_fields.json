@@ -1,0 +1,27 @@
+{
+  "printing_run_id": {
+    "nonempty": 0,
+    "examples": [
+      "unknown"
+    ]
+  },
+  "augmentation_directory": {
+    "nonempty": 122380,
+    "examples": [
+      "augmented_directory"
+    ]
+  },
+  "relative_path": {
+    "nonempty": 122380,
+    "examples": [
+      "real_data/augmented_real_infill/test/good/0.jpg",
+      "real_data/augmented_real_infill/test/good/1.jpg",
+      "real_data/augmented_real_infill/test/good/10.jpg",
+      "real_data/augmented_real_infill/test/good/100.jpg",
+      "real_data/augmented_real_infill/test/good/1000.jpg",
+      "real_data/augmented_real_infill/test/good/10000.jpg",
+      "real_data/augmented_real_infill/test/good/10001.jpg",
+      "real_data/augmented_real_infill/test/good/10002.jpg"
+    ]
+  }
+}

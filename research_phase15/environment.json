@@ -1,0 +1,19 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.11.0+cu128",
+  "torchvision": "0.26.0+cu128",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1",
+  "matplotlib": "3.11.2",
+  "pillow": "13.0.0",
+  "cuda_runtime": "12.8",
+  "cuda_available": true,
+  "gpu": "NVIDIA RTX PRO 4500 Blackwell",
+  "gpu_memory_bytes": 34207236096,
+  "disk_free_bytes": 481253056512,
+  "git_status": "",
+  "gpu_snapshot": "NVIDIA RTX PRO 4500 Blackwell, 597.21, 32623 MiB, 906 MiB, 0 %",
+  "note": "GPU utilization and memory are a post-run snapshot, not peak training measurements."
+}

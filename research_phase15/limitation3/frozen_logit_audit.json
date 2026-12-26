@@ -1,0 +1,24 @@
+{
+  "calibration": {
+    "n": 600,
+    "ids_match": true,
+    "labels_match": true,
+    "logit_shape": [
+      600,
+      3
+    ],
+    "logit_sha256": "b2574ab92c561455669e218088b55f0303efcad4254b205ed951d443d6d35779",
+    "manifest_sha256": "ef8f255d91222fc67046335847110d14416a4e930430ef69a7e6ca27b93c8283"
+  },
+  "evaluation": {
+    "n": 2000,
+    "ids_match": true,
+    "labels_match": true,
+    "logit_shape": [
+      2000,
+      3
+    ],
+    "logit_sha256": "f15cfe74a19c0da5b04a45a25b853070a3b316a7197d7f80f983d2a010972b4e",
+    "manifest_sha256": "ac233a06ba3630ce7638db1b88350c12be108b7026911e19b0625951c9dc2740"
+  }
+}

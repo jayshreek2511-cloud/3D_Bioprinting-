@@ -1,0 +1,15 @@
+{
+  "seed": 1504,
+  "training": 500,
+  "development": 120,
+  "optimization_seeds": [
+    151,
+    152,
+    153
+  ],
+  "updates": 50,
+  "batch": 16,
+  "lr": 0.001,
+  "latency": "resident inputs, synchronized batch 1, 10 warmups and 30 repetitions",
+  "seconds": 18.444980699990992
+}

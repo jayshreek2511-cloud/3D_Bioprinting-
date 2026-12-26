@@ -1,0 +1,18 @@
+{
+  "seed": 1501,
+  "temperature": 1.2481441564563893,
+  "calibration_n": 600,
+  "temperature_n": 300,
+  "threshold_conformal_n": 300,
+  "development_n": 2000,
+  "ece": "10 equal-width top-label bins",
+  "conformal": "1 minus true-class probability, finite-sample higher order statistic",
+  "threshold": "calibration quantile higher; inclusive ties",
+  "class_order": [
+    "good",
+    "under",
+    "over"
+  ],
+  "source": "Phase 10 frozen seed-51 logits",
+  "assumptions": "Exchangeability required for finite-sample marginal coverage; class conditional requires within-class exchangeability. Development distribution shift can break guarantees."
+}

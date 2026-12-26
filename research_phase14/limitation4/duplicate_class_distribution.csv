@@ -1,0 +1,5 @@
+domain,label,count
+real,good,22
+real,over,4
+synthetic,over,14
+synthetic,under,50

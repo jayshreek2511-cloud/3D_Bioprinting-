@@ -1,0 +1,7 @@
+{
+  "seed": 1403,
+  "train_reference": 2048,
+  "development_queries": 256,
+  "method": "Exact cosine on pooled frozen Swin features and 64-bit dHash against sampled fit roster; quartiles are descriptive, ties may straddle bins. No official test queries.",
+  "device": "cuda"
+}

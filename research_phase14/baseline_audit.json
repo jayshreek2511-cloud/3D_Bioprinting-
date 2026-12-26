@@ -1,0 +1,78 @@
+{
+  "primary": "Swin_51",
+  "checkpoint_sha256": "ede3049c27585dc9b59c38b76b5f085d9c6efaec6909126c406d54eab9158f03",
+  "fit_rows": 480725,
+  "test_rows": 122380,
+  "metrics": {
+    "n": 122380,
+    "accuracy": 0.9537506128452361,
+    "macro_f1": 0.9524016033871489,
+    "balanced_accuracy": 0.9551151488151041,
+    "precision": [
+      0.9705822343405116,
+      0.9371838279227246,
+      0.9424150177574835
+    ],
+    "recall": [
+      0.9396796322235391,
+      0.9525506072874494,
+      0.973115206934324
+    ],
+    "f1": [
+      0.9548809751913795,
+      0.9448047384800723,
+      0.9575190964899949
+    ],
+    "confusion": [
+      [
+        52327,
+        1138,
+        2221
+      ],
+      [
+        896,
+        23528,
+        276
+      ],
+      [
+        690,
+        439,
+        40865
+      ]
+    ],
+    "strata": {
+      "real/infill/good": 38831,
+      "real/infill/over": 14865,
+      "real/infill/under": 13219,
+      "real/line/good": 9047,
+      "real/line/over": 3255,
+      "real/line/under": 3157,
+      "synthetic/infill/good": 3971,
+      "synthetic/infill/over": 10141,
+      "synthetic/infill/under": 3571,
+      "synthetic/line/good": 3837,
+      "synthetic/line/over": 13733,
+      "synthetic/line/under": 4753
+    },
+    "class_metrics": {
+      "good": {
+        "precision": 0.9705822343405116,
+        "recall": 0.9396796322235391,
+        "f1": 0.9548809751913795
+      },
+      "under": {
+        "precision": 0.9371838279227246,
+        "recall": 0.9525506072874494,
+        "f1": 0.9448047384800723
+      },
+      "over": {
+        "precision": 0.9424150177574835,
+        "recall": 0.973115206934324,
+        "f1": 0.9575190964899949
+      }
+    }
+  },
+  "protocol": "Frozen official evaluation replay only; no selection",
+  "seed": 1401,
+  "bootstrap": "2000 unstratified image-level multinomial draws; conditional on frozen predictions"
+}

@@ -1,0 +1,82 @@
+{
+  "mobile_weight_sha256": "8738ca797c879b547d18bbd15da5736ff2557b2036a9af72225393ca61759a04",
+  "swin_weight_sha256": "704ceda373461b0a224fcdddd75cd2a5e9f8064512ed47adbddef7f343fd147b",
+  "checkpoint_loading": "strict, no missing or unexpected keys",
+  "mobile_feature_shape": [
+    2,
+    960,
+    7,
+    7
+  ],
+  "mobile_feature_parameters": 2971952,
+  "swin_first_stage_parameters": 224694,
+  "projection": "960 to 96 for Swin blocks; 960 to 128 for mixer",
+  "position": "Learned positional embeddings in new mixer; relative position bias in original Swin blocks",
+  "forward_gradient_tests": [
+    {
+      "kind": "static",
+      "grid": 4,
+      "input": [
+        2,
+        960,
+        7,
+        7
+      ],
+      "output": [
+        2,
+        3
+      ],
+      "parameters": 257924,
+      "gradient_finite": true
+    },
+    {
+      "kind": "attention",
+      "grid": 4,
+      "input": [
+        2,
+        960,
+        7,
+        7
+      ],
+      "output": [
+        2,
+        3
+      ],
+      "parameters": 257923,
+      "gradient_finite": true
+    },
+    {
+      "kind": "static",
+      "grid": 7,
+      "input": [
+        2,
+        960,
+        7,
+        7
+      ],
+      "output": [
+        2,
+        3
+      ],
+      "parameters": 262181,
+      "gradient_finite": true
+    },
+    {
+      "kind": "attention",
+      "grid": 7,
+      "input": [
+        2,
+        960,
+        7,
+        7
+      ],
+      "output": [
+        2,
+        3
+      ],
+      "parameters": 262147,
+      "gradient_finite": true
+    }
+  ],
+  "warning": "Phase 13 implementation not found; new implementations are separate."
+}

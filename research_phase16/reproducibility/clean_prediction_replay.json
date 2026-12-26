@@ -1,0 +1,32 @@
+[
+  {
+    "model": "Swin_51",
+    "n": 120,
+    "prediction_agreement": 1.0,
+    "disagreements": 0,
+    "max_logit_difference": 0.5189857482910156,
+    "new_f1": 0.9834311001337861,
+    "saved_panel_f1": 0.9834311001337861,
+    "precision_note": "New FP32 versus archived evaluation precision and batch protocol"
+  },
+  {
+    "model": "Mobile_51",
+    "n": 120,
+    "prediction_agreement": 1.0,
+    "disagreements": 0,
+    "max_logit_difference": 0.7894449234008789,
+    "new_f1": 0.9833333333333334,
+    "saved_panel_f1": 0.9833333333333334,
+    "precision_note": "New FP32 versus archived evaluation precision and batch protocol"
+  },
+  {
+    "model": "R18_51",
+    "n": 120,
+    "prediction_agreement": 1.0,
+    "disagreements": 0,
+    "max_logit_difference": 0.14485692977905273,
+    "new_f1": 0.9749960931395529,
+    "saved_panel_f1": 0.9749960931395529,
+    "precision_note": "New FP32 versus archived evaluation precision and batch protocol"
+  }
+]

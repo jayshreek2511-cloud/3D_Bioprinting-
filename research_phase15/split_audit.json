@@ -1,0 +1,75 @@
+{
+  "seed": 1502,
+  "partitions": {
+    "real_fit": {
+      "n": 2000,
+      "strata": {
+        "real/infill/good": 334,
+        "real/infill/over": 334,
+        "real/infill/under": 333,
+        "real/line/good": 333,
+        "real/line/over": 333,
+        "real/line/under": 333
+      }
+    },
+    "synthetic_fit": {
+      "n": 1000,
+      "strata": {
+        "synthetic/infill/good": 167,
+        "synthetic/infill/over": 167,
+        "synthetic/infill/under": 167,
+        "synthetic/line/good": 167,
+        "synthetic/line/over": 166,
+        "synthetic/line/under": 166
+      }
+    },
+    "synthetic_dev": {
+      "n": 600,
+      "strata": {
+        "synthetic/infill/good": 100,
+        "synthetic/infill/over": 100,
+        "synthetic/infill/under": 100,
+        "synthetic/line/good": 100,
+        "synthetic/line/over": 100,
+        "synthetic/line/under": 100
+      }
+    },
+    "validation": {
+      "n": 600,
+      "strata": {
+        "real/line/good": 100,
+        "real/line/under": 100,
+        "real/line/over": 100,
+        "real/infill/under": 100,
+        "real/infill/over": 100,
+        "real/infill/good": 100
+      }
+    },
+    "calibration": {
+      "n": 600,
+      "strata": {
+        "real/line/good": 100,
+        "real/line/under": 100,
+        "real/line/over": 100,
+        "real/infill/under": 100,
+        "real/infill/over": 100,
+        "real/infill/good": 100
+      }
+    },
+    "evaluation": {
+      "n": 2000,
+      "strata": {
+        "real/line/good": 334,
+        "real/line/under": 333,
+        "real/line/over": 333,
+        "real/infill/under": 334,
+        "real/infill/over": 333,
+        "real/infill/good": 333
+      }
+    }
+  },
+  "official_previously_examined": true,
+  "official_used_for_selection": false,
+  "exact_overlap": 0,
+  "perceptual": "Existing Phase 11 dHash distances cover official test only; no verified run IDs. Development splits can share near duplicates."
+}

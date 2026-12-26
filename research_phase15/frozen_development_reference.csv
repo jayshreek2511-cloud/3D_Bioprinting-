@@ -1,0 +1,4 @@
+model,protocol,n,accuracy,macro_f1,balanced_accuracy
+Swin,"Frozen full mixed fit, 7512 updates; unmatched to new heads",2000,0.9895,0.9895219108359955,0.9894984939962451
+Mobile,"Frozen full mixed fit, 7512 updates; unmatched to new heads",2000,0.987,0.9869962383801011,0.9869982426204316
+R18,"Frozen full mixed fit, 7512 updates; unmatched to new heads",2000,0.9765,0.9764997087338388,0.9764982373678026

@@ -1,0 +1,347 @@
+{
+  "released": {
+    "n": 122380,
+    "accuracy": 0.9537506128452361,
+    "macro_f1": 0.9524016033871489,
+    "balanced_accuracy": 0.9551151488151041,
+    "precision": [
+      0.9705822343405116,
+      0.9371838279227246,
+      0.9424150177574835
+    ],
+    "recall": [
+      0.9396796322235391,
+      0.9525506072874494,
+      0.973115206934324
+    ],
+    "f1": [
+      0.9548809751913795,
+      0.9448047384800723,
+      0.9575190964899949
+    ],
+    "confusion": [
+      [
+        52327,
+        1138,
+        2221
+      ],
+      [
+        896,
+        23528,
+        276
+      ],
+      [
+        690,
+        439,
+        40865
+      ]
+    ],
+    "strata": {
+      "real/infill/good": 38831,
+      "real/infill/over": 14865,
+      "real/infill/under": 13219,
+      "real/line/good": 9047,
+      "real/line/over": 3255,
+      "real/line/under": 3157,
+      "synthetic/infill/good": 3971,
+      "synthetic/infill/over": 10141,
+      "synthetic/infill/under": 3571,
+      "synthetic/line/good": 3837,
+      "synthetic/line/over": 13733,
+      "synthetic/line/under": 4753
+    },
+    "class_metrics": {
+      "good": {
+        "precision": 0.9705822343405116,
+        "recall": 0.9396796322235391,
+        "f1": 0.9548809751913795
+      },
+      "under": {
+        "precision": 0.9371838279227246,
+        "recall": 0.9525506072874494,
+        "f1": 0.9448047384800723
+      },
+      "over": {
+        "precision": 0.9424150177574835,
+        "recall": 0.973115206934324,
+        "f1": 0.9575190964899949
+      }
+    }
+  },
+  "exact_filtered": {
+    "n": 122290,
+    "accuracy": 0.9537165753536675,
+    "macro_f1": 0.9523525730398963,
+    "balanced_accuracy": 0.9550712770804489,
+    "precision": [
+      0.9705702250839657,
+      0.9370584713630014,
+      0.942391103728313
+    ],
+    "recall": [
+      0.9396557918942224,
+      0.9524543610547668,
+      0.9731036782923576
+    ],
+    "f1": [
+      0.9548628542741089,
+      0.944693692787446,
+      0.9575011720581341
+    ],
+    "confusion": [
+      [
+        52305,
+        1138,
+        2221
+      ],
+      [
+        896,
+        23478,
+        276
+      ],
+      [
+        690,
+        439,
+        40847
+      ]
+    ],
+    "strata": {
+      "real/infill/good": 38815,
+      "real/infill/over": 14861,
+      "real/infill/under": 13219,
+      "real/line/good": 9041,
+      "real/line/over": 3255,
+      "real/line/under": 3157,
+      "synthetic/infill/good": 3971,
+      "synthetic/infill/over": 10139,
+      "synthetic/infill/under": 3569,
+      "synthetic/line/good": 3837,
+      "synthetic/line/over": 13721,
+      "synthetic/line/under": 4705
+    },
+    "class_metrics": {
+      "good": {
+        "precision": 0.9705702250839657,
+        "recall": 0.9396557918942224,
+        "f1": 0.9548628542741089
+      },
+      "under": {
+        "precision": 0.9370584713630014,
+        "recall": 0.9524543610547668,
+        "f1": 0.944693692787446
+      },
+      "over": {
+        "precision": 0.942391103728313,
+        "recall": 0.9731036782923576,
+        "f1": 0.9575011720581341
+      }
+    }
+  },
+  "dhash_gt_3": {
+    "n": 36944,
+    "accuracy": 0.9442399307059333,
+    "macro_f1": 0.9447606719877756,
+    "balanced_accuracy": 0.9452550164546993,
+    "precision": [
+      0.9537001607101859,
+      0.9514342516330588,
+      0.9292474087426769
+    ],
+    "recall": [
+      0.9159194473026606,
+      0.9511641113003975,
+      0.9686814907610398
+    ],
+    "f1": [
+      0.9344280733325835,
+      0.9512991622887974,
+      0.9485547803419458
+    ],
+    "confusion": [
+      [
+        12462,
+        385,
+        759
+      ],
+      [
+        333,
+        10050,
+        183
+      ],
+      [
+        272,
+        128,
+        12372
+      ]
+    ],
+    "strata": {
+      "real/infill/good": 10213,
+      "real/infill/over": 4663,
+      "real/infill/under": 7638,
+      "real/line/good": 1780,
+      "real/line/over": 1308,
+      "real/line/under": 786,
+      "synthetic/infill/good": 1069,
+      "synthetic/infill/over": 3273,
+      "synthetic/infill/under": 1222,
+      "synthetic/line/good": 544,
+      "synthetic/line/over": 3528,
+      "synthetic/line/under": 920
+    },
+    "class_metrics": {
+      "good": {
+        "precision": 0.9537001607101859,
+        "recall": 0.9159194473026606,
+        "f1": 0.9344280733325835
+      },
+      "under": {
+        "precision": 0.9514342516330588,
+        "recall": 0.9511641113003975,
+        "f1": 0.9512991622887974
+      },
+      "over": {
+        "precision": 0.9292474087426769,
+        "recall": 0.9686814907610398,
+        "f1": 0.9485547803419458
+      }
+    }
+  },
+  "dhash_gt_4": {
+    "n": 22686,
+    "accuracy": 0.9405800934497046,
+    "macro_f1": 0.9408390810823809,
+    "balanced_accuracy": 0.9407588957030786,
+    "precision": [
+      0.9465608465608466,
+      0.952982662356744,
+      0.925
+    ],
+    "recall": [
+      0.9080065981474432,
+      0.946584938704028,
+      0.9676851502577644
+    ],
+    "f1": [
+      0.9268829739006541,
+      0.9497730267974813,
+      0.9458612425490076
+    ],
+    "confusion": [
+      [
+        7156,
+        244,
+        481
+      ],
+      [
+        223,
+        6486,
+        143
+      ],
+      [
+        181,
+        76,
+        7696
+      ]
+    ],
+    "strata": {
+      "real/infill/good": 6037,
+      "real/infill/over": 2730,
+      "real/infill/under": 5100,
+      "real/line/good": 768,
+      "real/line/over": 683,
+      "real/line/under": 329,
+      "synthetic/infill/good": 709,
+      "synthetic/infill/over": 2145,
+      "synthetic/infill/under": 810,
+      "synthetic/line/good": 367,
+      "synthetic/line/over": 2395,
+      "synthetic/line/under": 613
+    },
+    "class_metrics": {
+      "good": {
+        "precision": 0.9465608465608466,
+        "recall": 0.9080065981474432,
+        "f1": 0.9268829739006541
+      },
+      "under": {
+        "precision": 0.952982662356744,
+        "recall": 0.946584938704028,
+        "f1": 0.9497730267974813
+      },
+      "over": {
+        "precision": 0.925,
+        "recall": 0.9676851502577644,
+        "f1": 0.9458612425490076
+      }
+    }
+  },
+  "dhash_gt_6": {
+    "n": 6839,
+    "accuracy": 0.9355168884339816,
+    "macro_f1": 0.935399515781059,
+    "balanced_accuracy": 0.9350951311437705,
+    "precision": [
+      0.9352617079889807,
+      0.9593533487297922,
+      0.9150641025641025
+    ],
+    "recall": [
+      0.8981481481481481,
+      0.9376975169300226,
+      0.969439728353141
+    ],
+    "f1": [
+      0.9163292847503374,
+      0.9484018264840183,
+      0.9414674361088211
+    ],
+    "confusion": [
+      [
+        2037,
+        70,
+        161
+      ],
+      [
+        87,
+        2077,
+        51
+      ],
+      [
+        54,
+        18,
+        2284
+      ]
+    ],
+    "strata": {
+      "real/infill/good": 1817,
+      "real/infill/over": 792,
+      "real/infill/under": 1733,
+      "real/line/good": 93,
+      "real/line/over": 89,
+      "real/line/under": 24,
+      "synthetic/infill/good": 231,
+      "synthetic/infill/over": 672,
+      "synthetic/infill/under": 239,
+      "synthetic/line/good": 127,
+      "synthetic/line/over": 803,
+      "synthetic/line/under": 219
+    },
+    "class_metrics": {
+      "good": {
+        "precision": 0.9352617079889807,
+        "recall": 0.8981481481481481,
+        "f1": 0.9163292847503374
+      },
+      "under": {
+        "precision": 0.9593533487297922,
+        "recall": 0.9376975169300226,
+        "f1": 0.9484018264840183
+      },
+      "over": {
+        "precision": 0.9150641025641025,
+        "recall": 0.969439728353141,
+        "f1": 0.9414674361088211
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "official": {
+    "status": "exact recalculation from saved predictions",
+    "n": 122380,
+    "accuracy": 0.9537506128452361,
+    "macro_f1": 0.9524016033871489,
+    "matches_saved": true
+  },
+  "hybrid": {
+    "status": "confusion-matrix recalculation only; no saved per-image head predictions or retraining",
+    "records": 45,
+    "max_f1_discrepancy": 0.0
+  },
+  "uncertainty": {
+    "status": "exact recalculation from saved logits",
+    "temperature": 1.2481441564563893,
+    "scaled_ece": 0.004724676196208033,
+    "saved_temperature": 1.2481441564563893,
+    "saved_ece": 0.004724676196208034,
+    "matches": true
+  }
+}

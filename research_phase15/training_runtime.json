@@ -1,0 +1,16 @@
+{
+  "seconds": 7.947507600008976,
+  "device": "cuda",
+  "torch": "2.11.0+cu128",
+  "seeds": [
+    151,
+    152,
+    153
+  ],
+  "updates": 100,
+  "batch": 32,
+  "optimizer": "AdamW lr .001",
+  "backbone": "Frozen ImageNet MobileNetV3-Large features",
+  "domain_weight": 0.1,
+  "selection": "Fixed settings, no official test selection"
+}

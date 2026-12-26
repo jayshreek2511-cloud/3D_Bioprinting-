@@ -1,0 +1,16 @@
+{
+  "seeds": [
+    141,
+    142
+  ],
+  "fit": 512,
+  "validation": 128,
+  "development": 120,
+  "updates": 50,
+  "batch": 16,
+  "optimizer": "AdamW lr 1e-4",
+  "teacher": "Frozen Swin seed 51; teacher targets fit images only",
+  "student": "ImageNet initialized MobileNetV3-Large",
+  "selection": "Fixed pilot settings, no official test",
+  "limitations": "Small pilot, no checkpoint retained; rerun script for reproducibility."
+}

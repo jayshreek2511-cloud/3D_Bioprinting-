@@ -1,0 +1,10 @@
+{
+  "n": 321,
+  "scaled_minus_raw": -0.16441708943407018,
+  "image_bootstrap_95": [
+    -0.194443021558125,
+    -0.13167157081913028
+  ],
+  "seed": 1505,
+  "assumption": "Independent images, fixed temperature"
+}

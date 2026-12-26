@@ -1,0 +1,9 @@
+domain,pattern,split,n
+real,infill,test,66915
+real,infill,train,266859
+real,line,test,15459
+real,line,train,61451
+synthetic,infill,test,17683
+synthetic,infill,train,70723
+synthetic,line,test,22323
+synthetic,line,train,89283

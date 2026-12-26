@@ -1,0 +1,13 @@
+{
+  "seeds": [
+    151,
+    152,
+    153
+  ],
+  "updates": 100,
+  "batch": 32,
+  "lr": 0.001,
+  "seconds": 0.8371430999977747,
+  "backbone": "frozen ImageNet MobileNetV3-Large features; pretrained classifier first layer, replaced final layer; classifier trained",
+  "exposure": 3200
+}

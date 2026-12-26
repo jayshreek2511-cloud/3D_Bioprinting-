@@ -1,0 +1,19 @@
+{
+  "n": 14,
+  "mean_repeat_spearman": 1.0,
+  "mean_randomized_spearman": -0.0010843099139247509,
+  "mean_noise_spearman": 0.8249923784893237,
+  "local_patch_controls": {
+    "highest": {
+      "n": 14,
+      "flips": 5,
+      "mean_target_probability_change": -0.18400710182530539
+    },
+    "lowest": {
+      "n": 14,
+      "flips": 1,
+      "mean_target_probability_change": 0.07567157702786582
+    }
+  },
+  "warning": "Purposively selected cases; tiles chosen on same gray-occlusion responses. No foreground/background annotations."
+}

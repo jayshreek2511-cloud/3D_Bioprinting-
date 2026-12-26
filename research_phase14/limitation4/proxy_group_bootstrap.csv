@@ -1,0 +1,4 @@
+threshold,groups,largest,accuracy,proxy_bootstrap_lo,proxy_bootstrap_hi
+3,256,1,0.98828125,0.97265625,1.0
+4,253,2,0.98828125,0.97265625,1.0
+6,239,6,0.98828125,0.9722222222222222,1.0

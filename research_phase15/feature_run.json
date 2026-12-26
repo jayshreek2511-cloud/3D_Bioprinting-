@@ -1,0 +1,12 @@
+{
+  "seconds": 20.240130200007115,
+  "device": "cuda",
+  "torch": "2.11.0+cu128",
+  "feature_shape": [
+    960,
+    7,
+    7
+  ],
+  "backbone": "frozen ImageNet MobileNetV3-Large",
+  "sha256": "8738ca797c879b547d18bbd15da5736ff2557b2036a9af72225393ca61759a04"
+}

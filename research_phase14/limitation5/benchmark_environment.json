@@ -1,0 +1,13 @@
+{
+  "device": "cuda",
+  "gpu": "NVIDIA RTX PRO 4500 Blackwell",
+  "torch": "2.11.0+cu128",
+  "threads": 4,
+  "batch": 1,
+  "warmup": 20,
+  "repetitions": 3,
+  "seed": 1402,
+  "precision": "autocast where specified",
+  "timing": "resident input, synchronized model forward only; peak CUDA allocator includes resident inputs and model",
+  "platform": "Windows-11-10.0.26300-SP0"
+}

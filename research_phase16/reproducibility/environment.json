@@ -1,0 +1,32 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "torch": "2.11.0+cu128",
+  "torchvision": "0.26.0+cu128",
+  "cuda": "12.8",
+  "cuda_available": true,
+  "gpu": "NVIDIA RTX PRO 4500 Blackwell",
+  "gpu_bytes": 34207236096,
+  "disk_free": 481221664768,
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1",
+  "matplotlib": "3.11.2",
+  "pillow": "13.0.0",
+  "environment": {
+    "CUDA_VISIBLE_DEVICES": null,
+    "OMP_NUM_THREADS": null,
+    "MKL_NUM_THREADS": null,
+    "CUBLAS_WORKSPACE_CONFIG": null
+  },
+  "git": {
+    "code": 0,
+    "output": "## main...origin/main",
+    "error": ""
+  },
+  "gpu_snapshot": {
+    "code": 0,
+    "output": "NVIDIA RTX PRO 4500 Blackwell, 597.21, 32623 MiB, 904 MiB, 1 %",
+    "error": ""
+  }
+}

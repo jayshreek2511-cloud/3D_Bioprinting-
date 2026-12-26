@@ -1,0 +1,21 @@
+{
+ "seed": 1601,
+ "bootstrap_seed": 1602,
+ "bootstrap_replicates": 2000,
+ "real_per_pattern_class": 20,
+ "synthetic_per_pattern_class": 10,
+ "batch": 32,
+ "precision": "float32",
+ "perturbations": {
+  "brightness": [0.85, 0.70, 0.55],
+  "contrast": [0.85, 0.70, 0.55],
+  "noise_sd_255": [3, 8, 15],
+  "blur_radius": [0.6, 1.2, 2.0],
+  "jpeg_quality": [85, 60, 35],
+  "rotation_degrees": [3, 7, 12],
+  "occlusion_square_px": [32, 56, 80]
+ },
+ "rationale": "Fixed before inference. Moderate exposure and contrast changes, sensor-scale noise, progressive blur/compression, small rotation and localized occlusion approximate acquisition disturbances. These are stress tests, not measured camera distributions. Severe cases may obscure class evidence.",
+ "models": ["Swin_51", "Mobile_51", "R18_51"],
+ "selection": "Stratified random real development and historical synthetic fit images; synthetic results are training-exposed. No official test used."
+}

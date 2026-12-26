@@ -1,0 +1,41 @@
+[
+  {
+    "model": "Swin_51",
+    "path": "research_phase10\\checkpoints\\Swin_full_51_s7512.pt",
+    "size": 110385218,
+    "sha256": "ede3049c27585dc9b59c38b76b5f085d9c6efaec6909126c406d54eab9158f03",
+    "matches_lock": true,
+    "strict_load": true,
+    "smoke_shape": [
+      1,
+      3
+    ],
+    "finite": true
+  },
+  {
+    "model": "Mobile_51",
+    "path": "research_phase10\\checkpoints\\Mobile_full_51_s7512.pt",
+    "size": 17033141,
+    "sha256": "e8cd0b69e836e277eed97dc174a2e6a7fb09339c6be4e016584def7be009b848",
+    "matches_lock": true,
+    "strict_load": true,
+    "smoke_shape": [
+      1,
+      3
+    ],
+    "finite": true
+  },
+  {
+    "model": "R18_51",
+    "path": "research_phase10\\checkpoints\\R18_full_51_s7512.pt",
+    "size": 44792715,
+    "sha256": "035ef98ca7191bc33590598c663ed007bdc1503a7b4e49ef0e59ad9368fc29d8",
+    "matches_lock": true,
+    "strict_load": true,
+    "smoke_shape": [
+      1,
+      3
+    ],
+    "finite": true
+  }
+]
